@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Custom Content component documentation for the Aggie UX Texas A&amp;M Web Design System.">
+  <title>Custom Content | Aggie UX Components</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23500000' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>AUX</text></svg>">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html" class="active">Components</a>
+        <a href="../navigation.html">Navigation</a>
+        <a href="../templates.html">Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Components navigation">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Components</div>
+        <ul class="sidebar-nav">
+          <li><a href="accordion.html">Accordion Group</a></li>
+          <li><a href="alert.html">Alert</a></li>
+          <li><a href="breadcrumbs.html">Breadcrumbs</a></li>
+          <li><a href="button-slab.html">Button Slab</a></li>
+          <li><a href="callout.html">Callout</a></li>
+          <li><a href="cards.html">Cards</a></li>
+          <li><a href="contact-cards.html">Contact Cards</a></li>
+          <li><a href="cta-feature.html">CTA Feature</a></li>
+          <li><a href="cta-links.html">CTA Links</a></li>
+          <li><a href="custom-content.html" class="active">Custom Content</a></li>
+          <li><a href="heading-groups.html">Heading Groups</a></li>
+          <li><a href="icon-list.html">Icon List</a></li>
+          <li><a href="link-list.html">Link List</a></li>
+          <li><a href="link-slab.html">Link Slab</a></li>
+          <li><a href="marketing-callout.html">Marketing Callout</a></li>
+          <li><a href="media-feature.html">Media Feature</a></li>
+          <li><a href="media-slab.html">Media Slab</a></li>
+          <li><a href="page-headers.html">Page Headers</a></li>
+          <li><a href="qa-collection.html">Q&amp;A Collection</a></li>
+          <li><a href="sidebar-components.html">Sidebar Components</a></li>
+          <li><a href="split-feature.html">Split Feature</a></li>
+          <li><a href="standalone-blockquote.html">Standalone Blockquote</a></li>
+          <li><a href="testimonial.html">Testimonial Collection</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+      <section class="section">
+        <h1>Custom Content</h1>
+        <p>Custom content is the <strong>most flexible component</strong> in the Aggie UX design system. It provides WYSIWYG-like capabilities, allowing content creators to use <strong>bold</strong>, <em>italic</em>, headings, lists, links, images, and other rich text formatting options that most other components do not support.</p>
+
+        <div class="info-box">
+          <p><strong>Key advantage:</strong> While most Aggie UX components have strict content structures (heading + description + CTA), the custom content component allows free-form content with full HTML formatting capabilities. This makes it ideal for narrative content, detailed explanations, and pages that need more flexibility than structured components provide.</p>
+        </div>
+
+        <h2>When to Use</h2>
+        <ul class="feature-list">
+          <li>For long-form narrative content such as about pages, policy documents, or detailed descriptions</li>
+          <li>When you need formatting options not available in other components (bold, italic, lists, inline links)</li>
+          <li>For content that includes captioned images or embedded media</li>
+          <li>When the content structure does not fit neatly into any other Aggie UX component</li>
+        </ul>
+
+        <h2>When Not to Use</h2>
+        <ul>
+          <li>When a structured component (card, callout, CTA feature) better fits the content</li>
+          <li>For entire pages composed solely of custom content &mdash; mix in other Aggie UX components for visual variety</li>
+          <li>When the content could be better presented as a list, table, or accordion</li>
+        </ul>
+
+        <h2>Standard Custom Content</h2>
+        <p>The standard custom content component renders as a full-width content area within the page layout.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Custom Content Example</div>
+          <div class="component-preview-body">
+            <div style="max-width: 720px;">
+              <h2 style="color: #500000; margin-top: 0;">About Our Department</h2>
+              <p>The Department of Computer Science &amp; Engineering at Texas A&amp;M University is one of the <strong>largest and most respected</strong> programs in the nation. Our faculty conduct research across a wide range of areas, including:</p>
+              <ul>
+                <li>Artificial intelligence and machine learning</li>
+                <li>Cybersecurity and privacy</li>
+                <li>Data science and analytics</li>
+                <li>Software engineering and systems</li>
+              </ul>
+              <p>We offer <em>undergraduate</em>, <em>master's</em>, and <em>doctoral</em> degree programs designed to prepare students for careers in industry, government, and academia. For more information, visit our <a href="#" style="color: #500000;">programs page</a> or <a href="#" style="color: #500000;">contact us</a> directly.</p>
+              <h3>Our Mission</h3>
+              <p>To advance the state of knowledge in computing and to educate the next generation of computing professionals and researchers who will lead innovation and contribute to society.</p>
+            </div>
+          </div>
+        </div>
+
+        <pre><code>&lt;section class="aux-custom-content"&gt;
+  &lt;div class="aux-custom-content__inner"&gt;
+    &lt;h2&gt;About Our Department&lt;/h2&gt;
+    &lt;p&gt;The Department of Computer Science &amp;amp; Engineering at Texas A&amp;amp;M
+    University is one of the &lt;strong&gt;largest and most respected&lt;/strong&gt;
+    programs in the nation. Our faculty conduct research across a wide
+    range of areas, including:&lt;/p&gt;
+    &lt;ul&gt;
+      &lt;li&gt;Artificial intelligence and machine learning&lt;/li&gt;
+      &lt;li&gt;Cybersecurity and privacy&lt;/li&gt;
+      &lt;li&gt;Data science and analytics&lt;/li&gt;
+      &lt;li&gt;Software engineering and systems&lt;/li&gt;
+    &lt;/ul&gt;
+    &lt;p&gt;We offer &lt;em&gt;undergraduate&lt;/em&gt;, &lt;em&gt;master's&lt;/em&gt;, and
+    &lt;em&gt;doctoral&lt;/em&gt; degree programs designed to prepare students for
+    careers in industry, government, and academia.&lt;/p&gt;
+    &lt;h3&gt;Our Mission&lt;/h3&gt;
+    &lt;p&gt;To advance the state of knowledge in computing and to educate the
+    next generation of computing professionals and researchers.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/section&gt;</code></pre>
+
+        <h2>Custom Content with Sidebar</h2>
+        <p>The custom content with sidebar variant adds a sidebar column alongside the main content. This is useful for pages that need supplementary navigation, related links, or contact information alongside the primary content.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Custom Content with Sidebar</div>
+          <div class="component-preview-body">
+            <div style="display: grid; grid-template-columns: 1fr 280px; gap: 2rem;">
+              <div>
+                <h3 style="margin-top: 0; color: #500000;">Program Requirements</h3>
+                <p>Students pursuing a Bachelor of Science in Computer Science must complete a minimum of 128 credit hours, including core courses, electives, and a capstone project.</p>
+                <p>All students are encouraged to participate in undergraduate research and internship opportunities to complement their classroom learning.</p>
+              </div>
+              <div style="background-color: #f8f9fa; padding: 1.25rem; border-radius: 8px; border-left: 3px solid #500000;">
+                <h4 style="margin-top: 0; font-size: 0.95rem; color: #332C2C;">Quick Links</h4>
+                <ul style="list-style: none; padding: 0; margin: 0;">
+                  <li style="margin-bottom: 0.5rem;"><a href="#" style="color: #500000; text-decoration: none; font-size: 0.9rem;">Degree Plan</a></li>
+                  <li style="margin-bottom: 0.5rem;"><a href="#" style="color: #500000; text-decoration: none; font-size: 0.9rem;">Course Catalog</a></li>
+                  <li style="margin-bottom: 0.5rem;"><a href="#" style="color: #500000; text-decoration: none; font-size: 0.9rem;">Academic Calendar</a></li>
+                  <li><a href="#" style="color: #500000; text-decoration: none; font-size: 0.9rem;">Advising Office</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <pre><code>&lt;section class="aux-custom-content aux-custom-content--with-sidebar"&gt;
+  &lt;div class="aux-custom-content__inner"&gt;
+    &lt;div class="aux-custom-content__main"&gt;
+      &lt;h2&gt;Program Requirements&lt;/h2&gt;
+      &lt;p&gt;Students pursuing a Bachelor of Science in Computer Science
+      must complete a minimum of 128 credit hours...&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;aside class="aux-custom-content__sidebar"&gt;
+      &lt;h3&gt;Quick Links&lt;/h3&gt;
+      &lt;ul&gt;
+        &lt;li&gt;&lt;a href="/degree-plan"&gt;Degree Plan&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="/catalog"&gt;Course Catalog&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="/calendar"&gt;Academic Calendar&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="/advising"&gt;Advising Office&lt;/a&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/aside&gt;
+  &lt;/div&gt;
+&lt;/section&gt;</code></pre>
+
+        <h2>Captioned Media</h2>
+        <p>Custom content supports captioned media, which pairs an image or video with a caption and optional citation. This is useful for editorial content, photo essays, or any page that needs images with proper attribution.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Captioned Media Example</div>
+          <div class="component-preview-body">
+            <figure style="margin: 0; max-width: 480px;">
+              <div style="background-color: #e9ecef; height: 280px; display: flex; align-items: center; justify-content: center; color: #6c757d; font-size: 0.85rem; border-radius: 4px;">Image Placeholder</div>
+              <figcaption style="padding: 0.75rem 0; font-size: 0.85rem; color: #6c757d; border-bottom: 1px solid #dee2e6;">
+                Students collaborate on a research project in the new Zachry Engineering Education Complex.
+                <cite style="display: block; margin-top: 0.25rem; font-style: italic; font-size: 0.8rem;">Photo: Texas A&amp;M Division of Marketing &amp; Communications</cite>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <pre><code>&lt;figure class="aux-captioned-media"&gt;
+  &lt;img src="campus-photo.jpg"
+       alt="Students collaborating on a research project in Zachry Engineering"&gt;
+  &lt;figcaption class="aux-captioned-media__caption"&gt;
+    Students collaborate on a research project in the new
+    Zachry Engineering Education Complex.
+    &lt;cite class="aux-captioned-media__citation"&gt;
+      Photo: Texas A&amp;M Division of Marketing &amp; Communications
+    &lt;/cite&gt;
+  &lt;/figcaption&gt;
+&lt;/figure&gt;</code></pre>
+
+        <h2>Supported Formatting</h2>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Format</th>
+                <th>HTML Element</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Bold</strong></td>
+                <td><code>&lt;strong&gt;</code></td>
+                <td>For important text that should stand out</td>
+              </tr>
+              <tr>
+                <td><em>Italic</em></td>
+                <td><code>&lt;em&gt;</code></td>
+                <td>For emphasized text</td>
+              </tr>
+              <tr>
+                <td>Headings</td>
+                <td><code>&lt;h2&gt;</code> through <code>&lt;h6&gt;</code></td>
+                <td>Follow proper heading hierarchy</td>
+              </tr>
+              <tr>
+                <td>Unordered lists</td>
+                <td><code>&lt;ul&gt;</code></td>
+                <td>For lists without a specific order</td>
+              </tr>
+              <tr>
+                <td>Ordered lists</td>
+                <td><code>&lt;ol&gt;</code></td>
+                <td>For sequential or numbered items</td>
+              </tr>
+              <tr>
+                <td>Links</td>
+                <td><code>&lt;a&gt;</code></td>
+                <td>Inline hyperlinks within text</td>
+              </tr>
+              <tr>
+                <td>Images</td>
+                <td><code>&lt;img&gt;</code> / <code>&lt;figure&gt;</code></td>
+                <td>With captions using <code>&lt;figcaption&gt;</code></td>
+              </tr>
+              <tr>
+                <td>Blockquotes</td>
+                <td><code>&lt;blockquote&gt;</code></td>
+                <td>For quoted text</td>
+              </tr>
+              <tr>
+                <td>Tables</td>
+                <td><code>&lt;table&gt;</code></td>
+                <td>For tabular data</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>Accessibility</h2>
+        <ul class="feature-list">
+          <li>Maintain proper heading hierarchy within custom content &mdash; do not skip heading levels</li>
+          <li>All images must include descriptive <code>alt</code> text. Decorative images should use <code>alt=""</code></li>
+          <li>Use semantic HTML elements (<code>&lt;strong&gt;</code> instead of <code>&lt;b&gt;</code>, <code>&lt;em&gt;</code> instead of <code>&lt;i&gt;</code>) to convey meaning</li>
+          <li>Tables must include <code>&lt;thead&gt;</code> and <code>&lt;th&gt;</code> elements with <code>scope</code> attributes for accessibility</li>
+          <li>Links must have descriptive text &mdash; avoid "click here" or bare URLs</li>
+          <li>Use <code>&lt;figure&gt;</code> and <code>&lt;figcaption&gt;</code> for images with captions to create a semantic association</li>
+        </ul>
+
+        <div class="info-box info">
+          <p><strong>Reference:</strong> For interactive examples and the latest code, visit the <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Aggie UX Component Library</a>.</p>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section"><h4>Aggie UX</h4><a href="../index.html">Welcome</a><a href="../getting-started.html">Getting Started</a><a href="../components.html">Components</a><a href="../templates.html">Templates</a></div>
+      <div class="footer-section"><h4>Resources</h4><a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a><a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a><a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a></div>
+      <div class="footer-section"><h4>Contact</h4><a href="mailto:web@tamu.edu">web@tamu.edu</a><p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p></div>
+    </div>
+    <div class="footer-bottom"><p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p></div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

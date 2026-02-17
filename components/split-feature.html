@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Split Feature component - Aggie UX Texas A&amp;M Web Design System. Contains two or three cards over a 16:9 background image.">
+  <title>Split Feature - Components | Aggie UX Design System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23500000' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>AUX</text></svg>">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html" class="active">Components</a>
+        <a href="../navigation.html">Navigation</a>
+        <a href="../templates.html">Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Components navigation">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Components</div>
+        <ul class="sidebar-nav">
+          <li><a href="accordion.html">Accordion Group</a></li>
+          <li><a href="alert.html">Alert</a></li>
+          <li><a href="breadcrumbs.html">Breadcrumbs</a></li>
+          <li><a href="button-slab.html">Button Slab</a></li>
+          <li><a href="callout.html">Callout</a></li>
+          <li><a href="cards.html">Cards</a></li>
+          <li><a href="contact-cards.html">Contact Cards</a></li>
+          <li><a href="cta-feature.html">CTA Feature</a></li>
+          <li><a href="cta-links.html">CTA Links</a></li>
+          <li><a href="custom-content.html">Custom Content</a></li>
+          <li><a href="heading-groups.html">Heading Groups</a></li>
+          <li><a href="icon-list.html">Icon List</a></li>
+          <li><a href="link-list.html">Link List</a></li>
+          <li><a href="link-slab.html">Link Slab</a></li>
+          <li><a href="marketing-callout.html">Marketing Callout</a></li>
+          <li><a href="media-feature.html">Media Feature</a></li>
+          <li><a href="media-slab.html">Media Slab</a></li>
+          <li><a href="page-headers.html">Page Headers</a></li>
+          <li><a href="qa-collection.html">Q&amp;A Collection</a></li>
+          <li><a href="sidebar-components.html">Sidebar Components</a></li>
+          <li><a href="split-feature.html" class="active">Split Feature</a></li>
+          <li><a href="standalone-blockquote.html">Standalone Blockquote</a></li>
+          <li><a href="testimonial.html">Testimonial Collection</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+      <h1>Split Feature</h1>
+
+      <p>The split feature component displays two or three cards layered over a 16:9 background image. Cards within a split feature can be either featured cards or linked cards and must use the image media option. This creates a visually striking layout that combines imagery with navigational or informational cards.</p>
+
+      <div class="info-box">
+        <p><strong>Background images:</strong> Split features use 16:9 background images. Ensure the background image provides enough visual interest while maintaining readability of the overlaid cards.</p>
+      </div>
+
+      <!-- Overview -->
+      <section class="section">
+        <h2>Overview</h2>
+        <p>The split feature is a high-impact component ideal for landing pages and homepages where you want to highlight two or three key areas of content with visual flair. The background image creates an immersive visual experience while the overlaid cards provide structured navigation to important content areas.</p>
+        <p>Common use cases include:</p>
+        <ul>
+          <li>Homepage section highlighting key programs or initiatives</li>
+          <li>Landing page entry points to major site sections</li>
+          <li>Visual navigation to featured content areas</li>
+          <li>Marketing-focused sections with strong visual presence</li>
+        </ul>
+      </section>
+
+      <!-- Card Types -->
+      <section class="section">
+        <h2>Card Types</h2>
+        <p>Cards within a split feature can be one of two types:</p>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Card Type</th>
+                <th>Description</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Featured Card</strong></td>
+                <td>A larger, more prominent card with image, heading, description and CTA. Typically used for the primary item in the split feature.</td>
+              </tr>
+              <tr>
+                <td><strong>Linked Card</strong></td>
+                <td>A clickable card with image and heading that links to another page. The entire card acts as a link.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>All cards in a split feature must use the image media option &mdash; icon or text-only cards are not supported in this component.</p>
+      </section>
+
+      <!-- Example: Two Cards -->
+      <section class="section">
+        <h2>Two-Card Layout</h2>
+        <p>A split feature with two cards displayed side by side over a background image.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Two-Card Split Feature</div>
+          <div class="component-preview-body">
+            <div style="background: linear-gradient(135deg, #332C2C 0%, #1a1717 100%); padding: 3rem 2rem; position: relative;">
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; max-width: 800px; margin: 0 auto; position: relative; z-index: 1;">
+                <div style="background: #fff; border-radius: 4px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.2);">
+                  <div style="background: #e9ecef; height: 140px; display: flex; align-items: center; justify-content: center; color: #6c757d; font-size: 0.8rem;">[16:9 Image]</div>
+                  <div style="padding: 1.25rem;">
+                    <h4 style="margin: 0 0 0.5rem; font-size: 1.1rem;">Undergraduate Programs</h4>
+                    <p style="margin: 0 0 0.75rem; font-size: 0.9rem; color: #555;">Explore more than 130 undergraduate degree programs across 17 colleges.</p>
+                    <a href="#" style="color: #500000; font-weight: 600; font-size: 0.9rem; text-decoration: underline;">Learn More</a>
+                  </div>
+                </div>
+                <div style="background: #fff; border-radius: 4px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.2);">
+                  <div style="background: #e9ecef; height: 140px; display: flex; align-items: center; justify-content: center; color: #6c757d; font-size: 0.8rem;">[16:9 Image]</div>
+                  <div style="padding: 1.25rem;">
+                    <h4 style="margin: 0 0 0.5rem; font-size: 1.1rem;">Graduate Programs</h4>
+                    <p style="margin: 0 0 0.75rem; font-size: 0.9rem; color: #555;">Advance your career with more than 170 graduate degree programs.</p>
+                    <a href="#" style="color: #500000; font-weight: 600; font-size: 0.9rem; text-decoration: underline;">Learn More</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Example: Three Cards -->
+      <section class="section">
+        <h2>Three-Card Layout</h2>
+        <p>A split feature with three cards for showcasing a trio of related content areas.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Three-Card Split Feature</div>
+          <div class="component-preview-body">
+            <div style="background: linear-gradient(135deg, #500000 0%, #3a0000 100%); padding: 3rem 2rem; position: relative;">
+              <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1.25rem; max-width: 900px; margin: 0 auto; position: relative; z-index: 1;">
+                <div style="background: #fff; border-radius: 4px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.2);">
+                  <div style="background: #e9ecef; height: 110px; display: flex; align-items: center; justify-content: center; color: #6c757d; font-size: 0.75rem;">[Image]</div>
+                  <div style="padding: 1rem;">
+                    <h4 style="margin: 0 0 0.5rem; font-size: 1rem;">Research</h4>
+                    <p style="margin: 0; font-size: 0.85rem; color: #555;">World-class research across engineering, science and beyond.</p>
+                  </div>
+                </div>
+                <div style="background: #fff; border-radius: 4px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.2);">
+                  <div style="background: #e9ecef; height: 110px; display: flex; align-items: center; justify-content: center; color: #6c757d; font-size: 0.75rem;">[Image]</div>
+                  <div style="padding: 1rem;">
+                    <h4 style="margin: 0 0 0.5rem; font-size: 1rem;">Innovation</h4>
+                    <p style="margin: 0; font-size: 0.85rem; color: #555;">Turning ideas into real-world solutions through collaboration.</p>
+                  </div>
+                </div>
+                <div style="background: #fff; border-radius: 4px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.2);">
+                  <div style="background: #e9ecef; height: 110px; display: flex; align-items: center; justify-content: center; color: #6c757d; font-size: 0.75rem;">[Image]</div>
+                  <div style="padding: 1rem;">
+                    <h4 style="margin: 0 0 0.5rem; font-size: 1rem;">Impact</h4>
+                    <p style="margin: 0; font-size: 0.85rem; color: #555;">Making a difference in communities around the world.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HTML Structure -->
+      <section class="section">
+        <h2>HTML Structure</h2>
+        <pre><code>&lt;section class="aux-split-feature"&gt;
+  &lt;div class="aux-split-feature__background"&gt;
+    &lt;img src="background.jpg" alt="" role="presentation"&gt;
+  &lt;/div&gt;
+  &lt;div class="aux-split-feature__inner"&gt;
+    &lt;div class="aux-split-feature__cards"&gt;
+
+      &lt;!-- Featured Card --&gt;
+      &lt;div class="aux-card aux-card--featured"&gt;
+        &lt;div class="aux-card__media"&gt;
+          &lt;img src="card-1.jpg" alt="Students in classroom"&gt;
+        &lt;/div&gt;
+        &lt;div class="aux-card__body"&gt;
+          &lt;h3 class="aux-card__title"&gt;Undergraduate Programs&lt;/h3&gt;
+          &lt;p class="aux-card__description"&gt;Explore more than 130 degree programs.&lt;/p&gt;
+          &lt;a href="/undergrad" class="aux-card__cta"&gt;Learn More&lt;/a&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Linked Card --&gt;
+      &lt;a href="/graduate" class="aux-card aux-card--linked"&gt;
+        &lt;div class="aux-card__media"&gt;
+          &lt;img src="card-2.jpg" alt="Graduate student in lab"&gt;
+        &lt;/div&gt;
+        &lt;div class="aux-card__body"&gt;
+          &lt;h3 class="aux-card__title"&gt;Graduate Programs&lt;/h3&gt;
+        &lt;/div&gt;
+      &lt;/a&gt;
+
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;</code></pre>
+      </section>
+
+      <!-- Best Practices -->
+      <section class="section">
+        <h2>Best Practices</h2>
+        <ul>
+          <li>Use two or three cards &mdash; do not use a single card or more than three.</li>
+          <li>All cards must include images; icon-only or text-only cards are not supported.</li>
+          <li>Choose a background image that complements the card content without competing for attention.</li>
+          <li>Use 16:9 images for both the background and card media for consistent proportions.</li>
+          <li>Ensure sufficient contrast between the card surfaces and the background image.</li>
+          <li>Keep card content concise &mdash; the split feature should guide users to other pages, not serve as primary content.</li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section"><h4>Aggie UX</h4><a href="../index.html">Welcome</a><a href="../getting-started.html">Getting Started</a><a href="../components.html">Components</a><a href="../templates.html">Templates</a></div>
+      <div class="footer-section"><h4>Resources</h4><a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a><a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a><a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a></div>
+      <div class="footer-section"><h4>Contact</h4><a href="mailto:web@tamu.edu">web@tamu.edu</a><p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p></div>
+    </div>
+    <div class="footer-bottom"><p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p></div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

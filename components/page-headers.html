@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Page Headers component - Aggie UX Texas A&amp;M Web Design System. Everything below navigation and above main body content including H1, description, CTAs and imagery.">
+  <title>Page Headers - Components | Aggie UX Design System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23500000' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>AUX</text></svg>">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html" class="active">Components</a>
+        <a href="../navigation.html">Navigation</a>
+        <a href="../templates.html">Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Components navigation">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Components</div>
+        <ul class="sidebar-nav">
+          <li><a href="accordion.html">Accordion Group</a></li>
+          <li><a href="alert.html">Alert</a></li>
+          <li><a href="breadcrumbs.html">Breadcrumbs</a></li>
+          <li><a href="button-slab.html">Button Slab</a></li>
+          <li><a href="callout.html">Callout</a></li>
+          <li><a href="cards.html">Cards</a></li>
+          <li><a href="contact-cards.html">Contact Cards</a></li>
+          <li><a href="cta-feature.html">CTA Feature</a></li>
+          <li><a href="cta-links.html">CTA Links</a></li>
+          <li><a href="custom-content.html">Custom Content</a></li>
+          <li><a href="heading-groups.html">Heading Groups</a></li>
+          <li><a href="icon-list.html">Icon List</a></li>
+          <li><a href="link-list.html">Link List</a></li>
+          <li><a href="link-slab.html">Link Slab</a></li>
+          <li><a href="marketing-callout.html">Marketing Callout</a></li>
+          <li><a href="media-feature.html">Media Feature</a></li>
+          <li><a href="media-slab.html">Media Slab</a></li>
+          <li><a href="page-headers.html" class="active">Page Headers</a></li>
+          <li><a href="qa-collection.html">Q&amp;A Collection</a></li>
+          <li><a href="sidebar-components.html">Sidebar Components</a></li>
+          <li><a href="split-feature.html">Split Feature</a></li>
+          <li><a href="standalone-blockquote.html">Standalone Blockquote</a></li>
+          <li><a href="testimonial.html">Testimonial Collection</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+      <h1>Page Headers</h1>
+
+      <p>The page header is everything below the navigation and above the main body content. It contains the H1 heading for the page, an optional description, CTAs, imagery and factoid. There are three types of page headers in Aggie UX: Standard Page Header, Landing Page Header and Profile Page Header.</p>
+
+      <div class="info-box">
+        <p><strong>Background images:</strong> Page headers use 16:9 background images that get cropped responsively based on the viewport size. Ensure images are high quality and that the focal point remains visible at various crop ratios.</p>
+      </div>
+
+      <!-- Overview -->
+      <section class="section">
+        <h2>Overview</h2>
+        <p>Every page in an Aggie UX site has a page header. The page header establishes the page identity through its H1 heading and provides immediate context to users about the content they are about to see. The three page header types serve different purposes:</p>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Type</th>
+                <th>Use Case</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Standard Page Header</strong></td>
+                <td>Interior content pages, department pages and general-purpose pages</td>
+              </tr>
+              <tr>
+                <td><strong>Landing Page Header</strong></td>
+                <td>Homepages, campaign landing pages and high-impact entry points</td>
+              </tr>
+              <tr>
+                <td><strong>Profile Page Header</strong></td>
+                <td>Faculty profiles, staff profiles and biographical pages</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Standard Page Header -->
+      <section class="section">
+        <h2>Standard Page Header</h2>
+        <p>The standard page header is used on most interior pages. It includes the H1 heading, optional description and an optional 16:9 background image. This is the most common page header type.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Standard Page Header</div>
+          <div class="component-preview-body">
+            <div style="background: linear-gradient(135deg, #500000 0%, #3a0000 100%); padding: 3rem 2rem; color: #fff; position: relative; overflow: hidden;">
+              <div style="position: relative; z-index: 1; max-width: 700px;">
+                <h2 style="color: #fff; margin: 0 0 0.75rem; font-size: 2.25rem;">Academic Programs</h2>
+                <p style="margin: 0; opacity: 0.9; font-size: 1.1rem;">Explore the wide range of undergraduate and graduate programs offered at Texas A&amp;M University.</p>
+              </div>
+              <div style="position: absolute; top: 0; right: 0; bottom: 0; width: 40%; background: #3a0000; opacity: 0.3;"></div>
+            </div>
+          </div>
+        </div>
+
+        <h3>HTML</h3>
+        <pre><code>&lt;header class="aux-page-header aux-page-header--standard"&gt;
+  &lt;div class="aux-page-header__background"&gt;
+    &lt;img src="header-bg.jpg" alt="" role="presentation"&gt;
+  &lt;/div&gt;
+  &lt;div class="aux-page-header__content"&gt;
+    &lt;h1 class="aux-page-header__heading"&gt;Academic Programs&lt;/h1&gt;
+    &lt;p class="aux-page-header__description"&gt;
+      Explore the wide range of undergraduate and graduate programs
+      offered at Texas A&amp;amp;M University.
+    &lt;/p&gt;
+  &lt;/div&gt;
+&lt;/header&gt;</code></pre>
+      </section>
+
+      <!-- Landing Page Header -->
+      <section class="section">
+        <h2>Landing Page Header</h2>
+        <p>The landing page header is a larger, more visually impactful header designed for homepages and campaign landing pages. It supports CTAs, a factoid and more prominent imagery.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Landing Page Header</div>
+          <div class="component-preview-body">
+            <div style="background: linear-gradient(135deg, #500000 0%, #3a0000 50%, #1a0000 100%); padding: 4rem 2rem; color: #fff; text-align: center;">
+              <p style="text-transform: uppercase; letter-spacing: 0.15em; font-size: 0.875rem; margin: 0 0 0.5rem; opacity: 0.8;">Texas A&amp;M University</p>
+              <h2 style="color: #fff; margin: 0 0 1rem; font-size: 2.75rem;">College of Engineering</h2>
+              <p style="max-width: 600px; margin: 0 auto 1.5rem; font-size: 1.15rem; opacity: 0.9;">Preparing the next generation of engineers to solve the world's most pressing challenges through innovation, research and leadership.</p>
+              <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-bottom: 2rem;">
+                <a href="#" style="display: inline-block; padding: 0.75rem 1.5rem; background: #fff; color: #500000; text-decoration: none; font-weight: 700; border-radius: 4px;">Explore Programs</a>
+                <a href="#" style="display: inline-block; padding: 0.75rem 1.5rem; background: transparent; color: #fff; text-decoration: none; font-weight: 700; border: 2px solid #fff; border-radius: 4px;">Apply Now</a>
+              </div>
+              <div style="display: inline-block; background: rgba(255,255,255,0.15); padding: 1rem 1.5rem; border-radius: 4px;">
+                <span style="font-size: 2rem; font-weight: 800; display: block;">#1</span>
+                <span style="font-size: 0.85rem; opacity: 0.9;">Largest Engineering School in the U.S.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h3>HTML</h3>
+        <pre><code>&lt;header class="aux-page-header aux-page-header--landing"&gt;
+  &lt;div class="aux-page-header__background"&gt;
+    &lt;img src="hero-bg.jpg" alt="" role="presentation"&gt;
+  &lt;/div&gt;
+  &lt;div class="aux-page-header__content"&gt;
+    &lt;p class="aux-page-header__superheading"&gt;Texas A&amp;amp;M University&lt;/p&gt;
+    &lt;h1 class="aux-page-header__heading"&gt;College of Engineering&lt;/h1&gt;
+    &lt;p class="aux-page-header__description"&gt;
+      Preparing the next generation of engineers to solve the
+      world's most pressing challenges.
+    &lt;/p&gt;
+    &lt;div class="aux-page-header__cta"&gt;
+      &lt;a href="/programs" class="aux-button aux-button--primary"&gt;Explore Programs&lt;/a&gt;
+      &lt;a href="/apply" class="aux-button aux-button--outline"&gt;Apply Now&lt;/a&gt;
+    &lt;/div&gt;
+    &lt;div class="aux-page-header__factoid"&gt;
+      &lt;span class="aux-factoid__value"&gt;#1&lt;/span&gt;
+      &lt;span class="aux-factoid__label"&gt;Largest Engineering School in the U.S.&lt;/span&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/header&gt;</code></pre>
+      </section>
+
+      <!-- Profile Page Header -->
+      <section class="section">
+        <h2>Profile Page Header</h2>
+        <p>The profile page header is specifically designed for faculty and staff profile pages. It includes space for a profile photo, name, title, department and contact information.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Profile Page Header</div>
+          <div class="component-preview-body">
+            <div style="background: linear-gradient(135deg, #500000 0%, #3a0000 100%); padding: 2.5rem 2rem; color: #fff;">
+              <div style="display: flex; gap: 2rem; align-items: center; max-width: 800px;">
+                <div style="width: 150px; height: 150px; border-radius: 50%; background: #e9ecef; flex-shrink: 0; display: flex; align-items: center; justify-content: center; color: #6c757d; font-size: 0.8rem; border: 4px solid #fff;">
+                  [Photo]
+                </div>
+                <div>
+                  <h2 style="color: #fff; margin: 0 0 0.25rem; font-size: 2rem;">Dr. Jane Smith</h2>
+                  <p style="margin: 0 0 0.5rem; font-size: 1.1rem; opacity: 0.9;">Professor of Computer Science</p>
+                  <p style="margin: 0; font-size: 0.9rem; opacity: 0.8;">Department of Computer Science &amp; Engineering<br>College of Engineering</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h3>HTML</h3>
+        <pre><code>&lt;header class="aux-page-header aux-page-header--profile"&gt;
+  &lt;div class="aux-page-header__background"&gt;
+    &lt;img src="header-bg.jpg" alt="" role="presentation"&gt;
+  &lt;/div&gt;
+  &lt;div class="aux-page-header__content"&gt;
+    &lt;div class="aux-page-header__photo"&gt;
+      &lt;img src="profile.jpg" alt="Dr. Jane Smith"&gt;
+    &lt;/div&gt;
+    &lt;div class="aux-page-header__info"&gt;
+      &lt;h1 class="aux-page-header__heading"&gt;Dr. Jane Smith&lt;/h1&gt;
+      &lt;p class="aux-page-header__title"&gt;Professor of Computer Science&lt;/p&gt;
+      &lt;p class="aux-page-header__department"&gt;
+        Department of Computer Science &amp;amp; Engineering&lt;br&gt;
+        College of Engineering
+      &lt;/p&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/header&gt;</code></pre>
+      </section>
+
+      <!-- Responsive Images -->
+      <section class="section">
+        <h2>Responsive Background Images</h2>
+        <p>Page headers use 16:9 background images that get cropped responsively as the viewport changes. Key considerations:</p>
+        <ul>
+          <li><strong>Aspect ratio:</strong> Upload images in 16:9 aspect ratio for best results.</li>
+          <li><strong>Focal point:</strong> Center the most important visual elements in the image, as edges may be cropped on smaller screens.</li>
+          <li><strong>Resolution:</strong> Use high-resolution images (minimum 1920px wide) to ensure clarity on large displays.</li>
+          <li><strong>File size:</strong> Optimize images for web delivery to minimize page load times.</li>
+          <li><strong>Overlay:</strong> Page headers apply a semi-transparent overlay to ensure text remains readable over the background image.</li>
+        </ul>
+      </section>
+
+      <!-- Best Practices -->
+      <section class="section">
+        <h2>Best Practices</h2>
+        <ul>
+          <li>Every page must have exactly one H1 heading, and it should appear in the page header.</li>
+          <li>Keep page header descriptions brief &mdash; one to two sentences that summarize the page content.</li>
+          <li>Use the landing page header only for top-level entry pages, not interior content pages.</li>
+          <li>Ensure background images have enough contrast with the text overlay for readability.</li>
+          <li>Use the profile page header only for person-specific profile pages.</li>
+          <li>Test background images at multiple viewport sizes to verify the focal point remains visible.</li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section"><h4>Aggie UX</h4><a href="../index.html">Welcome</a><a href="../getting-started.html">Getting Started</a><a href="../components.html">Components</a><a href="../templates.html">Templates</a></div>
+      <div class="footer-section"><h4>Resources</h4><a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a><a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a><a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a></div>
+      <div class="footer-section"><h4>Contact</h4><a href="mailto:web@tamu.edu">web@tamu.edu</a><p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p></div>
+    </div>
+    <div class="footer-bottom"><p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p></div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

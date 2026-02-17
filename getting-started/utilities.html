@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Margins &amp; Paddings - Aggie UX Design System</title>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="../index.html">Welcome</a></li>
+          <li><a href="../getting-started.html" class="active">Getting Started</a></li>
+          <li><a href="../components.html">Components</a></li>
+          <li><a href="../navigation.html">Navigation</a></li>
+          <li><a href="../templates.html">Templates</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Layout -->
+  <div class="content-wrapper">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Getting Started navigation">
+      <nav>
+        <h3>Getting Started</h3>
+        <ul>
+          <li><a href="../getting-started.html">Getting Started with Aggie UX</a></li>
+          <li><a href="fonts.html">Aggie UX Fonts</a></li>
+          <li><a href="icons.html">Using Icons</a></li>
+          <li><a href="colors.html">Colors</a></li>
+          <li><a href="section-styles.html">Section Styles</a></li>
+          <li><a href="backgrounds.html">Backgrounds</a></li>
+          <li><a href="accessible-headings.html">Accessible Headings</a></li>
+          <li><a href="utilities.html" class="active">Margins &amp; Paddings</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" role="main">
+      <h1>Margins &amp; Paddings</h1>
+
+      <p>Aggie UX provides a comprehensive set of utility classes for controlling margins and paddings. These spacing utilities follow a consistent naming convention and scale system, making it easy to apply precise spacing throughout your layouts.</p>
+
+      <!-- Naming Convention -->
+      <section>
+        <h2>Naming Convention</h2>
+        <p>Spacing utility classes follow this pattern:</p>
+
+        <pre><code>.{property}{side}-{size}
+
+Where:
+  {property} = m (margin) or p (padding)
+  {side}     = t (top), b (bottom), l (left), r (right), x (horizontal), y (vertical), or blank (all sides)
+  {size}     = 0, 1, 2, 3, 4, 5, auto</code></pre>
+
+        <h3>Property</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Prefix</th>
+              <th>Property</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>m</code></td>
+              <td>margin</td>
+            </tr>
+            <tr>
+              <td><code>p</code></td>
+              <td>padding</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>Side</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Suffix</th>
+              <th>Sides Affected</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>t</code></td>
+              <td>top</td>
+            </tr>
+            <tr>
+              <td><code>b</code></td>
+              <td>bottom</td>
+            </tr>
+            <tr>
+              <td><code>l</code></td>
+              <td>left</td>
+            </tr>
+            <tr>
+              <td><code>r</code></td>
+              <td>right</td>
+            </tr>
+            <tr>
+              <td><code>x</code></td>
+              <td>left and right (horizontal)</td>
+            </tr>
+            <tr>
+              <td><code>y</code></td>
+              <td>top and bottom (vertical)</td>
+            </tr>
+            <tr>
+              <td>(none)</td>
+              <td>all four sides</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Spacing Scale -->
+      <section>
+        <h2>Spacing Scale</h2>
+        <p>The spacing scale provides a set of predefined sizes based on a consistent multiplier. This ensures harmonious, proportional spacing across your entire layout.</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Size</th>
+              <th>Value</th>
+              <th>Pixels (at 16px base)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>0</code></td>
+              <td>0</td>
+              <td>0px</td>
+            </tr>
+            <tr>
+              <td><code>1</code></td>
+              <td>0.25rem</td>
+              <td>4px</td>
+            </tr>
+            <tr>
+              <td><code>2</code></td>
+              <td>0.5rem</td>
+              <td>8px</td>
+            </tr>
+            <tr>
+              <td><code>3</code></td>
+              <td>1rem</td>
+              <td>16px</td>
+            </tr>
+            <tr>
+              <td><code>4</code></td>
+              <td>1.5rem</td>
+              <td>24px</td>
+            </tr>
+            <tr>
+              <td><code>5</code></td>
+              <td>3rem</td>
+              <td>48px</td>
+            </tr>
+            <tr>
+              <td><code>auto</code></td>
+              <td>auto</td>
+              <td>auto (margins only)</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Examples -->
+      <section>
+        <h2>Usage Examples</h2>
+
+        <h3>Margin Examples</h3>
+        <div class="component-preview">
+          <div style="background: #F8F9FA; padding: 1rem; border: 1px solid #dee2e6; border-radius: 4px;">
+            <div style="background: #500000; color: white; padding: 0.5rem 1rem; margin-bottom: 0.25rem;">
+              <code style="color: #f8d7da;">.mb-1</code> &mdash; margin-bottom: 0.25rem
+            </div>
+            <div style="background: #500000; color: white; padding: 0.5rem 1rem; margin-bottom: 0.5rem;">
+              <code style="color: #f8d7da;">.mb-2</code> &mdash; margin-bottom: 0.5rem
+            </div>
+            <div style="background: #500000; color: white; padding: 0.5rem 1rem; margin-bottom: 1rem;">
+              <code style="color: #f8d7da;">.mb-3</code> &mdash; margin-bottom: 1rem
+            </div>
+            <div style="background: #500000; color: white; padding: 0.5rem 1rem; margin-bottom: 1.5rem;">
+              <code style="color: #f8d7da;">.mb-4</code> &mdash; margin-bottom: 1.5rem
+            </div>
+            <div style="background: #500000; color: white; padding: 0.5rem 1rem;">
+              <code style="color: #f8d7da;">.mb-5</code> &mdash; margin-bottom: 3rem
+            </div>
+          </div>
+        </div>
+
+        <pre><code>&lt;div class="mb-1"&gt;Margin bottom 0.25rem&lt;/div&gt;
+&lt;div class="mb-2"&gt;Margin bottom 0.5rem&lt;/div&gt;
+&lt;div class="mb-3"&gt;Margin bottom 1rem&lt;/div&gt;
+&lt;div class="mb-4"&gt;Margin bottom 1.5rem&lt;/div&gt;
+&lt;div class="mb-5"&gt;Margin bottom 3rem&lt;/div&gt;</code></pre>
+
+        <h3>Padding Examples</h3>
+        <div class="component-preview">
+          <div style="background: #F8F9FA; border: 1px solid #dee2e6; border-radius: 4px;">
+            <div style="background: #003C71; color: white; padding: 0.25rem; margin-bottom: 0.5rem;">
+              <code style="color: #cce5ff;">.p-1</code> &mdash; padding: 0.25rem
+            </div>
+            <div style="background: #003C71; color: white; padding: 0.5rem; margin-bottom: 0.5rem;">
+              <code style="color: #cce5ff;">.p-2</code> &mdash; padding: 0.5rem
+            </div>
+            <div style="background: #003C71; color: white; padding: 1rem; margin-bottom: 0.5rem;">
+              <code style="color: #cce5ff;">.p-3</code> &mdash; padding: 1rem
+            </div>
+            <div style="background: #003C71; color: white; padding: 1.5rem; margin-bottom: 0.5rem;">
+              <code style="color: #cce5ff;">.p-4</code> &mdash; padding: 1.5rem
+            </div>
+            <div style="background: #003C71; color: white; padding: 3rem;">
+              <code style="color: #cce5ff;">.p-5</code> &mdash; padding: 3rem
+            </div>
+          </div>
+        </div>
+
+        <pre><code>&lt;div class="p-1"&gt;Padding 0.25rem&lt;/div&gt;
+&lt;div class="p-2"&gt;Padding 0.5rem&lt;/div&gt;
+&lt;div class="p-3"&gt;Padding 1rem&lt;/div&gt;
+&lt;div class="p-4"&gt;Padding 1.5rem&lt;/div&gt;
+&lt;div class="p-5"&gt;Padding 3rem&lt;/div&gt;</code></pre>
+
+        <h3>Centering with Auto Margins</h3>
+        <pre><code>&lt;!-- Horizontally center a block element --&gt;
+&lt;div class="mx-auto" style="width: 300px;"&gt;Centered content&lt;/div&gt;</code></pre>
+      </section>
+
+      <!-- Complete Reference -->
+      <section>
+        <h2>Complete Class Reference</h2>
+
+        <h3>Margin Classes</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Class</th>
+              <th>Property</th>
+              <th>Value</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>.m-0</code></td><td>margin</td><td>0</td></tr>
+            <tr><td><code>.m-1</code></td><td>margin</td><td>0.25rem</td></tr>
+            <tr><td><code>.m-2</code></td><td>margin</td><td>0.5rem</td></tr>
+            <tr><td><code>.m-3</code></td><td>margin</td><td>1rem</td></tr>
+            <tr><td><code>.m-4</code></td><td>margin</td><td>1.5rem</td></tr>
+            <tr><td><code>.m-5</code></td><td>margin</td><td>3rem</td></tr>
+            <tr><td><code>.mt-0</code> ... <code>.mt-5</code></td><td>margin-top</td><td>0 ... 3rem</td></tr>
+            <tr><td><code>.mb-0</code> ... <code>.mb-5</code></td><td>margin-bottom</td><td>0 ... 3rem</td></tr>
+            <tr><td><code>.ml-0</code> ... <code>.ml-5</code></td><td>margin-left</td><td>0 ... 3rem</td></tr>
+            <tr><td><code>.mr-0</code> ... <code>.mr-5</code></td><td>margin-right</td><td>0 ... 3rem</td></tr>
+            <tr><td><code>.mx-0</code> ... <code>.mx-5</code></td><td>margin-left &amp; margin-right</td><td>0 ... 3rem</td></tr>
+            <tr><td><code>.my-0</code> ... <code>.my-5</code></td><td>margin-top &amp; margin-bottom</td><td>0 ... 3rem</td></tr>
+            <tr><td><code>.mx-auto</code></td><td>margin-left &amp; margin-right</td><td>auto</td></tr>
+          </tbody>
+        </table>
+
+        <h3>Padding Classes</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Class</th>
+              <th>Property</th>
+              <th>Value</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>.p-0</code></td><td>padding</td><td>0</td></tr>
+            <tr><td><code>.p-1</code></td><td>padding</td><td>0.25rem</td></tr>
+            <tr><td><code>.p-2</code></td><td>padding</td><td>0.5rem</td></tr>
+            <tr><td><code>.p-3</code></td><td>padding</td><td>1rem</td></tr>
+            <tr><td><code>.p-4</code></td><td>padding</td><td>1.5rem</td></tr>
+            <tr><td><code>.p-5</code></td><td>padding</td><td>3rem</td></tr>
+            <tr><td><code>.pt-0</code> ... <code>.pt-5</code></td><td>padding-top</td><td>0 ... 3rem</td></tr>
+            <tr><td><code>.pb-0</code> ... <code>.pb-5</code></td><td>padding-bottom</td><td>0 ... 3rem</td></tr>
+            <tr><td><code>.pl-0</code> ... <code>.pl-5</code></td><td>padding-left</td><td>0 ... 3rem</td></tr>
+            <tr><td><code>.pr-0</code> ... <code>.pr-5</code></td><td>padding-right</td><td>0 ... 3rem</td></tr>
+            <tr><td><code>.px-0</code> ... <code>.px-5</code></td><td>padding-left &amp; padding-right</td><td>0 ... 3rem</td></tr>
+            <tr><td><code>.py-0</code> ... <code>.py-5</code></td><td>padding-top &amp; padding-bottom</td><td>0 ... 3rem</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Responsive Utilities -->
+      <section>
+        <h2>Responsive Spacing</h2>
+        <p>Spacing utilities can be applied at specific breakpoints using responsive prefixes. This allows you to adjust spacing for different screen sizes.</p>
+
+        <pre><code>.{property}{side}-{breakpoint}-{size}
+
+Breakpoints:
+  sm  = 576px and up
+  md  = 768px and up
+  lg  = 992px and up
+  xl  = 1200px and up</code></pre>
+
+        <h3>Responsive Examples</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Class</th>
+              <th>Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>.mt-3 .mt-md-5</code></td>
+              <td>margin-top: 1rem by default, 3rem at 768px+</td>
+            </tr>
+            <tr>
+              <td><code>.p-2 .p-lg-4</code></td>
+              <td>padding: 0.5rem by default, 1.5rem at 992px+</td>
+            </tr>
+            <tr>
+              <td><code>.mb-2 .mb-sm-3 .mb-xl-5</code></td>
+              <td>margin-bottom: 0.5rem default, 1rem at 576px+, 3rem at 1200px+</td>
+            </tr>
+            <tr>
+              <td><code>.px-3 .px-md-0</code></td>
+              <td>horizontal padding: 1rem by default, 0 at 768px+</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <pre><code>&lt;!-- Tight padding on mobile, generous padding on desktop --&gt;
+&lt;section class="py-3 py-md-4 py-lg-5"&gt;
+  &lt;h2&gt;Responsive Section&lt;/h2&gt;
+  &lt;p&gt;Padding increases at larger breakpoints.&lt;/p&gt;
+&lt;/section&gt;
+
+&lt;!-- No top margin on mobile, large top margin on desktop --&gt;
+&lt;div class="mt-0 mt-lg-5"&gt;
+  &lt;p&gt;Content with responsive top margin.&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+      </section>
+
+      <!-- Best Practices -->
+      <section>
+        <h2>Best Practices</h2>
+        <ul>
+          <li>Use the spacing scale consistently to maintain visual harmony across your pages.</li>
+          <li>Prefer utility classes over custom CSS for spacing to keep your stylesheets lean and maintainable.</li>
+          <li>Use responsive spacing to ensure comfortable layouts on all screen sizes.</li>
+          <li>Avoid mixing margin and padding on the same axis of the same element unless necessary.</li>
+          <li>Use <code>.mx-auto</code> for horizontal centering of fixed-width block elements.</li>
+          <li>Use <code>.m-0</code> or <code>.p-0</code> to explicitly remove default spacing when needed.</li>
+        </ul>
+      </section>
+    </main>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section">
+        <h4>Aggie UX</h4>
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html">Components</a>
+        <a href="../templates.html">Templates</a>
+      </div>
+      <div class="footer-section">
+        <h4>Resources</h4>
+        <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a>
+        <a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a>
+        <a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <a href="mailto:web@tamu.edu">web@tamu.edu</a>
+        <p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

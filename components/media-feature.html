@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Media Feature component - Aggie UX Texas A&amp;M Web Design System. Focuses on media as the focal point with heading, description and optional CTA.">
+  <title>Media Feature - Components | Aggie UX Design System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23500000' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>AUX</text></svg>">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html" class="active">Components</a>
+        <a href="../navigation.html">Navigation</a>
+        <a href="../templates.html">Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Components navigation">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Components</div>
+        <ul class="sidebar-nav">
+          <li><a href="accordion.html">Accordion Group</a></li>
+          <li><a href="alert.html">Alert</a></li>
+          <li><a href="breadcrumbs.html">Breadcrumbs</a></li>
+          <li><a href="button-slab.html">Button Slab</a></li>
+          <li><a href="callout.html">Callout</a></li>
+          <li><a href="cards.html">Cards</a></li>
+          <li><a href="contact-cards.html">Contact Cards</a></li>
+          <li><a href="cta-feature.html">CTA Feature</a></li>
+          <li><a href="cta-links.html">CTA Links</a></li>
+          <li><a href="custom-content.html">Custom Content</a></li>
+          <li><a href="heading-groups.html">Heading Groups</a></li>
+          <li><a href="icon-list.html">Icon List</a></li>
+          <li><a href="link-list.html">Link List</a></li>
+          <li><a href="link-slab.html">Link Slab</a></li>
+          <li><a href="marketing-callout.html">Marketing Callout</a></li>
+          <li><a href="media-feature.html" class="active">Media Feature</a></li>
+          <li><a href="media-slab.html">Media Slab</a></li>
+          <li><a href="page-headers.html">Page Headers</a></li>
+          <li><a href="qa-collection.html">Q&amp;A Collection</a></li>
+          <li><a href="sidebar-components.html">Sidebar Components</a></li>
+          <li><a href="split-feature.html">Split Feature</a></li>
+          <li><a href="standalone-blockquote.html">Standalone Blockquote</a></li>
+          <li><a href="testimonial.html">Testimonial Collection</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+      <h1>Media Feature</h1>
+
+      <p>The media feature component places media &mdash; either an image or video &mdash; as the focal point, accompanied by a heading, description and optional call-to-action. It is designed for showcasing visual content prominently on the page.</p>
+
+      <div class="info-box">
+        <p><strong>Visual impact:</strong> Use media features when you want to draw attention to visual content such as campus photography, program videos, event imagery or branded visual content. The media element is the star of this component.</p>
+      </div>
+
+      <!-- Overview -->
+      <section class="section">
+        <h2>Overview</h2>
+        <p>The media feature is ideal for pages where imagery or video needs to take center stage. Unlike other components where text dominates, the media feature gives the visual content the most prominent position, with supporting text and CTAs as secondary elements.</p>
+        <p>Common use cases include:</p>
+        <ul>
+          <li>Showcasing campus life photography</li>
+          <li>Featuring program or department videos</li>
+          <li>Highlighting events with promotional imagery</li>
+          <li>Displaying research or project visuals</li>
+        </ul>
+      </section>
+
+      <!-- Anatomy -->
+      <section class="section">
+        <h2>Anatomy</h2>
+        <p>A media feature component consists of:</p>
+        <ul>
+          <li><strong>Media</strong> (required) &mdash; An image or embedded video that serves as the focal point.</li>
+          <li><strong>Heading Group</strong> &mdash; A heading with optional superheading and/or subheading.</li>
+          <li><strong>Description</strong> &mdash; A paragraph of supporting text.</li>
+          <li><strong>CTA</strong> (optional) &mdash; One or more call-to-action buttons or links.</li>
+        </ul>
+      </section>
+
+      <!-- Example: Image Media Feature -->
+      <section class="section">
+        <h2>Image Media Feature</h2>
+        <p>A media feature using a static image as the focal point.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Image Media Feature</div>
+          <div class="component-preview-body">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; padding: 2rem; align-items: center;">
+              <div style="background: #e9ecef; aspect-ratio: 16/9; display: flex; align-items: center; justify-content: center; border-radius: 4px; color: #6c757d; font-size: 0.9rem;">
+                [Image: 16:9 campus photo]
+              </div>
+              <div>
+                <p style="text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.875rem; color: #500000; font-weight: 600; margin: 0 0 0.25rem;">Campus Life</p>
+                <h3 style="margin: 0 0 0.75rem; font-size: 1.5rem;">Experience the Spirit of Aggieland</h3>
+                <p style="color: #555; margin: 0 0 1.25rem;">From traditions that unite us to opportunities that inspire, life at Texas A&amp;M is unlike anywhere else. Discover a community built on core values, lifelong friendships and Aggie spirit.</p>
+                <a href="#" style="display: inline-block; padding: 0.625rem 1.25rem; background: #500000; color: #fff; text-decoration: none; font-weight: 600; border-radius: 4px;">Explore Campus Life</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Example: Video Media Feature -->
+      <section class="section">
+        <h2>Video Media Feature</h2>
+        <p>A media feature using an embedded video as the focal point.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Video Media Feature</div>
+          <div class="component-preview-body">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; padding: 2rem; align-items: center;">
+              <div style="background: #332C2C; aspect-ratio: 16/9; display: flex; align-items: center; justify-content: center; border-radius: 4px; color: #fff; font-size: 2rem;">
+                &#9654;
+              </div>
+              <div>
+                <h3 style="margin: 0 0 0.75rem; font-size: 1.5rem;">Welcome to Texas A&amp;M</h3>
+                <p style="color: #555; margin: 0 0 1.25rem;">Watch our virtual campus tour and see firsthand what makes Texas A&amp;M a world-class university. Learn about our programs, meet our faculty and explore our facilities.</p>
+                <a href="#" style="display: inline-block; padding: 0.625rem 1.25rem; background: #500000; color: #fff; text-decoration: none; font-weight: 600; border-radius: 4px;">Watch Full Tour</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Example: Media on Right -->
+      <section class="section">
+        <h2>Reversed Layout (Media on Right)</h2>
+        <p>The media feature supports a reversed layout where the text appears on the left and media on the right.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Reversed Media Feature</div>
+          <div class="component-preview-body">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; padding: 2rem; align-items: center;">
+              <div>
+                <p style="text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.875rem; color: #500000; font-weight: 600; margin: 0 0 0.25rem;">Research</p>
+                <h3 style="margin: 0 0 0.75rem; font-size: 1.5rem;">Pushing the Boundaries of Knowledge</h3>
+                <p style="color: #555; margin: 0 0 1.25rem;">Texas A&amp;M researchers are tackling the world's greatest challenges. From engineering breakthroughs to medical discoveries, our work has real-world impact.</p>
+                <a href="#" style="display: inline-block; padding: 0.625rem 1.25rem; background: #500000; color: #fff; text-decoration: none; font-weight: 600; border-radius: 4px;">Explore Research</a>
+              </div>
+              <div style="background: #e9ecef; aspect-ratio: 16/9; display: flex; align-items: center; justify-content: center; border-radius: 4px; color: #6c757d; font-size: 0.9rem;">
+                [Image: 16:9 research photo]
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HTML Structure -->
+      <section class="section">
+        <h2>HTML Structure</h2>
+        <pre><code>&lt;section class="aux-media-feature"&gt;
+  &lt;div class="aux-media-feature__inner"&gt;
+    &lt;div class="aux-media-feature__media"&gt;
+      &lt;img src="campus-photo.jpg" alt="Students walking across campus on a sunny day"&gt;
+    &lt;/div&gt;
+    &lt;div class="aux-media-feature__content"&gt;
+      &lt;div class="aux-heading-group"&gt;
+        &lt;p class="aux-heading-group__superheading"&gt;Campus Life&lt;/p&gt;
+        &lt;h2 class="aux-heading-group__heading"&gt;Experience the Spirit of Aggieland&lt;/h2&gt;
+      &lt;/div&gt;
+      &lt;p class="aux-media-feature__description"&gt;
+        From traditions that unite us to opportunities that inspire,
+        life at Texas A&amp;amp;M is unlike anywhere else.
+      &lt;/p&gt;
+      &lt;div class="aux-media-feature__cta"&gt;
+        &lt;a href="/campus-life" class="aux-button aux-button--primary"&gt;Explore Campus Life&lt;/a&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;!-- Reversed layout --&gt;
+&lt;section class="aux-media-feature aux-media-feature--reversed"&gt;
+  &lt;!-- Same inner structure; CSS handles the reversed order --&gt;
+&lt;/section&gt;</code></pre>
+      </section>
+
+      <!-- Best Practices -->
+      <section class="section">
+        <h2>Best Practices</h2>
+        <ul>
+          <li>Use high-quality images or videos that are relevant to the accompanying text.</li>
+          <li>Always provide descriptive alt text for images.</li>
+          <li>Keep heading and description text concise &mdash; the media should be the primary focus.</li>
+          <li>Alternate between standard and reversed layouts when stacking multiple media features on a page for visual variety.</li>
+          <li>Ensure video embeds include captions or transcripts for accessibility.</li>
+          <li>Use 16:9 aspect ratio media for optimal display.</li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section"><h4>Aggie UX</h4><a href="../index.html">Welcome</a><a href="../getting-started.html">Getting Started</a><a href="../components.html">Components</a><a href="../templates.html">Templates</a></div>
+      <div class="footer-section"><h4>Resources</h4><a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a><a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a><a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a></div>
+      <div class="footer-section"><h4>Contact</h4><a href="mailto:web@tamu.edu">web@tamu.edu</a><p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p></div>
+    </div>
+    <div class="footer-bottom"><p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p></div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Button Slab component documentation for the Aggie UX Texas A&amp;M Web Design System.">
+  <title>Button Slab | Aggie UX Components</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23500000' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>AUX</text></svg>">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html" class="active">Components</a>
+        <a href="../navigation.html">Navigation</a>
+        <a href="../templates.html">Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Components navigation">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Components</div>
+        <ul class="sidebar-nav">
+          <li><a href="accordion.html">Accordion Group</a></li>
+          <li><a href="alert.html">Alert</a></li>
+          <li><a href="breadcrumbs.html">Breadcrumbs</a></li>
+          <li><a href="button-slab.html" class="active">Button Slab</a></li>
+          <li><a href="callout.html">Callout</a></li>
+          <li><a href="cards.html">Cards</a></li>
+          <li><a href="contact-cards.html">Contact Cards</a></li>
+          <li><a href="cta-feature.html">CTA Feature</a></li>
+          <li><a href="cta-links.html">CTA Links</a></li>
+          <li><a href="custom-content.html">Custom Content</a></li>
+          <li><a href="heading-groups.html">Heading Groups</a></li>
+          <li><a href="icon-list.html">Icon List</a></li>
+          <li><a href="link-list.html">Link List</a></li>
+          <li><a href="link-slab.html">Link Slab</a></li>
+          <li><a href="marketing-callout.html">Marketing Callout</a></li>
+          <li><a href="media-feature.html">Media Feature</a></li>
+          <li><a href="media-slab.html">Media Slab</a></li>
+          <li><a href="page-headers.html">Page Headers</a></li>
+          <li><a href="qa-collection.html">Q&amp;A Collection</a></li>
+          <li><a href="sidebar-components.html">Sidebar Components</a></li>
+          <li><a href="split-feature.html">Split Feature</a></li>
+          <li><a href="standalone-blockquote.html">Standalone Blockquote</a></li>
+          <li><a href="testimonial.html">Testimonial Collection</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+      <section class="section">
+        <h1>Button Slab</h1>
+        <p>A button slab is a full-width section containing one or more prominent call-to-action (CTA) buttons. Buttons are visually prominent linked content, typically consisting of very few words in a styled container. Button slabs are used to draw attention to key actions on a page.</p>
+
+        <h2>Button Variants</h2>
+        <p>Aggie UX provides several button variants to accommodate different levels of visual emphasis and context.</p>
+
+        <h3>Primary Button</h3>
+        <p>Primary buttons are used for the most important action on a page. They use the maroon brand color for maximum visual emphasis.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Primary Button</div>
+          <div class="component-preview-body">
+            <a href="#" style="display: inline-block; padding: 0.75rem 2rem; background-color: #500000; color: #ffffff; text-decoration: none; font-weight: 600; border-radius: 4px; font-size: 1rem; border: 2px solid #500000; transition: background-color 0.2s;">Apply Now</a>
+          </div>
+        </div>
+
+        <pre><code>&lt;a href="/apply" class="aux-button aux-button--primary"&gt;
+  Apply Now
+&lt;/a&gt;</code></pre>
+
+        <h3>Secondary Button</h3>
+        <p>Secondary buttons are used for actions that are important but not the primary focus. They use a lighter visual weight.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Secondary Button</div>
+          <div class="component-preview-body">
+            <a href="#" style="display: inline-block; padding: 0.75rem 2rem; background-color: #332C2C; color: #ffffff; text-decoration: none; font-weight: 600; border-radius: 4px; font-size: 1rem; border: 2px solid #332C2C; transition: background-color 0.2s;">Learn More</a>
+          </div>
+        </div>
+
+        <pre><code>&lt;a href="/learn-more" class="aux-button aux-button--secondary"&gt;
+  Learn More
+&lt;/a&gt;</code></pre>
+
+        <h3>Outline Button</h3>
+        <p>Outline buttons provide a lower-emphasis option. They work well as secondary actions alongside primary buttons.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Outline Button</div>
+          <div class="component-preview-body">
+            <a href="#" style="display: inline-block; padding: 0.75rem 2rem; background-color: transparent; color: #500000; text-decoration: none; font-weight: 600; border-radius: 4px; font-size: 1rem; border: 2px solid #500000; transition: background-color 0.2s, color 0.2s;">Request Info</a>
+          </div>
+        </div>
+
+        <pre><code>&lt;a href="/request-info" class="aux-button aux-button--outline"&gt;
+  Request Info
+&lt;/a&gt;</code></pre>
+
+        <h2>Button Slab Layout</h2>
+        <p>A button slab wraps one or more buttons in a full-width section with optional heading and description text. The slab provides visual separation from surrounding content.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Button Slab Example</div>
+          <div class="component-preview-body">
+            <div style="background-color: #f8f9fa; padding: 2.5rem; text-align: center; border-radius: 4px;">
+              <h3 style="margin-top: 0; margin-bottom: 0.5rem; color: #332C2C;">Ready to Get Started?</h3>
+              <p style="margin-bottom: 1.5rem; color: #6c757d;">Take the next step in your academic journey at Texas A&amp;M University.</p>
+              <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <a href="#" style="display: inline-block; padding: 0.75rem 2rem; background-color: #500000; color: #ffffff; text-decoration: none; font-weight: 600; border-radius: 4px; font-size: 1rem; border: 2px solid #500000;">Apply Now</a>
+                <a href="#" style="display: inline-block; padding: 0.75rem 2rem; background-color: transparent; color: #500000; text-decoration: none; font-weight: 600; border-radius: 4px; font-size: 1rem; border: 2px solid #500000;">Schedule a Visit</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <pre><code>&lt;section class="aux-button-slab"&gt;
+  &lt;div class="aux-button-slab__inner"&gt;
+    &lt;h2 class="aux-button-slab__heading"&gt;Ready to Get Started?&lt;/h2&gt;
+    &lt;p class="aux-button-slab__description"&gt;
+      Take the next step in your academic journey at Texas A&amp;M University.
+    &lt;/p&gt;
+    &lt;div class="aux-button-slab__actions"&gt;
+      &lt;a href="/apply" class="aux-button aux-button--primary"&gt;Apply Now&lt;/a&gt;
+      &lt;a href="/visit" class="aux-button aux-button--outline"&gt;Schedule a Visit&lt;/a&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;</code></pre>
+
+        <h2>Hover and Focus States</h2>
+        <p>All button variants must have visible hover and focus states to provide feedback to users interacting via mouse or keyboard.</p>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Variant</th>
+                <th>Hover State</th>
+                <th>Focus State</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Primary</strong></td>
+                <td>Darker maroon background (#3a0000)</td>
+                <td>Visible focus ring (outline) around the button</td>
+              </tr>
+              <tr>
+                <td><strong>Secondary</strong></td>
+                <td>Darker background shade</td>
+                <td>Visible focus ring (outline) around the button</td>
+              </tr>
+              <tr>
+                <td><strong>Outline</strong></td>
+                <td>Filled maroon background with white text</td>
+                <td>Visible focus ring (outline) around the button</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>Accessibility</h2>
+        <ul class="feature-list">
+          <li>Use <code>&lt;a&gt;</code> elements for buttons that navigate to a new page and <code>&lt;button&gt;</code> elements for actions that do not navigate.</li>
+          <li>Button text must be descriptive and clearly communicate the action. Avoid vague labels like "Click here" or "Submit."</li>
+          <li>Ensure buttons have sufficient color contrast &mdash; at least 4.5:1 for text against the button background, and 3:1 for the button against its surrounding background.</li>
+          <li>All buttons must have a visible focus indicator for keyboard users.</li>
+          <li>Buttons should have a minimum target size of 44x44 CSS pixels for touch accessibility.</li>
+          <li>If a button opens a new window, include <code>aria-label</code> text indicating this, or add visible text such as "(opens in new tab)."</li>
+        </ul>
+
+        <div class="info-box info">
+          <p><strong>Reference:</strong> For interactive examples and the latest code, visit the <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Aggie UX Component Library</a>.</p>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section"><h4>Aggie UX</h4><a href="../index.html">Welcome</a><a href="../getting-started.html">Getting Started</a><a href="../components.html">Components</a><a href="../templates.html">Templates</a></div>
+      <div class="footer-section"><h4>Resources</h4><a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a><a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a><a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a></div>
+      <div class="footer-section"><h4>Contact</h4><a href="mailto:web@tamu.edu">web@tamu.edu</a><p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p></div>
+    </div>
+    <div class="footer-bottom"><p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p></div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

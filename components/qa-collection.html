@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Q&amp;A Collection component - Aggie UX Texas A&amp;M Web Design System. A specialized component for displaying question and answer pairs.">
+  <title>Q&amp;A Collection - Components | Aggie UX Design System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23500000' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>AUX</text></svg>">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html" class="active">Components</a>
+        <a href="../navigation.html">Navigation</a>
+        <a href="../templates.html">Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Components navigation">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Components</div>
+        <ul class="sidebar-nav">
+          <li><a href="accordion.html">Accordion Group</a></li>
+          <li><a href="alert.html">Alert</a></li>
+          <li><a href="breadcrumbs.html">Breadcrumbs</a></li>
+          <li><a href="button-slab.html">Button Slab</a></li>
+          <li><a href="callout.html">Callout</a></li>
+          <li><a href="cards.html">Cards</a></li>
+          <li><a href="contact-cards.html">Contact Cards</a></li>
+          <li><a href="cta-feature.html">CTA Feature</a></li>
+          <li><a href="cta-links.html">CTA Links</a></li>
+          <li><a href="custom-content.html">Custom Content</a></li>
+          <li><a href="heading-groups.html">Heading Groups</a></li>
+          <li><a href="icon-list.html">Icon List</a></li>
+          <li><a href="link-list.html">Link List</a></li>
+          <li><a href="link-slab.html">Link Slab</a></li>
+          <li><a href="marketing-callout.html">Marketing Callout</a></li>
+          <li><a href="media-feature.html">Media Feature</a></li>
+          <li><a href="media-slab.html">Media Slab</a></li>
+          <li><a href="page-headers.html">Page Headers</a></li>
+          <li><a href="qa-collection.html" class="active">Q&amp;A Collection</a></li>
+          <li><a href="sidebar-components.html">Sidebar Components</a></li>
+          <li><a href="split-feature.html">Split Feature</a></li>
+          <li><a href="standalone-blockquote.html">Standalone Blockquote</a></li>
+          <li><a href="testimonial.html">Testimonial Collection</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+      <h1>Q&amp;A Collection</h1>
+
+      <p>The Q&amp;A collection is a specialized component for displaying question and answer pairs. It is commonly used for FAQ (Frequently Asked Questions) sections and provides a clean, structured format for presenting informational content in a conversational question-and-answer style.</p>
+
+      <div class="info-box">
+        <p><strong>Common usage:</strong> Q&amp;A collections are ideal for FAQ pages, admissions information, program details and any content where users are likely to have specific questions that need direct answers.</p>
+      </div>
+
+      <!-- Overview -->
+      <section class="section">
+        <h2>Overview</h2>
+        <p>The Q&amp;A collection presents content as a series of question-and-answer pairs. Each pair features a prominently displayed question followed by a detailed answer. This format is effective because:</p>
+        <ul>
+          <li>Users can quickly scan questions to find relevant information</li>
+          <li>The conversational format feels approachable and user-friendly</li>
+          <li>Content is naturally organized into digestible sections</li>
+          <li>Search engines can index the structured content effectively</li>
+        </ul>
+      </section>
+
+      <!-- Anatomy -->
+      <section class="section">
+        <h2>Anatomy</h2>
+        <p>A Q&amp;A collection consists of:</p>
+        <ul>
+          <li><strong>Heading Group</strong> (optional) &mdash; An introductory heading for the collection (e.g., "Frequently Asked Questions").</li>
+          <li><strong>Q&amp;A Pairs</strong> &mdash; One or more question-and-answer items, each containing:
+            <ul>
+              <li><strong>Question</strong> &mdash; The question text, typically styled as a heading.</li>
+              <li><strong>Answer</strong> &mdash; The answer content, which can include paragraphs, lists, links and other inline content.</li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Example -->
+      <section class="section">
+        <h2>Example</h2>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Q&amp;A Collection Example</div>
+          <div class="component-preview-body">
+            <div style="max-width: 700px; margin: 0 auto; padding: 2rem;">
+              <h3 style="margin: 0 0 1.5rem; font-size: 1.75rem; text-align: center;">Frequently Asked Questions</h3>
+
+              <div style="margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid #e9ecef;">
+                <h4 style="margin: 0 0 0.75rem; font-size: 1.1rem; color: #500000;">What are the admission requirements for Texas A&amp;M?</h4>
+                <p style="margin: 0; color: #333; line-height: 1.6;">Admission requirements vary by program and applicant type. Generally, first-time freshmen should have a strong academic record, competitive test scores and a well-rounded application including essays and extracurricular activities. Visit the Admissions website for detailed requirements specific to your situation.</p>
+              </div>
+
+              <div style="margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid #e9ecef;">
+                <h4 style="margin: 0 0 0.75rem; font-size: 1.1rem; color: #500000;">When is the application deadline?</h4>
+                <p style="margin: 0; color: #333; line-height: 1.6;">The priority application deadline for first-time freshmen is December 1 for the following fall semester. Some programs may have earlier deadlines. Transfer and graduate application deadlines vary by college and program. Check with your intended college for specific dates.</p>
+              </div>
+
+              <div style="margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid #e9ecef;">
+                <h4 style="margin: 0 0 0.75rem; font-size: 1.1rem; color: #500000;">What financial aid options are available?</h4>
+                <p style="margin: 0; color: #333; line-height: 1.6;">Texas A&amp;M offers a comprehensive financial aid program including scholarships, grants, loans and work-study opportunities. To be considered for need-based aid, complete the FAFSA (Free Application for Federal Student Aid) as early as possible. The university also offers numerous merit-based scholarships through individual colleges and departments.</p>
+              </div>
+
+              <div style="margin-bottom: 0;">
+                <h4 style="margin: 0 0 0.75rem; font-size: 1.1rem; color: #500000;">Is campus housing guaranteed for freshmen?</h4>
+                <p style="margin: 0; color: #333; line-height: 1.6;">While campus housing is not guaranteed, Texas A&amp;M strongly encourages first-year students to live on campus. Housing assignments are made on a first-come, first-served basis, so early application is recommended. The university offers a variety of residence hall options to fit different preferences and budgets.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HTML Structure -->
+      <section class="section">
+        <h2>HTML Structure</h2>
+        <pre><code>&lt;section class="aux-qa-collection"&gt;
+  &lt;div class="aux-heading-group"&gt;
+    &lt;h2 class="aux-heading-group__heading"&gt;Frequently Asked Questions&lt;/h2&gt;
+  &lt;/div&gt;
+
+  &lt;div class="aux-qa-collection__items"&gt;
+    &lt;div class="aux-qa-pair"&gt;
+      &lt;h3 class="aux-qa-pair__question"&gt;
+        What are the admission requirements for Texas A&amp;amp;M?
+      &lt;/h3&gt;
+      &lt;div class="aux-qa-pair__answer"&gt;
+        &lt;p&gt;Admission requirements vary by program and applicant type.
+        Generally, first-time freshmen should have a strong academic
+        record, competitive test scores and a well-rounded application.&lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;div class="aux-qa-pair"&gt;
+      &lt;h3 class="aux-qa-pair__question"&gt;
+        When is the application deadline?
+      &lt;/h3&gt;
+      &lt;div class="aux-qa-pair__answer"&gt;
+        &lt;p&gt;The priority application deadline for first-time freshmen
+        is December 1 for the following fall semester.&lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;</code></pre>
+      </section>
+
+      <!-- Rich Answers -->
+      <section class="section">
+        <h2>Rich Answer Content</h2>
+        <p>Answers in a Q&amp;A pair can contain rich content beyond plain paragraphs:</p>
+        <ul>
+          <li>Multiple paragraphs</li>
+          <li>Bulleted or numbered lists</li>
+          <li>Links to related resources</li>
+          <li>Bold or emphasized text</li>
+          <li>Inline code or data</li>
+        </ul>
+        <p>However, answers should not contain headings, images, tables or other complex components. Keep the content focused and concise.</p>
+      </section>
+
+      <!-- Best Practices -->
+      <section class="section">
+        <h2>Best Practices</h2>
+        <ul>
+          <li>Write questions from the user's perspective &mdash; use "I" or "my" where appropriate (e.g., "How do I apply?").</li>
+          <li>Keep answers focused and actionable; link to detailed pages for lengthy explanations.</li>
+          <li>Order questions by relevance or frequency, with the most common questions first.</li>
+          <li>Limit Q&amp;A collections to a manageable number of items (typically 5&ndash;10 per section).</li>
+          <li>Use heading tags for questions to maintain proper document structure and accessibility.</li>
+          <li>Consider combining with an accordion component if the Q&amp;A list is very long.</li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section"><h4>Aggie UX</h4><a href="../index.html">Welcome</a><a href="../getting-started.html">Getting Started</a><a href="../components.html">Components</a><a href="../templates.html">Templates</a></div>
+      <div class="footer-section"><h4>Resources</h4><a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a><a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a><a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a></div>
+      <div class="footer-section"><h4>Contact</h4><a href="mailto:web@tamu.edu">web@tamu.edu</a><p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p></div>
+    </div>
+    <div class="footer-bottom"><p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p></div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

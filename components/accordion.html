@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Accordion Group component documentation for the Aggie UX Texas A&amp;M Web Design System.">
+  <title>Accordion Group | Aggie UX Components</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23500000' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>AUX</text></svg>">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html" class="active">Components</a>
+        <a href="../navigation.html">Navigation</a>
+        <a href="../templates.html">Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Components navigation">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Components</div>
+        <ul class="sidebar-nav">
+          <li><a href="accordion.html" class="active">Accordion Group</a></li>
+          <li><a href="alert.html">Alert</a></li>
+          <li><a href="breadcrumbs.html">Breadcrumbs</a></li>
+          <li><a href="button-slab.html">Button Slab</a></li>
+          <li><a href="callout.html">Callout</a></li>
+          <li><a href="cards.html">Cards</a></li>
+          <li><a href="contact-cards.html">Contact Cards</a></li>
+          <li><a href="cta-feature.html">CTA Feature</a></li>
+          <li><a href="cta-links.html">CTA Links</a></li>
+          <li><a href="custom-content.html">Custom Content</a></li>
+          <li><a href="heading-groups.html">Heading Groups</a></li>
+          <li><a href="icon-list.html">Icon List</a></li>
+          <li><a href="link-list.html">Link List</a></li>
+          <li><a href="link-slab.html">Link Slab</a></li>
+          <li><a href="marketing-callout.html">Marketing Callout</a></li>
+          <li><a href="media-feature.html">Media Feature</a></li>
+          <li><a href="media-slab.html">Media Slab</a></li>
+          <li><a href="page-headers.html">Page Headers</a></li>
+          <li><a href="qa-collection.html">Q&amp;A Collection</a></li>
+          <li><a href="sidebar-components.html">Sidebar Components</a></li>
+          <li><a href="split-feature.html">Split Feature</a></li>
+          <li><a href="standalone-blockquote.html">Standalone Blockquote</a></li>
+          <li><a href="testimonial.html">Testimonial Collection</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+      <section class="section">
+        <h1>Accordion Group</h1>
+        <p>Accordions are vertically stacked, interactive headings that can be clicked to reveal or hide associated content sections. An <strong>accordion group</strong> is a collection of multiple accordions displayed together, allowing users to expand or collapse individual sections as needed.</p>
+
+        <div class="info-box warning">
+          <p><strong>Use with caution:</strong> Search engines may not read or index content that is hidden inside collapsed accordions. Avoid placing critical content exclusively within accordion panels if SEO visibility is important for that content.</p>
+        </div>
+
+        <h2>When to Use</h2>
+        <ul class="feature-list">
+          <li>To organize large amounts of content into manageable, scannable sections</li>
+          <li>For FAQ pages or sections with many distinct topics</li>
+          <li>When users need to quickly find specific information without scrolling through everything</li>
+          <li>Inside custom content areas to break up long-form text</li>
+        </ul>
+
+        <h2>When Not to Use</h2>
+        <ul>
+          <li>When users need to see all content at once for comparison</li>
+          <li>When there is only one or two items &mdash; consider using standard headings and paragraphs instead</li>
+          <li>For content that is essential and must be visible to search engines</li>
+        </ul>
+
+        <h2>Live Demo</h2>
+        <p>The following example demonstrates a working accordion group using native HTML <code>&lt;details&gt;</code> and <code>&lt;summary&gt;</code> elements:</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Accordion Group Example</div>
+          <div class="component-preview-body">
+            <details style="border: 1px solid #dee2e6; border-radius: 4px; margin-bottom: 0.5rem;">
+              <summary style="padding: 1rem; cursor: pointer; font-weight: 600; background: #f8f9fa; list-style: none;">
+                What is Aggie UX?
+              </summary>
+              <div style="padding: 1rem; border-top: 1px solid #dee2e6;">
+                <p style="margin: 0;">Aggie UX is Texas A&amp;M University's web design system. It provides a unified framework of components, templates, and guidance for building consistent, accessible, and brand-compliant websites.</p>
+              </div>
+            </details>
+            <details style="border: 1px solid #dee2e6; border-radius: 4px; margin-bottom: 0.5rem;">
+              <summary style="padding: 1rem; cursor: pointer; font-weight: 600; background: #f8f9fa; list-style: none;">
+                How do I get started?
+              </summary>
+              <div style="padding: 1rem; border-top: 1px solid #dee2e6;">
+                <p style="margin: 0;">You can get started by visiting the Component Library at aggieux.tamu.edu, using the Figma design system for mockups, or working within Cascade CMS or WordPress with integrated Aggie UX components.</p>
+              </div>
+            </details>
+            <details style="border: 1px solid #dee2e6; border-radius: 4px; margin-bottom: 0.5rem;">
+              <summary style="padding: 1rem; cursor: pointer; font-weight: 600; background: #f8f9fa; list-style: none;">
+                Is Aggie UX accessible?
+              </summary>
+              <div style="padding: 1rem; border-top: 1px solid #dee2e6;">
+                <p style="margin: 0;">Yes. Aggie UX is built with WCAG 2.1 Level AA compliance in mind. Every component is designed and tested for accessibility, including keyboard navigation, screen reader support, and sufficient color contrast.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+
+        <h2>HTML Example</h2>
+        <p>The Aggie UX accordion group uses specific class names for styling. Below is the recommended HTML structure:</p>
+
+        <pre><code>&lt;div class="aux-accordion-group"&gt;
+  &lt;div class="aux-accordion"&gt;
+    &lt;h3 class="aux-accordion__heading"&gt;
+      &lt;button
+        class="aux-accordion__trigger"
+        aria-expanded="false"
+        aria-controls="accordion-panel-1"
+        id="accordion-header-1"&gt;
+        Accordion Item Title
+        &lt;span class="aux-accordion__icon" aria-hidden="true"&gt;&lt;/span&gt;
+      &lt;/button&gt;
+    &lt;/h3&gt;
+    &lt;div
+      class="aux-accordion__panel"
+      id="accordion-panel-1"
+      role="region"
+      aria-labelledby="accordion-header-1"
+      hidden&gt;
+      &lt;div class="aux-accordion__content"&gt;
+        &lt;p&gt;Accordion panel content goes here.&lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class="aux-accordion"&gt;
+    &lt;h3 class="aux-accordion__heading"&gt;
+      &lt;button
+        class="aux-accordion__trigger"
+        aria-expanded="false"
+        aria-controls="accordion-panel-2"
+        id="accordion-header-2"&gt;
+        Another Accordion Item
+        &lt;span class="aux-accordion__icon" aria-hidden="true"&gt;&lt;/span&gt;
+      &lt;/button&gt;
+    &lt;/h3&gt;
+    &lt;div
+      class="aux-accordion__panel"
+      id="accordion-panel-2"
+      role="region"
+      aria-labelledby="accordion-header-2"
+      hidden&gt;
+      &lt;div class="aux-accordion__content"&gt;
+        &lt;p&gt;More accordion content here.&lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+
+        <h2>Using Inside Custom Content</h2>
+        <p>Accordion groups can be placed inside custom content areas to help organize supplementary information within longer pages. When embedding accordions within custom content, ensure the heading levels within the accordion follow the surrounding document's heading hierarchy.</p>
+
+        <h2>Accessibility</h2>
+        <p>Accordion components must meet the following accessibility requirements:</p>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Requirement</th>
+                <th>Details</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>aria-expanded</strong></td>
+                <td>The trigger button must have <code>aria-expanded</code> set to <code>true</code> when the panel is open and <code>false</code> when closed.</td>
+              </tr>
+              <tr>
+                <td><strong>aria-controls</strong></td>
+                <td>The trigger button must reference the associated panel's <code>id</code> via <code>aria-controls</code>.</td>
+              </tr>
+              <tr>
+                <td><strong>role="region"</strong></td>
+                <td>Each accordion panel should have <code>role="region"</code> and be labeled by its heading using <code>aria-labelledby</code>.</td>
+              </tr>
+              <tr>
+                <td><strong>Keyboard Navigation</strong></td>
+                <td>Users must be able to navigate between accordion triggers using <kbd>Tab</kbd> and toggle panels with <kbd>Enter</kbd> or <kbd>Space</kbd>.</td>
+              </tr>
+              <tr>
+                <td><strong>Focus Management</strong></td>
+                <td>Focus must remain on the trigger button after toggling the panel. Focus should not move into the panel automatically.</td>
+              </tr>
+              <tr>
+                <td><strong>Heading Level</strong></td>
+                <td>Accordion headings must use the appropriate heading level to maintain document hierarchy. Do not skip heading levels.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="info-box info">
+          <p><strong>Reference:</strong> For interactive examples and the latest code, visit the <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Aggie UX Component Library</a>.</p>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section"><h4>Aggie UX</h4><a href="../index.html">Welcome</a><a href="../getting-started.html">Getting Started</a><a href="../components.html">Components</a><a href="../templates.html">Templates</a></div>
+      <div class="footer-section"><h4>Resources</h4><a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a><a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a><a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a></div>
+      <div class="footer-section"><h4>Contact</h4><a href="mailto:web@tamu.edu">web@tamu.edu</a><p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p></div>
+    </div>
+    <div class="footer-bottom"><p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p></div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

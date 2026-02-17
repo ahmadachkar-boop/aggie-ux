@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Backgrounds - Aggie UX Design System</title>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="../index.html">Welcome</a></li>
+          <li><a href="../getting-started.html" class="active">Getting Started</a></li>
+          <li><a href="../components.html">Components</a></li>
+          <li><a href="../navigation.html">Navigation</a></li>
+          <li><a href="../templates.html">Templates</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Layout -->
+  <div class="content-wrapper">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Getting Started navigation">
+      <nav>
+        <h3>Getting Started</h3>
+        <ul>
+          <li><a href="../getting-started.html">Getting Started with Aggie UX</a></li>
+          <li><a href="fonts.html">Aggie UX Fonts</a></li>
+          <li><a href="icons.html">Using Icons</a></li>
+          <li><a href="colors.html">Colors</a></li>
+          <li><a href="section-styles.html">Section Styles</a></li>
+          <li><a href="backgrounds.html" class="active">Backgrounds</a></li>
+          <li><a href="accessible-headings.html">Accessible Headings</a></li>
+          <li><a href="utilities.html">Margins &amp; Paddings</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" role="main">
+      <h1>Backgrounds</h1>
+
+      <p>Background options in Aggie UX create visual variety and establish content hierarchy across your pages. By varying backgrounds between sections, you can guide users through your content and create a dynamic, engaging experience.</p>
+
+      <p>Backgrounds can be paired with any of the three <a href="section-styles.html">section styles</a> (Default, Bold, and Elegant) to achieve the desired visual tone.</p>
+
+      <!-- Solid Color Backgrounds -->
+      <section>
+        <h2>Solid Color Backgrounds</h2>
+        <p>Solid color backgrounds are the simplest way to differentiate sections and create visual rhythm. Use brand colors to reinforce the Texas A&amp;M identity or neutral tones for subtle separation.</p>
+
+        <h3>Brand Color Backgrounds</h3>
+        <div class="component-preview">
+          <div style="padding: 2rem; background-color: #500000; color: #FFFFFF; border-radius: 4px; margin-bottom: 1rem;">
+            <h4 style="margin-top: 0; color: #FFFFFF;">Maroon Background</h4>
+            <p style="margin-bottom: 0;">Use <code style="color: #f8d7da;">.bg-maroon</code> for high-impact sections with white text.</p>
+          </div>
+          <div style="padding: 2rem; background-color: #332C2C; color: #FFFFFF; border-radius: 4px; margin-bottom: 1rem;">
+            <h4 style="margin-top: 0; color: #FFFFFF;">Dark Background</h4>
+            <p style="margin-bottom: 0;">Use <code style="color: #f8d7da;">.bg-dark</code> for dramatic contrast with white text.</p>
+          </div>
+          <div style="padding: 2rem; background-color: #003C71; color: #FFFFFF; border-radius: 4px; margin-bottom: 1rem;">
+            <h4 style="margin-top: 0; color: #FFFFFF;">Blue Background</h4>
+            <p style="margin-bottom: 0;">Use <code style="color: #cce5ff;">.bg-blue</code> for accent sections with white text.</p>
+          </div>
+        </div>
+
+        <pre><code>&lt;section class="bg-maroon"&gt;
+  &lt;h2&gt;Section with Maroon Background&lt;/h2&gt;
+  &lt;p&gt;Content with white text on maroon.&lt;/p&gt;
+&lt;/section&gt;
+
+&lt;section class="bg-dark"&gt;
+  &lt;h2&gt;Section with Dark Background&lt;/h2&gt;
+  &lt;p&gt;Content with white text on dark.&lt;/p&gt;
+&lt;/section&gt;
+
+&lt;section class="bg-blue"&gt;
+  &lt;h2&gt;Section with Blue Background&lt;/h2&gt;
+  &lt;p&gt;Content with white text on blue.&lt;/p&gt;
+&lt;/section&gt;</code></pre>
+
+        <h3>Neutral Backgrounds</h3>
+        <div class="component-preview">
+          <div style="padding: 2rem; background-color: #FFFFFF; border: 1px solid #dee2e6; border-radius: 4px; margin-bottom: 1rem;">
+            <h4 style="margin-top: 0;">White Background</h4>
+            <p style="margin-bottom: 0;">Use <code>.bg-white</code> for standard content areas. This is the default.</p>
+          </div>
+          <div style="padding: 2rem; background-color: #F8F9FA; border-radius: 4px; margin-bottom: 1rem;">
+            <h4 style="margin-top: 0;">Light Gray Background</h4>
+            <p style="margin-bottom: 0;">Use <code>.bg-light</code> for subtle section separation without strong contrast.</p>
+          </div>
+          <div style="padding: 2rem; background-color: #E9ECEF; border-radius: 4px;">
+            <h4 style="margin-top: 0;">Gray Background</h4>
+            <p style="margin-bottom: 0;">Use <code>.bg-gray</code> for a slightly stronger neutral separation.</p>
+          </div>
+        </div>
+
+        <pre><code>&lt;section class="bg-white"&gt;...&lt;/section&gt;
+&lt;section class="bg-light"&gt;...&lt;/section&gt;
+&lt;section class="bg-gray"&gt;...&lt;/section&gt;</code></pre>
+      </section>
+
+      <!-- Image Backgrounds -->
+      <section>
+        <h2>Image Backgrounds</h2>
+        <p>Image backgrounds add depth and context to your sections. Always use a color overlay to ensure text readability and sufficient contrast for accessibility compliance.</p>
+
+        <div class="component-preview">
+          <div style="padding: 3rem 2rem; background-color: #500000; background-image: linear-gradient(rgba(80, 0, 0, 0.8), rgba(80, 0, 0, 0.8)); color: #FFFFFF; border-radius: 4px; text-align: center;">
+            <h4 style="margin-top: 0; color: #FFFFFF;">Image Background with Overlay</h4>
+            <p style="margin-bottom: 0;">A maroon overlay ensures text remains readable over any background image.</p>
+          </div>
+        </div>
+
+        <pre><code>&lt;section class="bg-image" style="background-image: url('path/to/image.jpg');"&gt;
+  &lt;div class="bg-overlay bg-overlay-maroon"&gt;
+    &lt;h2&gt;Section Title&lt;/h2&gt;
+    &lt;p&gt;Content over the image background.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/section&gt;</code></pre>
+
+        <h3>Overlay Options</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Class</th>
+              <th>Effect</th>
+              <th>Text Color</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>.bg-overlay-maroon</code></td>
+              <td>Semi-transparent maroon overlay</td>
+              <td>White</td>
+            </tr>
+            <tr>
+              <td><code>.bg-overlay-dark</code></td>
+              <td>Semi-transparent dark overlay</td>
+              <td>White</td>
+            </tr>
+            <tr>
+              <td><code>.bg-overlay-light</code></td>
+              <td>Semi-transparent white overlay</td>
+              <td>Dark</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>Best Practices for Image Backgrounds</h3>
+        <ul>
+          <li>Always use an overlay to maintain text readability.</li>
+          <li>Optimize images for web (compress to reduce file size).</li>
+          <li>Provide a fallback background color in case the image fails to load.</li>
+          <li>Use high-resolution images (at least 1920px wide) for full-width sections.</li>
+          <li>Avoid images with busy patterns that compete with overlaid text.</li>
+        </ul>
+      </section>
+
+      <!-- Gradient Backgrounds -->
+      <section>
+        <h2>Gradient Backgrounds</h2>
+        <p>Gradient backgrounds provide a modern, polished look. Aggie UX offers predefined gradient classes that use brand-appropriate colors.</p>
+
+        <div class="component-preview">
+          <div style="padding: 2rem; background: linear-gradient(135deg, #500000, #732d2d); color: #FFFFFF; border-radius: 4px; margin-bottom: 1rem;">
+            <h4 style="margin-top: 0; color: #FFFFFF;">Maroon Gradient</h4>
+            <p style="margin-bottom: 0;">A gradient from deep maroon to a lighter maroon tone.</p>
+          </div>
+          <div style="padding: 2rem; background: linear-gradient(135deg, #332C2C, #500000); color: #FFFFFF; border-radius: 4px; margin-bottom: 1rem;">
+            <h4 style="margin-top: 0; color: #FFFFFF;">Dark to Maroon Gradient</h4>
+            <p style="margin-bottom: 0;">A gradient transitioning from dark to maroon.</p>
+          </div>
+          <div style="padding: 2rem; background: linear-gradient(135deg, #003C71, #500000); color: #FFFFFF; border-radius: 4px;">
+            <h4 style="margin-top: 0; color: #FFFFFF;">Blue to Maroon Gradient</h4>
+            <p style="margin-bottom: 0;">A gradient blending the secondary blue into the primary maroon.</p>
+          </div>
+        </div>
+
+        <pre><code>&lt;section class="bg-gradient-maroon"&gt;
+  &lt;h2&gt;Maroon Gradient Section&lt;/h2&gt;
+&lt;/section&gt;
+
+&lt;section class="bg-gradient-dark-maroon"&gt;
+  &lt;h2&gt;Dark to Maroon Gradient&lt;/h2&gt;
+&lt;/section&gt;
+
+&lt;section class="bg-gradient-blue-maroon"&gt;
+  &lt;h2&gt;Blue to Maroon Gradient&lt;/h2&gt;
+&lt;/section&gt;</code></pre>
+      </section>
+
+      <!-- Pairing with Section Styles -->
+      <section>
+        <h2>Pairing with Section Styles</h2>
+        <p>Backgrounds work seamlessly with all three <a href="section-styles.html">section styles</a>. Here are recommended pairings:</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Section Style</th>
+              <th>Recommended Backgrounds</th>
+              <th>Use Case</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Default</strong></td>
+              <td>White, Light Gray, Gray</td>
+              <td>General informational content</td>
+            </tr>
+            <tr>
+              <td><strong>Bold</strong></td>
+              <td>Maroon, Dark, Gradients, Images with overlay</td>
+              <td>Hero sections, calls to action, marketing</td>
+            </tr>
+            <tr>
+              <td><strong>Elegant</strong></td>
+              <td>White, Light Gray, subtle images with light overlay</td>
+              <td>Academic content, research highlights</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Accessibility -->
+      <section>
+        <h2>Accessibility Considerations</h2>
+        <ul>
+          <li>Always ensure text has sufficient contrast against its background (WCAG 2.1 AA: 4.5:1 for normal text, 3:1 for large text).</li>
+          <li>When using image backgrounds, always include an overlay for text readability.</li>
+          <li>Avoid placing critical information in background images&mdash;users with images disabled or using assistive technologies may not see them.</li>
+          <li>Test color combinations with a contrast checker tool before deploying.</li>
+          <li>Consider users with motion sensitivity when using animated or video backgrounds.</li>
+        </ul>
+      </section>
+    </main>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section">
+        <h4>Aggie UX</h4>
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html">Components</a>
+        <a href="../templates.html">Templates</a>
+      </div>
+      <div class="footer-section">
+        <h4>Resources</h4>
+        <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a>
+        <a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a>
+        <a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <a href="mailto:web@tamu.edu">web@tamu.edu</a>
+        <p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Callout component documentation for the Aggie UX Texas A&amp;M Web Design System.">
+  <title>Callout | Aggie UX Components</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23500000' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>AUX</text></svg>">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html" class="active">Components</a>
+        <a href="../navigation.html">Navigation</a>
+        <a href="../templates.html">Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Components navigation">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Components</div>
+        <ul class="sidebar-nav">
+          <li><a href="accordion.html">Accordion Group</a></li>
+          <li><a href="alert.html">Alert</a></li>
+          <li><a href="breadcrumbs.html">Breadcrumbs</a></li>
+          <li><a href="button-slab.html">Button Slab</a></li>
+          <li><a href="callout.html" class="active">Callout</a></li>
+          <li><a href="cards.html">Cards</a></li>
+          <li><a href="contact-cards.html">Contact Cards</a></li>
+          <li><a href="cta-feature.html">CTA Feature</a></li>
+          <li><a href="cta-links.html">CTA Links</a></li>
+          <li><a href="custom-content.html">Custom Content</a></li>
+          <li><a href="heading-groups.html">Heading Groups</a></li>
+          <li><a href="icon-list.html">Icon List</a></li>
+          <li><a href="link-list.html">Link List</a></li>
+          <li><a href="link-slab.html">Link Slab</a></li>
+          <li><a href="marketing-callout.html">Marketing Callout</a></li>
+          <li><a href="media-feature.html">Media Feature</a></li>
+          <li><a href="media-slab.html">Media Slab</a></li>
+          <li><a href="page-headers.html">Page Headers</a></li>
+          <li><a href="qa-collection.html">Q&amp;A Collection</a></li>
+          <li><a href="sidebar-components.html">Sidebar Components</a></li>
+          <li><a href="split-feature.html">Split Feature</a></li>
+          <li><a href="standalone-blockquote.html">Standalone Blockquote</a></li>
+          <li><a href="testimonial.html">Testimonial Collection</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+      <section class="section">
+        <h1>Callout</h1>
+        <p>A callout highlights one piece of content with one or two links, displayed as a linked heading, button(s), or link(s). Callouts are designed to draw attention to important content and always include a call-to-action (CTA) option. They support optional superheaders and subheaders for added context, and can include an icon as a media option.</p>
+
+        <h2>Anatomy</h2>
+        <p>A callout component consists of the following elements:</p>
+        <ul class="feature-list">
+          <li><strong>Superheader</strong> (optional) &mdash; A small label or category above the heading</li>
+          <li><strong>Heading</strong> (required) &mdash; The primary linked heading text</li>
+          <li><strong>Subheader</strong> (optional) &mdash; Additional context beneath the heading</li>
+          <li><strong>Description</strong> (optional) &mdash; A brief paragraph of supporting text</li>
+          <li><strong>CTA</strong> (required) &mdash; One or two call-to-action buttons or links</li>
+          <li><strong>Icon</strong> (optional) &mdash; A decorative icon to complement the content</li>
+        </ul>
+
+        <h2>Standard Callout</h2>
+        <p>The standard callout is a vertically stacked layout with centered or left-aligned content.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Standard Callout</div>
+          <div class="component-preview-body">
+            <div style="background-color: #f8f9fa; padding: 2rem; border-radius: 4px; text-align: center; border-left: 4px solid #500000;">
+              <p style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; color: #6c757d; margin-bottom: 0.25rem;">Admissions</p>
+              <h3 style="margin-top: 0; margin-bottom: 0.5rem;"><a href="#" style="color: #500000; text-decoration: none;">Start Your Application Today</a></h3>
+              <p style="color: #332C2C; margin-bottom: 0.25rem; font-size: 0.9rem;">Fall 2026 Applications Now Open</p>
+              <p style="color: #6c757d; margin-bottom: 1.5rem;">Join the Aggie family. Our streamlined application process makes it easy to take the first step toward your future at Texas A&amp;M University.</p>
+              <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <a href="#" style="display: inline-block; padding: 0.6rem 1.5rem; background-color: #500000; color: #ffffff; text-decoration: none; font-weight: 600; border-radius: 4px; font-size: 0.9rem;">Apply Now</a>
+                <a href="#" style="display: inline-block; padding: 0.6rem 1.5rem; background-color: transparent; color: #500000; text-decoration: none; font-weight: 600; border-radius: 4px; font-size: 0.9rem; border: 2px solid #500000;">Learn More</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <pre><code>&lt;div class="aux-callout"&gt;
+  &lt;div class="aux-callout__content"&gt;
+    &lt;span class="aux-callout__superheader"&gt;Admissions&lt;/span&gt;
+    &lt;h2 class="aux-callout__heading"&gt;
+      &lt;a href="/apply" class="aux-callout__link"&gt;Start Your Application Today&lt;/a&gt;
+    &lt;/h2&gt;
+    &lt;span class="aux-callout__subheader"&gt;Fall 2026 Applications Now Open&lt;/span&gt;
+    &lt;p class="aux-callout__description"&gt;
+      Join the Aggie family. Our streamlined application process makes it easy
+      to take the first step toward your future at Texas A&amp;M University.
+    &lt;/p&gt;
+    &lt;div class="aux-callout__actions"&gt;
+      &lt;a href="/apply" class="aux-button aux-button--primary"&gt;Apply Now&lt;/a&gt;
+      &lt;a href="/admissions" class="aux-button aux-button--outline"&gt;Learn More&lt;/a&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+
+        <h2>Inline Callout</h2>
+        <p>The inline callout displays the icon and content side by side in a horizontal layout. This variant is useful for smaller, more compact callouts within content areas.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Inline Callout with Icon</div>
+          <div class="component-preview-body">
+            <div style="display: flex; gap: 1.5rem; align-items: flex-start; background-color: #f8f9fa; padding: 1.5rem; border-radius: 4px; border-left: 4px solid #500000;">
+              <div style="font-size: 2.5rem; color: #500000; flex-shrink: 0; line-height: 1;" aria-hidden="true">&#9993;</div>
+              <div>
+                <h3 style="margin-top: 0; margin-bottom: 0.5rem;"><a href="#" style="color: #500000; text-decoration: none;">Subscribe to Our Newsletter</a></h3>
+                <p style="color: #6c757d; margin-bottom: 1rem;">Stay up to date with the latest news, events, and announcements from Texas A&amp;M University.</p>
+                <a href="#" style="display: inline-block; padding: 0.5rem 1.25rem; background-color: #500000; color: #ffffff; text-decoration: none; font-weight: 600; border-radius: 4px; font-size: 0.85rem;">Subscribe</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <pre><code>&lt;div class="aux-callout aux-callout--inline"&gt;
+  &lt;div class="aux-callout__icon" aria-hidden="true"&gt;
+    &lt;!-- Icon SVG or icon class --&gt;
+  &lt;/div&gt;
+  &lt;div class="aux-callout__content"&gt;
+    &lt;h2 class="aux-callout__heading"&gt;
+      &lt;a href="/newsletter" class="aux-callout__link"&gt;Subscribe to Our Newsletter&lt;/a&gt;
+    &lt;/h2&gt;
+    &lt;p class="aux-callout__description"&gt;
+      Stay up to date with the latest news, events, and announcements
+      from Texas A&amp;M University.
+    &lt;/p&gt;
+    &lt;div class="aux-callout__actions"&gt;
+      &lt;a href="/newsletter" class="aux-button aux-button--primary"&gt;Subscribe&lt;/a&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+
+        <h2>When to Use</h2>
+        <ul class="feature-list">
+          <li>To highlight a single, important piece of content with a clear CTA</li>
+          <li>To promote key actions such as applications, subscriptions, or event registrations</li>
+          <li>When you need a component that is more prominent than a link but less dominant than a full CTA feature</li>
+        </ul>
+
+        <h2>Accessibility</h2>
+        <ul class="feature-list">
+          <li>The callout heading should use the appropriate heading level to maintain document hierarchy</li>
+          <li>Icons used as decoration must have <code>aria-hidden="true"</code> to prevent screen readers from announcing them</li>
+          <li>CTA buttons and links must have descriptive, meaningful text</li>
+          <li>Ensure sufficient color contrast between text and background</li>
+          <li>If the entire callout is clickable, ensure the click target includes appropriate focus styles and is keyboard accessible</li>
+        </ul>
+
+        <div class="info-box info">
+          <p><strong>Reference:</strong> For interactive examples and the latest code, visit the <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Aggie UX Component Library</a>.</p>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section"><h4>Aggie UX</h4><a href="../index.html">Welcome</a><a href="../getting-started.html">Getting Started</a><a href="../components.html">Components</a><a href="../templates.html">Templates</a></div>
+      <div class="footer-section"><h4>Resources</h4><a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a><a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a><a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a></div>
+      <div class="footer-section"><h4>Contact</h4><a href="mailto:web@tamu.edu">web@tamu.edu</a><p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p></div>
+    </div>
+    <div class="footer-bottom"><p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p></div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

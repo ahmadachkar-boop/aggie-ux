@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sidebar filters component documentation for the Aggie UX design system. Filter interfaces for directories, news feeds, and content collections.">
+  <title>Sidebar Filters - Aggie UX Design System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23500000' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>AUX</text></svg>">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html">Components</a>
+        <a href="../navigation.html" class="active">Navigation</a>
+        <a href="../templates.html">Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Navigation section navigation">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Navigation</div>
+        <ul class="sidebar-nav">
+          <li><a href="navigation-components.html">Navigation Components</a></li>
+          <li><a href="sidebar-menu.html">Sidebar Menu</a></li>
+          <li><a href="sidebar-filters.html" class="active">Sidebar Filters</a></li>
+          <li><a href="skip-link.html">Skip Link</a></li>
+          <li><a href="utility-navigation.html">Utility Navigation</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+      <h1>Sidebar Filters</h1>
+
+      <p>Sidebar filters provide a mechanism for narrowing down content on listing pages. They allow users to refine results based on categories, tags, departments, or other attributes relevant to the content collection being viewed.</p>
+
+      <section>
+        <h2>Overview</h2>
+        <p>Filters are used on pages that display collections of content, such as directories, news feeds, event listings, and other aggregated content. They appear in the sidebar area and allow users to select one or more criteria to narrow the displayed results.</p>
+        <ul>
+          <li>Positioned in the left sidebar on listing and directory pages</li>
+          <li>Supports filtering for directories, news feeds, and other content collections</li>
+          <li>Multiple filter categories can be used simultaneously</li>
+          <li>Results update dynamically as filters are applied</li>
+          <li>Clear/reset option to remove all active filters</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Filter Types</h2>
+        <p>Aggie UX supports several types of filter controls depending on the content being filtered:</p>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Filter Type</th>
+                <th>Use Case</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Checkboxes</strong></td>
+                <td>Multi-select filtering where users can choose multiple options (e.g., departments, categories)</td>
+              </tr>
+              <tr>
+                <td><strong>Radio Buttons</strong></td>
+                <td>Single-select filtering where only one option can be active at a time</td>
+              </tr>
+              <tr>
+                <td><strong>Dropdown Select</strong></td>
+                <td>Used when there are many options and space is limited</td>
+              </tr>
+              <tr>
+                <td><strong>Search Input</strong></td>
+                <td>Free-text filtering for names, keywords, or other text-based criteria</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2>Example Filter Interface</h2>
+        <p>Below is an example of a typical sidebar filter interface using checkboxes to filter a directory listing:</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Sidebar Filter Example</div>
+          <div class="component-preview-body">
+            <form aria-label="Filter results">
+              <fieldset style="border: none; padding: 0; margin: 0 0 1.5rem 0;">
+                <legend style="font-weight: 700; font-size: 1rem; margin-bottom: 0.75rem; padding: 0;">Department</legend>
+                <label style="display: block; margin-bottom: 0.5rem; cursor: pointer;">
+                  <input type="checkbox" name="department" value="engineering"> College of Engineering
+                </label>
+                <label style="display: block; margin-bottom: 0.5rem; cursor: pointer;">
+                  <input type="checkbox" name="department" value="liberal-arts"> College of Liberal Arts
+                </label>
+                <label style="display: block; margin-bottom: 0.5rem; cursor: pointer;">
+                  <input type="checkbox" name="department" value="science"> College of Science
+                </label>
+                <label style="display: block; margin-bottom: 0.5rem; cursor: pointer;">
+                  <input type="checkbox" name="department" value="business"> Mays Business School
+                </label>
+                <label style="display: block; margin-bottom: 0.5rem; cursor: pointer;">
+                  <input type="checkbox" name="department" value="education"> College of Education
+                </label>
+              </fieldset>
+
+              <fieldset style="border: none; padding: 0; margin: 0 0 1.5rem 0;">
+                <legend style="font-weight: 700; font-size: 1rem; margin-bottom: 0.75rem; padding: 0;">Role</legend>
+                <label style="display: block; margin-bottom: 0.5rem; cursor: pointer;">
+                  <input type="checkbox" name="role" value="faculty"> Faculty
+                </label>
+                <label style="display: block; margin-bottom: 0.5rem; cursor: pointer;">
+                  <input type="checkbox" name="role" value="staff"> Staff
+                </label>
+                <label style="display: block; margin-bottom: 0.5rem; cursor: pointer;">
+                  <input type="checkbox" name="role" value="graduate"> Graduate Students
+                </label>
+              </fieldset>
+
+              <button type="button" style="background: #500000; color: #fff; border: none; padding: 0.5rem 1.25rem; border-radius: 4px; cursor: pointer; font-size: 0.9rem; margin-right: 0.5rem;">Apply Filters</button>
+              <button type="reset" style="background: none; border: 1px solid #6c757d; padding: 0.5rem 1.25rem; border-radius: 4px; cursor: pointer; font-size: 0.9rem; color: #6c757d;">Clear All</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Implementation</h2>
+        <p>Sidebar filters should be implemented using semantic form elements with proper labels for accessibility:</p>
+
+        <pre><code>&lt;aside class="sidebar-filters" role="complementary" aria-label="Content filters"&gt;
+  &lt;form aria-label="Filter results"&gt;
+    &lt;fieldset&gt;
+      &lt;legend&gt;Department&lt;/legend&gt;
+      &lt;label&gt;
+        &lt;input type="checkbox" name="department" value="engineering"&gt;
+        College of Engineering
+      &lt;/label&gt;
+      &lt;label&gt;
+        &lt;input type="checkbox" name="department" value="liberal-arts"&gt;
+        College of Liberal Arts
+      &lt;/label&gt;
+      &lt;!-- Additional options --&gt;
+    &lt;/fieldset&gt;
+
+    &lt;button type="submit"&gt;Apply Filters&lt;/button&gt;
+    &lt;button type="reset"&gt;Clear All&lt;/button&gt;
+  &lt;/form&gt;
+&lt;/aside&gt;</code></pre>
+      </section>
+
+      <section>
+        <h2>Accessibility Considerations</h2>
+        <ul class="feature-list">
+          <li>Use <code>&lt;fieldset&gt;</code> and <code>&lt;legend&gt;</code> to group related filter options</li>
+          <li>Every input must have an associated <code>&lt;label&gt;</code> element</li>
+          <li>Announce filter results changes to screen readers using <code>aria-live</code> regions</li>
+          <li>Ensure all filter controls are keyboard accessible</li>
+          <li>Provide a clear mechanism to reset all filters</li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section">
+        <h4>Aggie UX</h4>
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html">Components</a>
+        <a href="../templates.html">Templates</a>
+      </div>
+      <div class="footer-section">
+        <h4>Resources</h4>
+        <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a>
+        <a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a>
+        <a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <a href="mailto:web@tamu.edu">web@tamu.edu</a>
+        <p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Headings - Aggie UX Design System</title>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="../index.html">Welcome</a></li>
+          <li><a href="../getting-started.html" class="active">Getting Started</a></li>
+          <li><a href="../components.html">Components</a></li>
+          <li><a href="../navigation.html">Navigation</a></li>
+          <li><a href="../templates.html">Templates</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Layout -->
+  <div class="content-wrapper">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Getting Started navigation">
+      <nav>
+        <h3>Getting Started</h3>
+        <ul>
+          <li><a href="../getting-started.html">Getting Started with Aggie UX</a></li>
+          <li><a href="fonts.html">Aggie UX Fonts</a></li>
+          <li><a href="icons.html">Using Icons</a></li>
+          <li><a href="colors.html">Colors</a></li>
+          <li><a href="section-styles.html">Section Styles</a></li>
+          <li><a href="backgrounds.html">Backgrounds</a></li>
+          <li><a href="accessible-headings.html" class="active">Accessible Headings</a></li>
+          <li><a href="utilities.html">Margins &amp; Paddings</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" role="main">
+      <h1>Accessible Headings</h1>
+
+      <p>Heading levels are one of the most important structural elements for web accessibility. They create an outline of your page content that screen reader users rely on to navigate and understand the page structure. All Texas A&amp;M web properties must follow WCAG 2.1 AA compliance standards for heading usage.</p>
+
+      <!-- Why Headings Matter -->
+      <section>
+        <h2>Why Headings Matter</h2>
+        <p>Screen reader users frequently navigate pages by jumping between headings. When headings follow a logical hierarchy, users can quickly understand the page structure and find the content they need. Poorly structured headings create confusion and make content inaccessible.</p>
+
+        <ul>
+          <li>Headings provide a navigable outline of your page for assistive technology users.</li>
+          <li>Search engines use heading structure to understand and index page content.</li>
+          <li>Visual users scan headings to find relevant sections quickly.</li>
+          <li>Consistent heading levels create predictable, usable experiences for all users.</li>
+        </ul>
+      </section>
+
+      <!-- Heading Rules -->
+      <section>
+        <h2>Heading Hierarchy Rules</h2>
+
+        <h3>Rule 1: Only One h1 Per Page</h3>
+        <p>Every page must have exactly one <code>&lt;h1&gt;</code> element. The <code>&lt;h1&gt;</code> represents the primary topic of the page and should clearly describe the page content.</p>
+
+        <h3>Rule 2: Follow Sequential Order</h3>
+        <p>Headings must follow a logical, sequential hierarchy. You can go from <code>&lt;h1&gt;</code> to <code>&lt;h2&gt;</code> to <code>&lt;h3&gt;</code>, and so on. You may skip heading levels going back up (e.g., from <code>&lt;h4&gt;</code> back to <code>&lt;h2&gt;</code> in a new section), but never skip levels going down.</p>
+
+        <h3>Rule 3: Do Not Skip Levels Going Down</h3>
+        <p>Never jump from <code>&lt;h2&gt;</code> directly to <code>&lt;h4&gt;</code>, or from <code>&lt;h1&gt;</code> to <code>&lt;h3&gt;</code>. Each sublevel must be the next number in sequence.</p>
+
+        <h3>Rule 4: Use Headings for Structure, Not Styling</h3>
+        <p>Never choose a heading level based on its visual appearance. Use CSS classes to control the visual size of headings while maintaining the correct semantic level.</p>
+      </section>
+
+      <!-- Correct Examples -->
+      <section>
+        <h2>Correct Heading Structure</h2>
+        <p>The following example demonstrates a properly structured heading hierarchy.</p>
+
+        <div class="component-preview">
+          <div style="padding: 1.5rem; border: 2px solid #5B6236; border-radius: 4px; background-color: #f0f4e8;">
+            <p style="color: #5B6236; font-weight: 700; margin-top: 0;">Correct</p>
+            <div style="padding-left: 0;">
+              <p style="font-size: 1.75rem; font-weight: 700; margin: 0.25rem 0;">h1: Department of Computer Science</p>
+              <p style="font-size: 1.4rem; font-weight: 700; margin: 0.25rem 0; padding-left: 1.5rem;">h2: Undergraduate Programs</p>
+              <p style="font-size: 1.15rem; font-weight: 700; margin: 0.25rem 0; padding-left: 3rem;">h3: Bachelor of Science</p>
+              <p style="font-size: 1rem; font-weight: 700; margin: 0.25rem 0; padding-left: 4.5rem;">h4: Admission Requirements</p>
+              <p style="font-size: 1rem; font-weight: 700; margin: 0.25rem 0; padding-left: 4.5rem;">h4: Curriculum Overview</p>
+              <p style="font-size: 1.15rem; font-weight: 700; margin: 0.25rem 0; padding-left: 3rem;">h3: Bachelor of Arts</p>
+              <p style="font-size: 1.4rem; font-weight: 700; margin: 0.25rem 0; padding-left: 1.5rem;">h2: Graduate Programs</p>
+              <p style="font-size: 1.15rem; font-weight: 700; margin: 0.25rem 0; padding-left: 3rem;">h3: Master of Science</p>
+              <p style="font-size: 1.15rem; font-weight: 700; margin: 0.25rem 0; padding-left: 3rem;">h3: Doctoral Program</p>
+            </div>
+          </div>
+        </div>
+
+        <pre><code>&lt;h1&gt;Department of Computer Science&lt;/h1&gt;
+
+  &lt;h2&gt;Undergraduate Programs&lt;/h2&gt;
+    &lt;h3&gt;Bachelor of Science&lt;/h3&gt;
+      &lt;h4&gt;Admission Requirements&lt;/h4&gt;
+      &lt;h4&gt;Curriculum Overview&lt;/h4&gt;
+    &lt;h3&gt;Bachelor of Arts&lt;/h3&gt;
+
+  &lt;h2&gt;Graduate Programs&lt;/h2&gt;
+    &lt;h3&gt;Master of Science&lt;/h3&gt;
+    &lt;h3&gt;Doctoral Program&lt;/h3&gt;</code></pre>
+      </section>
+
+      <!-- Incorrect Examples -->
+      <section>
+        <h2>Incorrect Heading Structure</h2>
+        <p>The following examples demonstrate common heading mistakes to avoid.</p>
+
+        <h3>Skipping Heading Levels</h3>
+        <div class="component-preview">
+          <div style="padding: 1.5rem; border: 2px solid #c0392b; border-radius: 4px; background-color: #fdf0ef;">
+            <p style="color: #c0392b; font-weight: 700; margin-top: 0;">Incorrect &mdash; Skipped from h1 to h3</p>
+            <div style="padding-left: 0;">
+              <p style="font-size: 1.75rem; font-weight: 700; margin: 0.25rem 0;">h1: Department of Computer Science</p>
+              <p style="font-size: 1.15rem; font-weight: 700; margin: 0.25rem 0; padding-left: 1.5rem; color: #c0392b;">h3: Undergraduate Programs <span style="font-weight: 400;">(skipped h2!)</span></p>
+              <p style="font-size: 1rem; font-weight: 700; margin: 0.25rem 0; padding-left: 3rem; color: #c0392b;">h5: Bachelor of Science <span style="font-weight: 400;">(skipped h4!)</span></p>
+            </div>
+          </div>
+        </div>
+
+        <h3>Multiple h1 Elements</h3>
+        <div class="component-preview">
+          <div style="padding: 1.5rem; border: 2px solid #c0392b; border-radius: 4px; background-color: #fdf0ef;">
+            <p style="color: #c0392b; font-weight: 700; margin-top: 0;">Incorrect &mdash; Multiple h1 elements</p>
+            <div style="padding-left: 0;">
+              <p style="font-size: 1.75rem; font-weight: 700; margin: 0.25rem 0;">h1: Department of Computer Science</p>
+              <p style="font-size: 1.4rem; font-weight: 700; margin: 0.25rem 0; padding-left: 1.5rem;">h2: Programs</p>
+              <p style="font-size: 1.75rem; font-weight: 700; margin: 0.25rem 0; color: #c0392b;">h1: Research Areas <span style="font-weight: 400;">(second h1!)</span></p>
+            </div>
+          </div>
+        </div>
+
+        <h3>Using Headings for Styling</h3>
+        <div class="component-preview">
+          <div style="padding: 1.5rem; border: 2px solid #c0392b; border-radius: 4px; background-color: #fdf0ef;">
+            <p style="color: #c0392b; font-weight: 700; margin-top: 0;">Incorrect &mdash; Choosing heading level for visual size</p>
+            <pre style="margin: 0; background: transparent; border: none; padding: 0;"><code>&lt;!-- Don't do this: using h4 just because you want smaller text --&gt;
+&lt;h2&gt;Our Programs&lt;/h2&gt;
+&lt;h4&gt;This should be h3 but was made h4 for smaller size&lt;/h4&gt;
+
+&lt;!-- Do this instead: correct level with a visual style class --&gt;
+&lt;h2&gt;Our Programs&lt;/h2&gt;
+&lt;h3 class="heading-sm"&gt;Styled to appear smaller while keeping correct hierarchy&lt;/h3&gt;</code></pre>
+          </div>
+        </div>
+      </section>
+
+      <!-- Visual Styling -->
+      <section>
+        <h2>Separating Structure from Style</h2>
+        <p>Aggie UX provides utility classes that let you change the visual appearance of a heading without altering its semantic level. This allows you to maintain a correct hierarchy while achieving the desired visual design.</p>
+
+        <div class="component-preview">
+          <h2 style="font-size: 1rem; font-weight: 600; margin: 0.5rem 0;">This h2 is visually styled as small text</h2>
+          <h3 style="font-size: 1.75rem; font-weight: 700; margin: 0.5rem 0;">This h3 is visually styled as large text</h3>
+        </div>
+
+        <pre><code>&lt;!-- Semantic h2, visually styled smaller --&gt;
+&lt;h2 class="heading-sm"&gt;This h2 is visually styled as small text&lt;/h2&gt;
+
+&lt;!-- Semantic h3, visually styled larger --&gt;
+&lt;h3 class="heading-lg"&gt;This h3 is visually styled as large text&lt;/h3&gt;</code></pre>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Class</th>
+              <th>Visual Size</th>
+              <th>Use Case</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>.heading-xl</code></td>
+              <td>Extra large (2.5rem)</td>
+              <td>Hero headings that need h2+ semantics</td>
+            </tr>
+            <tr>
+              <td><code>.heading-lg</code></td>
+              <td>Large (1.75rem)</td>
+              <td>Emphasized subsections</td>
+            </tr>
+            <tr>
+              <td><code>.heading-md</code></td>
+              <td>Medium (1.25rem)</td>
+              <td>Standard subsection headings</td>
+            </tr>
+            <tr>
+              <td><code>.heading-sm</code></td>
+              <td>Small (1rem)</td>
+              <td>Minor subsections, sidebar headings</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Testing -->
+      <section>
+        <h2>Testing Your Heading Structure</h2>
+        <p>Use these methods to verify your heading hierarchy is correct:</p>
+
+        <ul>
+          <li><strong>Browser Extensions:</strong> Tools such as WAVE, axe DevTools, or HeadingsMap can visualize heading structure on any page.</li>
+          <li><strong>Screen Reader Testing:</strong> Use a screen reader (VoiceOver, NVDA, JAWS) to navigate by headings and verify the experience is logical.</li>
+          <li><strong>HTML Outline:</strong> Review the heading outline of your page to ensure no levels are skipped and only one h1 is present.</li>
+          <li><strong>Automated Testing:</strong> Integrate accessibility testing tools like axe-core or pa11y into your development workflow.</li>
+        </ul>
+      </section>
+
+      <!-- WCAG Reference -->
+      <section>
+        <h2>WCAG 2.1 Reference</h2>
+        <p>Proper heading usage supports compliance with the following WCAG 2.1 success criteria:</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Criterion</th>
+              <th>Level</th>
+              <th>Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1.3.1 Info and Relationships</td>
+              <td>A</td>
+              <td>Information and relationships conveyed through presentation are programmatically determinable.</td>
+            </tr>
+            <tr>
+              <td>2.4.1 Bypass Blocks</td>
+              <td>A</td>
+              <td>A mechanism is available to bypass blocks of content that are repeated on multiple pages.</td>
+            </tr>
+            <tr>
+              <td>2.4.6 Headings and Labels</td>
+              <td>AA</td>
+              <td>Headings and labels describe topic or purpose.</td>
+            </tr>
+            <tr>
+              <td>2.4.10 Section Headings</td>
+              <td>AAA</td>
+              <td>Section headings are used to organize content.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section">
+        <h4>Aggie UX</h4>
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html">Components</a>
+        <a href="../templates.html">Templates</a>
+      </div>
+      <div class="footer-section">
+        <h4>Resources</h4>
+        <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a>
+        <a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a>
+        <a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <a href="mailto:web@tamu.edu">web@tamu.edu</a>
+        <p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

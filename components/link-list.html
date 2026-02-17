@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Link List Collection component - Aggie UX Texas A&amp;M Web Design System. A bulleted list of links with optional descriptions and sublinks.">
+  <title>Link List Collection - Components | Aggie UX Design System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23500000' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>AUX</text></svg>">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html" class="active">Components</a>
+        <a href="../navigation.html">Navigation</a>
+        <a href="../templates.html">Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Components navigation">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Components</div>
+        <ul class="sidebar-nav">
+          <li><a href="accordion.html">Accordion Group</a></li>
+          <li><a href="alert.html">Alert</a></li>
+          <li><a href="breadcrumbs.html">Breadcrumbs</a></li>
+          <li><a href="button-slab.html">Button Slab</a></li>
+          <li><a href="callout.html">Callout</a></li>
+          <li><a href="cards.html">Cards</a></li>
+          <li><a href="contact-cards.html">Contact Cards</a></li>
+          <li><a href="cta-feature.html">CTA Feature</a></li>
+          <li><a href="cta-links.html">CTA Links</a></li>
+          <li><a href="custom-content.html">Custom Content</a></li>
+          <li><a href="heading-groups.html">Heading Groups</a></li>
+          <li><a href="icon-list.html">Icon List</a></li>
+          <li><a href="link-list.html" class="active">Link List</a></li>
+          <li><a href="link-slab.html">Link Slab</a></li>
+          <li><a href="marketing-callout.html">Marketing Callout</a></li>
+          <li><a href="media-feature.html">Media Feature</a></li>
+          <li><a href="media-slab.html">Media Slab</a></li>
+          <li><a href="page-headers.html">Page Headers</a></li>
+          <li><a href="qa-collection.html">Q&amp;A Collection</a></li>
+          <li><a href="sidebar-components.html">Sidebar Components</a></li>
+          <li><a href="split-feature.html">Split Feature</a></li>
+          <li><a href="standalone-blockquote.html">Standalone Blockquote</a></li>
+          <li><a href="testimonial.html">Testimonial Collection</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+      <h1>Link List Collection</h1>
+
+      <p>A link list is a bulleted list of links, where each link can optionally include a description and nested sublinks. Link list collections group multiple link lists together and are available as both main content components and sidebar variants.</p>
+
+      <div class="info-box">
+        <p><strong>Dual placement:</strong> Link list collections can be used as full-width main content components or as compact sidebar components, making them flexible for a variety of navigation and resource listing needs.</p>
+      </div>
+
+      <!-- Overview -->
+      <section class="section">
+        <h2>Overview</h2>
+        <p>Link list collections are well suited for organizing and presenting groups of related links. They work especially well for:</p>
+        <ul>
+          <li>Resource directories and reference pages</li>
+          <li>Department or office link collections</li>
+          <li>Related content and further reading sections</li>
+          <li>Sidebar quick-link navigation</li>
+        </ul>
+      </section>
+
+      <!-- Anatomy -->
+      <section class="section">
+        <h2>Anatomy</h2>
+        <p>A link list collection consists of the following parts:</p>
+        <ul>
+          <li><strong>Heading Group</strong> (optional) &mdash; An introductory heading group for the collection.</li>
+          <li><strong>Link Lists</strong> &mdash; One or more lists of links, each optionally with its own heading.</li>
+          <li><strong>Link Items</strong> &mdash; Individual links within a list. Each can include:
+            <ul>
+              <li>Link text (required)</li>
+              <li>Description (optional)</li>
+              <li>Sublinks (optional) &mdash; Nested links beneath the parent link</li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Example: Basic Link List -->
+      <section class="section">
+        <h2>Basic Link List</h2>
+        <p>A simple link list with links only, no descriptions or sublinks.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Basic Link List</div>
+          <div class="component-preview-body">
+            <div style="max-width: 600px; margin: 0 auto; padding: 1.5rem;">
+              <h3 style="font-size: 1.25rem; margin: 0 0 1rem;">Academic Resources</h3>
+              <ul style="list-style: disc; padding-left: 1.25rem; margin: 0;">
+                <li style="margin-bottom: 0.5rem;"><a href="#" style="color: #500000; text-decoration: underline;">University Libraries</a></li>
+                <li style="margin-bottom: 0.5rem;"><a href="#" style="color: #500000; text-decoration: underline;">Writing Center</a></li>
+                <li style="margin-bottom: 0.5rem;"><a href="#" style="color: #500000; text-decoration: underline;">Academic Success Center</a></li>
+                <li style="margin-bottom: 0.5rem;"><a href="#" style="color: #500000; text-decoration: underline;">Undergraduate Research</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <h3>HTML</h3>
+        <pre><code>&lt;div class="aux-link-list"&gt;
+  &lt;h3 class="aux-link-list__heading"&gt;Academic Resources&lt;/h3&gt;
+  &lt;ul class="aux-link-list__items"&gt;
+    &lt;li class="aux-link-list__item"&gt;
+      &lt;a href="/libraries" class="aux-link-list__link"&gt;University Libraries&lt;/a&gt;
+    &lt;/li&gt;
+    &lt;li class="aux-link-list__item"&gt;
+      &lt;a href="/writing-center" class="aux-link-list__link"&gt;Writing Center&lt;/a&gt;
+    &lt;/li&gt;
+    &lt;li class="aux-link-list__item"&gt;
+      &lt;a href="/success-center" class="aux-link-list__link"&gt;Academic Success Center&lt;/a&gt;
+    &lt;/li&gt;
+    &lt;li class="aux-link-list__item"&gt;
+      &lt;a href="/research" class="aux-link-list__link"&gt;Undergraduate Research&lt;/a&gt;
+    &lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;</code></pre>
+      </section>
+
+      <!-- Example: With Descriptions -->
+      <section class="section">
+        <h2>Link List with Descriptions</h2>
+        <p>Each link item can include a short description that appears below the link text.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Link List with Descriptions</div>
+          <div class="component-preview-body">
+            <div style="max-width: 600px; margin: 0 auto; padding: 1.5rem;">
+              <h3 style="font-size: 1.25rem; margin: 0 0 1rem;">Student Services</h3>
+              <ul style="list-style: none; padding: 0; margin: 0;">
+                <li style="margin-bottom: 1.25rem; padding-bottom: 1.25rem; border-bottom: 1px solid #e9ecef;">
+                  <a href="#" style="color: #500000; text-decoration: underline; font-weight: 600;">Student Health Services</a>
+                  <p style="margin: 0.25rem 0 0; color: #555; font-size: 0.9rem;">Medical, counseling and wellness services for enrolled students.</p>
+                </li>
+                <li style="margin-bottom: 1.25rem; padding-bottom: 1.25rem; border-bottom: 1px solid #e9ecef;">
+                  <a href="#" style="color: #500000; text-decoration: underline; font-weight: 600;">Career Center</a>
+                  <p style="margin: 0.25rem 0 0; color: #555; font-size: 0.9rem;">Career coaching, job fairs and professional development opportunities.</p>
+                </li>
+                <li style="margin-bottom: 0;">
+                  <a href="#" style="color: #500000; text-decoration: underline; font-weight: 600;">Financial Aid Office</a>
+                  <p style="margin: 0.25rem 0 0; color: #555; font-size: 0.9rem;">Scholarships, grants, loans and work-study program information.</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <h3>HTML</h3>
+        <pre><code>&lt;div class="aux-link-list"&gt;
+  &lt;h3 class="aux-link-list__heading"&gt;Student Services&lt;/h3&gt;
+  &lt;ul class="aux-link-list__items"&gt;
+    &lt;li class="aux-link-list__item"&gt;
+      &lt;a href="/health" class="aux-link-list__link"&gt;Student Health Services&lt;/a&gt;
+      &lt;p class="aux-link-list__description"&gt;Medical, counseling and wellness services for enrolled students.&lt;/p&gt;
+    &lt;/li&gt;
+    &lt;li class="aux-link-list__item"&gt;
+      &lt;a href="/career" class="aux-link-list__link"&gt;Career Center&lt;/a&gt;
+      &lt;p class="aux-link-list__description"&gt;Career coaching, job fairs and professional development opportunities.&lt;/p&gt;
+    &lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;</code></pre>
+      </section>
+
+      <!-- Example: With Sublinks -->
+      <section class="section">
+        <h2>Link List with Sublinks</h2>
+        <p>Links can contain nested sublinks for hierarchical navigation structures.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Link List with Sublinks</div>
+          <div class="component-preview-body">
+            <div style="max-width: 600px; margin: 0 auto; padding: 1.5rem;">
+              <h3 style="font-size: 1.25rem; margin: 0 0 1rem;">Colleges</h3>
+              <ul style="list-style: none; padding: 0; margin: 0;">
+                <li style="margin-bottom: 1rem;">
+                  <a href="#" style="color: #500000; text-decoration: underline; font-weight: 600;">College of Engineering</a>
+                  <ul style="list-style: disc; padding-left: 1.25rem; margin: 0.5rem 0 0;">
+                    <li style="margin-bottom: 0.25rem;"><a href="#" style="color: #500000; font-size: 0.9rem;">Aerospace Engineering</a></li>
+                    <li style="margin-bottom: 0.25rem;"><a href="#" style="color: #500000; font-size: 0.9rem;">Computer Science</a></li>
+                    <li style="margin-bottom: 0.25rem;"><a href="#" style="color: #500000; font-size: 0.9rem;">Mechanical Engineering</a></li>
+                  </ul>
+                </li>
+                <li style="margin-bottom: 1rem;">
+                  <a href="#" style="color: #500000; text-decoration: underline; font-weight: 600;">College of Science</a>
+                  <ul style="list-style: disc; padding-left: 1.25rem; margin: 0.5rem 0 0;">
+                    <li style="margin-bottom: 0.25rem;"><a href="#" style="color: #500000; font-size: 0.9rem;">Biology</a></li>
+                    <li style="margin-bottom: 0.25rem;"><a href="#" style="color: #500000; font-size: 0.9rem;">Chemistry</a></li>
+                    <li style="margin-bottom: 0.25rem;"><a href="#" style="color: #500000; font-size: 0.9rem;">Physics</a></li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sidebar Variant -->
+      <section class="section">
+        <h2>Sidebar Variant</h2>
+        <p>The sidebar variant of a link list is more compact and designed to fit within a narrow sidebar column. It typically omits descriptions and uses a simplified layout.</p>
+
+        <pre><code>&lt;aside class="aux-sidebar"&gt;
+  &lt;div class="aux-link-list aux-link-list--sidebar"&gt;
+    &lt;h3 class="aux-link-list__heading"&gt;Related Links&lt;/h3&gt;
+    &lt;ul class="aux-link-list__items"&gt;
+      &lt;li class="aux-link-list__item"&gt;
+        &lt;a href="/admissions" class="aux-link-list__link"&gt;Admissions&lt;/a&gt;
+      &lt;/li&gt;
+      &lt;li class="aux-link-list__item"&gt;
+        &lt;a href="/financial-aid" class="aux-link-list__link"&gt;Financial Aid&lt;/a&gt;
+      &lt;/li&gt;
+      &lt;li class="aux-link-list__item"&gt;
+        &lt;a href="/housing" class="aux-link-list__link"&gt;Housing&lt;/a&gt;
+      &lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;</code></pre>
+      </section>
+
+      <!-- Best Practices -->
+      <section class="section">
+        <h2>Best Practices</h2>
+        <ul>
+          <li>Use descriptive, concise link text that tells users where the link will take them.</li>
+          <li>Avoid generic link text such as "Click here" or "Read more."</li>
+          <li>Limit sublinks to one level of nesting to maintain clarity.</li>
+          <li>Keep descriptions brief &mdash; one or two sentences at most.</li>
+          <li>Group related links together under meaningful headings.</li>
+          <li>Use the sidebar variant for supplementary links; use main content variant for primary link collections.</li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section"><h4>Aggie UX</h4><a href="../index.html">Welcome</a><a href="../getting-started.html">Getting Started</a><a href="../components.html">Components</a><a href="../templates.html">Templates</a></div>
+      <div class="footer-section"><h4>Resources</h4><a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a><a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a><a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a></div>
+      <div class="footer-section"><h4>Contact</h4><a href="mailto:web@tamu.edu">web@tamu.edu</a><p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p></div>
+    </div>
+    <div class="footer-bottom"><p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p></div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

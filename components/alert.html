@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Alert component documentation for the Aggie UX Texas A&amp;M Web Design System.">
+  <title>Alert | Aggie UX Components</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23500000' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>AUX</text></svg>">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html" class="active">Components</a>
+        <a href="../navigation.html">Navigation</a>
+        <a href="../templates.html">Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Components navigation">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Components</div>
+        <ul class="sidebar-nav">
+          <li><a href="accordion.html">Accordion Group</a></li>
+          <li><a href="alert.html" class="active">Alert</a></li>
+          <li><a href="breadcrumbs.html">Breadcrumbs</a></li>
+          <li><a href="button-slab.html">Button Slab</a></li>
+          <li><a href="callout.html">Callout</a></li>
+          <li><a href="cards.html">Cards</a></li>
+          <li><a href="contact-cards.html">Contact Cards</a></li>
+          <li><a href="cta-feature.html">CTA Feature</a></li>
+          <li><a href="cta-links.html">CTA Links</a></li>
+          <li><a href="custom-content.html">Custom Content</a></li>
+          <li><a href="heading-groups.html">Heading Groups</a></li>
+          <li><a href="icon-list.html">Icon List</a></li>
+          <li><a href="link-list.html">Link List</a></li>
+          <li><a href="link-slab.html">Link Slab</a></li>
+          <li><a href="marketing-callout.html">Marketing Callout</a></li>
+          <li><a href="media-feature.html">Media Feature</a></li>
+          <li><a href="media-slab.html">Media Slab</a></li>
+          <li><a href="page-headers.html">Page Headers</a></li>
+          <li><a href="qa-collection.html">Q&amp;A Collection</a></li>
+          <li><a href="sidebar-components.html">Sidebar Components</a></li>
+          <li><a href="split-feature.html">Split Feature</a></li>
+          <li><a href="standalone-blockquote.html">Standalone Blockquote</a></li>
+          <li><a href="testimonial.html">Testimonial Collection</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+      <section class="section">
+        <h1>Alert</h1>
+        <p>Alerts display supplementary, informative messages to the user. They are used for <strong>validation messages</strong> (success, warning, error) or <strong>help text</strong> (info). Alerts can also be used to display time-sensitive information such as deadlines, closures, or urgent notices.</p>
+
+        <h2>Alert Variants</h2>
+        <p>Aggie UX provides four alert variants, each with a distinct color and icon to communicate the nature of the message:</p>
+
+        <h3>Info Alert</h3>
+        <p>Use info alerts to provide helpful context or supplementary information that is not critical.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Info Alert</div>
+          <div class="component-preview-body">
+            <div style="padding: 1rem 1.25rem; border: 1px solid #b8daff; border-left: 4px solid #003C71; background-color: #e7f1ff; border-radius: 4px; color: #003C71;">
+              <strong>Info:</strong> Registration for the spring semester opens on November 1. Visit the Registrar's website for more details.
+            </div>
+          </div>
+        </div>
+
+        <pre><code>&lt;div class="aux-alert aux-alert--info" role="alert"&gt;
+  &lt;span class="aux-alert__icon" aria-hidden="true"&gt;&lt;/span&gt;
+  &lt;div class="aux-alert__content"&gt;
+    &lt;strong&gt;Info:&lt;/strong&gt; Registration for the spring semester opens on November 1.
+    Visit the Registrar's website for more details.
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+
+        <h3>Success Alert</h3>
+        <p>Use success alerts to confirm that an action has been completed successfully.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Success Alert</div>
+          <div class="component-preview-body">
+            <div style="padding: 1rem 1.25rem; border: 1px solid #c3e6cb; border-left: 4px solid #28a745; background-color: #d4edda; border-radius: 4px; color: #155724;">
+              <strong>Success:</strong> Your application has been submitted. You will receive a confirmation email shortly.
+            </div>
+          </div>
+        </div>
+
+        <pre><code>&lt;div class="aux-alert aux-alert--success" role="alert"&gt;
+  &lt;span class="aux-alert__icon" aria-hidden="true"&gt;&lt;/span&gt;
+  &lt;div class="aux-alert__content"&gt;
+    &lt;strong&gt;Success:&lt;/strong&gt; Your application has been submitted.
+    You will receive a confirmation email shortly.
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+
+        <h3>Warning Alert</h3>
+        <p>Use warning alerts to caution users about potential issues or important conditions they should be aware of.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Warning Alert</div>
+          <div class="component-preview-body">
+            <div style="padding: 1rem 1.25rem; border: 1px solid #ffeeba; border-left: 4px solid #998542; background-color: #fff3cd; border-radius: 4px; color: #856404;">
+              <strong>Warning:</strong> The deadline to submit your documents is approaching. Please ensure all required materials are uploaded by October 15.
+            </div>
+          </div>
+        </div>
+
+        <pre><code>&lt;div class="aux-alert aux-alert--warning" role="alert"&gt;
+  &lt;span class="aux-alert__icon" aria-hidden="true"&gt;&lt;/span&gt;
+  &lt;div class="aux-alert__content"&gt;
+    &lt;strong&gt;Warning:&lt;/strong&gt; The deadline to submit your documents is approaching.
+    Please ensure all required materials are uploaded by October 15.
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+
+        <h3>Error Alert</h3>
+        <p>Use error alerts to communicate critical problems or failed actions that require the user's immediate attention.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Error Alert</div>
+          <div class="component-preview-body">
+            <div style="padding: 1rem 1.25rem; border: 1px solid #f5c6cb; border-left: 4px solid #dc3545; background-color: #f8d7da; border-radius: 4px; color: #721c24;">
+              <strong>Error:</strong> Your form could not be submitted. Please correct the highlighted fields and try again.
+            </div>
+          </div>
+        </div>
+
+        <pre><code>&lt;div class="aux-alert aux-alert--error" role="alert"&gt;
+  &lt;span class="aux-alert__icon" aria-hidden="true"&gt;&lt;/span&gt;
+  &lt;div class="aux-alert__content"&gt;
+    &lt;strong&gt;Error:&lt;/strong&gt; Your form could not be submitted.
+    Please correct the highlighted fields and try again.
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+
+        <h2>Alert Variant Reference</h2>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Variant</th>
+                <th>Class</th>
+                <th>Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Info</strong></td>
+                <td><code>aux-alert--info</code></td>
+                <td>Supplementary information or helpful context</td>
+              </tr>
+              <tr>
+                <td><strong>Success</strong></td>
+                <td><code>aux-alert--success</code></td>
+                <td>Confirmation of a completed action</td>
+              </tr>
+              <tr>
+                <td><strong>Warning</strong></td>
+                <td><code>aux-alert--warning</code></td>
+                <td>Caution about potential issues or deadlines</td>
+              </tr>
+              <tr>
+                <td><strong>Error</strong></td>
+                <td><code>aux-alert--error</code></td>
+                <td>Critical problems or failed actions</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>Accessibility</h2>
+        <ul class="feature-list">
+          <li>Use <code>role="alert"</code> on the alert container so assistive technologies announce the message immediately when it appears.</li>
+          <li>For alerts that are present on page load (not dynamically inserted), use <code>role="status"</code> instead to avoid interrupting the user.</li>
+          <li>Include descriptive text (e.g., "Error:", "Warning:") at the beginning of the message so screen reader users understand the nature of the alert without relying on color alone.</li>
+          <li>Ensure color contrast meets WCAG 2.1 Level AA requirements &mdash; do not rely solely on color to convey meaning.</li>
+          <li>Alert icons should have <code>aria-hidden="true"</code> since the text prefix conveys the same information.</li>
+        </ul>
+
+        <div class="info-box info">
+          <p><strong>Reference:</strong> For interactive examples and the latest code, visit the <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Aggie UX Component Library</a>.</p>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section"><h4>Aggie UX</h4><a href="../index.html">Welcome</a><a href="../getting-started.html">Getting Started</a><a href="../components.html">Components</a><a href="../templates.html">Templates</a></div>
+      <div class="footer-section"><h4>Resources</h4><a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a><a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a><a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a></div>
+      <div class="footer-section"><h4>Contact</h4><a href="mailto:web@tamu.edu">web@tamu.edu</a><p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p></div>
+    </div>
+    <div class="footer-bottom"><p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p></div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

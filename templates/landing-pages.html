@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Landing page template documentation for the Aggie UX design system. Campaign and program pages with hero sections and calls to action.">
+  <title>Landing Pages - Aggie UX Design System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23500000' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>AUX</text></svg>">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html">Components</a>
+        <a href="../navigation.html">Navigation</a>
+        <a href="../templates.html" class="active">Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Templates section navigation">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Templates</div>
+        <ul class="sidebar-nav">
+          <li><a href="landing-pages.html" class="active">Landing Pages</a></li>
+          <li><a href="standard-pages.html">Standard Pages</a></li>
+          <li><a href="profile-pages.html">Profile Pages</a></li>
+          <li><a href="homepage.html">Homepage</a></li>
+          <li><a href="news-article.html">News / Article</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+      <h1>Landing Pages</h1>
+
+      <p>Landing pages are used for campaigns, programs, and focused content areas where the primary goal is to drive user action. They feature prominent hero sections and clear calls to action designed to guide visitors toward a specific outcome.</p>
+
+      <section>
+        <h2>Overview</h2>
+        <p>Landing pages differ from standard interior pages in their focused, action-oriented design. They typically have fewer navigation elements and are built to minimize distractions while emphasizing key messages and conversion points.</p>
+        <ul>
+          <li>Used for campaigns, programs, initiatives, and focused content</li>
+          <li>Feature prominent hero sections with strong visual impact</li>
+          <li>Include clear, compelling calls to action</li>
+          <li>Use landing page headers rather than standard page headers</li>
+          <li>Full-width layout without sidebar navigation</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Landing Page Header</h2>
+        <p>Landing pages use a specialized header component that provides more visual impact than the standard page header. The landing page header typically includes:</p>
+        <ul>
+          <li>Full-width or large hero image</li>
+          <li>Overlay text with headline and subheadline</li>
+          <li>Optional call-to-action buttons within the hero area</li>
+          <li>Support for video backgrounds</li>
+        </ul>
+
+        <div class="info-box">
+          <p><strong>Header Choice:</strong> Landing pages should use the Landing Page Header component. This provides a more visually impactful introduction compared to the Standard Page Header used on interior pages.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Available Components</h2>
+        <p>The following components are available for use on landing pages:</p>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Component</th>
+                <th>Description</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>CTA Features</strong></td>
+                <td>Prominent call-to-action blocks with images, text, and buttons to drive user engagement</td>
+              </tr>
+              <tr>
+                <td><strong>Card Groups</strong></td>
+                <td>Collections of cards displaying related content, programs, or resources in a grid layout</td>
+              </tr>
+              <tr>
+                <td><strong>Media Features</strong></td>
+                <td>Large media blocks combining images or video with descriptive text and links</td>
+              </tr>
+              <tr>
+                <td><strong>Callouts</strong></td>
+                <td>Highlighted content blocks designed to draw attention to important information</td>
+              </tr>
+              <tr>
+                <td><strong>Testimonial Cards</strong></td>
+                <td>Quotation cards featuring testimonials from students, faculty, or alumni</td>
+              </tr>
+              <tr>
+                <td><strong>Heading Groups</strong></td>
+                <td>Section headers with optional superheading and subheading for content organization</td>
+              </tr>
+              <tr>
+                <td><strong>Marketing Callout</strong></td>
+                <td>Full-width promotional sections designed for marketing messages</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2>Content Strategy</h2>
+        <p>Effective landing pages follow content strategy best practices to maximize user engagement and conversion:</p>
+
+        <h3>Structure Recommendations</h3>
+        <ul class="feature-list">
+          <li><strong>Hero Section:</strong> Lead with a compelling headline and a clear value proposition. Include a primary call to action above the fold</li>
+          <li><strong>Supporting Content:</strong> Follow the hero with content that builds on the value proposition &mdash; features, benefits, or key information</li>
+          <li><strong>Social Proof:</strong> Include testimonials, statistics, or recognition to build credibility</li>
+          <li><strong>Repeated CTA:</strong> Place calls to action at multiple points throughout the page so users can convert when ready</li>
+          <li><strong>Minimal Distractions:</strong> Limit sidebar navigation and off-topic links to keep users focused on the page goal</li>
+        </ul>
+
+        <h3>Writing Tips</h3>
+        <ul>
+          <li>Use clear, action-oriented language for headlines and CTAs</li>
+          <li>Keep body text concise and scannable</li>
+          <li>Address the user directly using "you" and "your"</li>
+          <li>Highlight benefits over features</li>
+          <li>Include specific details (numbers, dates, outcomes) when possible</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Page Structure Example</h2>
+        <p>A typical landing page follows this general structure:</p>
+
+        <pre><code>&lt;!-- 1. Landing Page Header / Hero --&gt;
+&lt;section class="aux-landing-header"&gt;
+  &lt;!-- Full-width hero with image, headline, CTA --&gt;
+&lt;/section&gt;
+
+&lt;!-- 2. Introduction / Value Proposition --&gt;
+&lt;section class="aux-section"&gt;
+  &lt;!-- Heading group + brief description --&gt;
+&lt;/section&gt;
+
+&lt;!-- 3. Features / Key Content --&gt;
+&lt;section class="aux-section"&gt;
+  &lt;!-- CTA Features or Card Groups --&gt;
+&lt;/section&gt;
+
+&lt;!-- 4. Media Feature --&gt;
+&lt;section class="aux-section"&gt;
+  &lt;!-- Image/video + supporting text --&gt;
+&lt;/section&gt;
+
+&lt;!-- 5. Testimonials / Social Proof --&gt;
+&lt;section class="aux-section"&gt;
+  &lt;!-- Testimonial cards --&gt;
+&lt;/section&gt;
+
+&lt;!-- 6. Final CTA / Marketing Callout --&gt;
+&lt;section class="aux-section"&gt;
+  &lt;!-- Prominent closing call to action --&gt;
+&lt;/section&gt;</code></pre>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section">
+        <h4>Aggie UX</h4>
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html">Components</a>
+        <a href="../templates.html">Templates</a>
+      </div>
+      <div class="footer-section">
+        <h4>Resources</h4>
+        <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a>
+        <a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a>
+        <a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <a href="mailto:web@tamu.edu">web@tamu.edu</a>
+        <p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

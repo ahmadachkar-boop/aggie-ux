@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Skip link accessibility component documentation for the Aggie UX design system. Required on all pages for keyboard and screen reader users.">
+  <title>Skip Link - Aggie UX Design System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23500000' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>AUX</text></svg>">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html">Components</a>
+        <a href="../navigation.html" class="active">Navigation</a>
+        <a href="../templates.html">Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Navigation section navigation">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Navigation</div>
+        <ul class="sidebar-nav">
+          <li><a href="navigation-components.html">Navigation Components</a></li>
+          <li><a href="sidebar-menu.html">Sidebar Menu</a></li>
+          <li><a href="sidebar-filters.html">Sidebar Filters</a></li>
+          <li><a href="skip-link.html" class="active">Skip Link</a></li>
+          <li><a href="utility-navigation.html">Utility Navigation</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+      <h1>Skip Link</h1>
+
+      <p>The skip link is a critical accessibility component that allows keyboard and screen reader users to bypass repetitive navigation and jump directly to the main content of a page. It is required on every page in the Aggie UX design system.</p>
+
+      <div class="info-box warning">
+        <p><strong>Required Component:</strong> Skip links are a WCAG 2.1 Level AA requirement (Success Criterion 2.4.1 &mdash; Bypass Blocks). Every Aggie UX page must include a skip link as the first focusable element.</p>
+      </div>
+
+      <section>
+        <h2>Purpose</h2>
+        <p>Skip links serve users who navigate primarily with a keyboard or assistive technology. Without a skip link, these users would have to tab through every navigation link, header element, and sidebar item before reaching the main content on each page they visit.</p>
+        <ul>
+          <li>Allows users to skip directly to the main content area</li>
+          <li>Required on all pages for WCAG 2.1 AA compliance</li>
+          <li>Benefits keyboard users, screen reader users, and users with motor disabilities</li>
+          <li>Reduces the number of tab stops required to reach primary content</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Behavior</h2>
+        <p>The skip link follows a specific behavioral pattern to be both useful and unobtrusive:</p>
+        <ul>
+          <li><strong>Hidden by default:</strong> The skip link is visually hidden when not focused, so it does not affect the visual layout for mouse users</li>
+          <li><strong>Visible on focus:</strong> When a keyboard user presses <kbd>Tab</kbd> at the top of the page, the skip link becomes visible, typically appearing as a bar at the top of the viewport</li>
+          <li><strong>First focusable element:</strong> The skip link must be the very first focusable element in the DOM, placed before the header and navigation</li>
+          <li><strong>Targets main content:</strong> Activating the skip link moves keyboard focus to the <code>main</code> content area, identified by its <code>id</code> attribute</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>HTML Implementation</h2>
+        <p>The skip link is implemented as a simple anchor element placed immediately after the opening <code>&lt;body&gt;</code> tag. It links to the <code>id</code> of the main content container.</p>
+
+        <pre><code>&lt;!-- Place immediately after &lt;body&gt; tag --&gt;
+&lt;a href="#main-content" class="skip-link"&gt;Skip to main content&lt;/a&gt;
+
+&lt;!-- Header and navigation go here --&gt;
+&lt;header class="site-header" role="banner"&gt;
+  &lt;!-- ... --&gt;
+&lt;/header&gt;
+
+&lt;!-- Main content with matching id --&gt;
+&lt;main class="main-content" id="main-content"&gt;
+  &lt;!-- Page content --&gt;
+&lt;/main&gt;</code></pre>
+      </section>
+
+      <section>
+        <h2>CSS Implementation</h2>
+        <p>The CSS hides the skip link off-screen by default and positions it prominently when it receives focus:</p>
+
+        <pre><code>.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 0;
+  z-index: 1000;
+  padding: 0.75rem 1.5rem;
+  background-color: #500000;
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 0;
+  outline: 3px solid #998542;
+  outline-offset: 2px;
+}</code></pre>
+
+        <div class="info-box info">
+          <p><strong>Try it:</strong> You can see the skip link on this page by pressing <kbd>Tab</kbd> when focus is at the top of the page. A "Skip to main content" link will appear at the top-left corner of the viewport.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>WCAG Requirements</h2>
+        <p>The skip link fulfills WCAG 2.1 Level AA Success Criterion 2.4.1 (Bypass Blocks), which states:</p>
+        <blockquote style="border-left: 4px solid #500000; padding: 1rem 1.5rem; margin: 1rem 0; background-color: #f8f9fa;">
+          <p style="margin: 0;">"A mechanism is available to bypass blocks of content that are repeated on multiple Web pages."</p>
+        </blockquote>
+
+        <h3>Compliance Checklist</h3>
+        <ul class="feature-list">
+          <li>Skip link is the first focusable element on the page</li>
+          <li>Skip link is hidden by default and visible on focus</li>
+          <li>Skip link text clearly describes its purpose (e.g., "Skip to main content")</li>
+          <li>The target (<code>id="main-content"</code>) exists and matches the <code>href</code></li>
+          <li>Focus is moved to the main content area when the skip link is activated</li>
+          <li>The skip link has sufficient color contrast (at least 4.5:1 for normal text)</li>
+          <li>A visible focus indicator is present when the skip link receives focus</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Common Mistakes</h2>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Mistake</th>
+                <th>Correction</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Skip link not first in DOM</td>
+                <td>Place the skip link immediately after the <code>&lt;body&gt;</code> tag</td>
+              </tr>
+              <tr>
+                <td>Target ID does not exist</td>
+                <td>Ensure the <code>main</code> element has <code>id="main-content"</code></td>
+              </tr>
+              <tr>
+                <td>Using <code>display: none</code> to hide</td>
+                <td>Use absolute positioning off-screen instead; <code>display: none</code> removes it from the tab order</td>
+              </tr>
+              <tr>
+                <td>No visible focus indicator</td>
+                <td>Apply a clear <code>:focus</code> style with sufficient contrast</td>
+              </tr>
+              <tr>
+                <td>Skip link never becomes visible</td>
+                <td>Use the <code>:focus</code> pseudo-class to position it on-screen when focused</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section">
+        <h4>Aggie UX</h4>
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html">Components</a>
+        <a href="../templates.html">Templates</a>
+      </div>
+      <div class="footer-section">
+        <h4>Resources</h4>
+        <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a>
+        <a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a>
+        <a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <a href="mailto:web@tamu.edu">web@tamu.edu</a>
+        <p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

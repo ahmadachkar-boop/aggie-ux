@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aggie UX Fonts - Aggie UX Design System</title>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="../index.html">Welcome</a></li>
+          <li><a href="../getting-started.html" class="active">Getting Started</a></li>
+          <li><a href="../components.html">Components</a></li>
+          <li><a href="../navigation.html">Navigation</a></li>
+          <li><a href="../templates.html">Templates</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Layout -->
+  <div class="content-wrapper">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Getting Started navigation">
+      <nav>
+        <h3>Getting Started</h3>
+        <ul>
+          <li><a href="../getting-started.html">Getting Started with Aggie UX</a></li>
+          <li><a href="fonts.html" class="active">Aggie UX Fonts</a></li>
+          <li><a href="icons.html">Using Icons</a></li>
+          <li><a href="colors.html">Colors</a></li>
+          <li><a href="section-styles.html">Section Styles</a></li>
+          <li><a href="backgrounds.html">Backgrounds</a></li>
+          <li><a href="accessible-headings.html">Accessible Headings</a></li>
+          <li><a href="utilities.html">Margins &amp; Paddings</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" role="main">
+      <h1>Aggie UX Fonts</h1>
+
+      <p>Typography is a robust vehicle for brand voice. The Aggie UX design system uses carefully selected typefaces that balance readability, professionalism, and the Texas A&amp;M brand identity across digital platforms.</p>
+
+      <div class="callout callout-info">
+        <p><strong>Note:</strong> Web fonts may differ from print brand fonts. The official Texas A&amp;M print brand uses ITC New Baskerville, Frutiger, and Aachen. The web-optimized fonts below are selected specifically for screen readability and performance.</p>
+      </div>
+
+      <!-- Display / Headline Font -->
+      <section>
+        <h2>Display / Headline Font: Tungsten</h2>
+        <p>Tungsten is the primary display and headline typeface in the Aggie UX system. It provides strong, impactful headings that command attention and reinforce the Texas A&amp;M brand presence. When Tungsten is not available, <strong>Oswald</strong> serves as the fallback font.</p>
+
+        <h3>Font Specimen</h3>
+        <div class="component-preview">
+          <div style="font-family: 'Tungsten', 'Oswald', sans-serif;">
+            <p style="font-weight: 300; font-size: 2rem; margin: 0.5rem 0;">Tungsten Light (300) &mdash; ABCDEFGHIJKLMNOPQRSTUVWXYZ</p>
+            <p style="font-weight: 400; font-size: 2rem; margin: 0.5rem 0;">Tungsten Regular (400) &mdash; ABCDEFGHIJKLMNOPQRSTUVWXYZ</p>
+            <p style="font-weight: 600; font-size: 2rem; margin: 0.5rem 0;">Tungsten Semibold (600) &mdash; ABCDEFGHIJKLMNOPQRSTUVWXYZ</p>
+            <p style="font-weight: 700; font-size: 2rem; margin: 0.5rem 0;">Tungsten Bold (700) &mdash; ABCDEFGHIJKLMNOPQRSTUVWXYZ</p>
+          </div>
+        </div>
+
+        <h3>Usage</h3>
+        <pre><code>&lt;!-- Headline usage --&gt;
+&lt;h1 class="display-heading"&gt;Welcome to Texas A&amp;M&lt;/h1&gt;
+&lt;h2 class="section-heading"&gt;Our Programs&lt;/h2&gt;
+
+&lt;!-- CSS font-family --&gt;
+font-family: 'Tungsten', 'Oswald', sans-serif;</code></pre>
+      </section>
+
+      <!-- Body Font -->
+      <section>
+        <h2>Body Font: Open Sans</h2>
+        <p>Open Sans is the primary body typeface used across all Aggie UX components. It is a humanist sans-serif typeface optimized for legibility across print, web, and mobile interfaces. Open Sans offers excellent readability at all sizes and a wide range of weights for typographic hierarchy.</p>
+
+        <h3>Font Specimen</h3>
+        <div class="component-preview">
+          <div style="font-family: 'Open Sans', sans-serif;">
+            <p style="font-weight: 300; font-size: 1.25rem; margin: 0.5rem 0;">Open Sans Light (300) &mdash; The quick brown fox jumps over the lazy dog. 0123456789</p>
+            <p style="font-weight: 400; font-size: 1.25rem; margin: 0.5rem 0;">Open Sans Regular (400) &mdash; The quick brown fox jumps over the lazy dog. 0123456789</p>
+            <p style="font-weight: 600; font-size: 1.25rem; margin: 0.5rem 0;">Open Sans Semibold (600) &mdash; The quick brown fox jumps over the lazy dog. 0123456789</p>
+            <p style="font-weight: 700; font-size: 1.25rem; margin: 0.5rem 0;">Open Sans Bold (700) &mdash; The quick brown fox jumps over the lazy dog. 0123456789</p>
+            <p style="font-weight: 800; font-size: 1.25rem; margin: 0.5rem 0;">Open Sans Extra Bold (800) &mdash; The quick brown fox jumps over the lazy dog. 0123456789</p>
+          </div>
+        </div>
+
+        <h3>Usage</h3>
+        <pre><code>&lt;!-- Include via Google Fonts --&gt;
+&lt;link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&amp;display=swap" rel="stylesheet"&gt;
+
+&lt;!-- CSS font-family --&gt;
+font-family: 'Open Sans', sans-serif;
+
+&lt;!-- Body text --&gt;
+&lt;p&gt;This paragraph uses Open Sans at the default weight.&lt;/p&gt;
+
+&lt;!-- Bold emphasis --&gt;
+&lt;p&gt;&lt;strong&gt;This text uses Open Sans Bold.&lt;/strong&gt;&lt;/p&gt;</code></pre>
+      </section>
+
+      <!-- Typographic Scale -->
+      <section>
+        <h2>Typographic Scale</h2>
+        <p>The Aggie UX type scale provides consistent sizing for all text elements across the design system.</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Element</th>
+              <th>Font</th>
+              <th>Weight</th>
+              <th>Size</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Display Heading (h1)</td>
+              <td>Tungsten / Oswald</td>
+              <td>700</td>
+              <td>2.5rem</td>
+            </tr>
+            <tr>
+              <td>Section Heading (h2)</td>
+              <td>Tungsten / Oswald</td>
+              <td>600</td>
+              <td>2rem</td>
+            </tr>
+            <tr>
+              <td>Subsection Heading (h3)</td>
+              <td>Open Sans</td>
+              <td>700</td>
+              <td>1.5rem</td>
+            </tr>
+            <tr>
+              <td>Subheading (h4)</td>
+              <td>Open Sans</td>
+              <td>600</td>
+              <td>1.25rem</td>
+            </tr>
+            <tr>
+              <td>Body Text</td>
+              <td>Open Sans</td>
+              <td>400</td>
+              <td>1rem</td>
+            </tr>
+            <tr>
+              <td>Small Text</td>
+              <td>Open Sans</td>
+              <td>400</td>
+              <td>0.875rem</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Best Practices -->
+      <section>
+        <h2>Best Practices</h2>
+        <ul>
+          <li>Use Tungsten (or Oswald fallback) only for headings and display text&mdash;never for body copy.</li>
+          <li>Use Open Sans for all body text, captions, labels, and UI elements.</li>
+          <li>Maintain a clear typographic hierarchy by using appropriate weights and sizes.</li>
+          <li>Ensure a minimum body text size of 16px (1rem) for accessibility.</li>
+          <li>Limit the number of font weights used on a single page to maintain visual consistency and performance.</li>
+        </ul>
+      </section>
+    </main>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section">
+        <h4>Aggie UX</h4>
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html">Components</a>
+        <a href="../templates.html">Templates</a>
+      </div>
+      <div class="footer-section">
+        <h4>Resources</h4>
+        <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a>
+        <a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a>
+        <a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <a href="mailto:web@tamu.edu">web@tamu.edu</a>
+        <p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

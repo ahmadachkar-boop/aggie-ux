@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Using Icons - Aggie UX Design System</title>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="../index.html">Welcome</a></li>
+          <li><a href="../getting-started.html" class="active">Getting Started</a></li>
+          <li><a href="../components.html">Components</a></li>
+          <li><a href="../navigation.html">Navigation</a></li>
+          <li><a href="../templates.html">Templates</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Layout -->
+  <div class="content-wrapper">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Getting Started navigation">
+      <nav>
+        <h3>Getting Started</h3>
+        <ul>
+          <li><a href="../getting-started.html">Getting Started with Aggie UX</a></li>
+          <li><a href="fonts.html">Aggie UX Fonts</a></li>
+          <li><a href="icons.html" class="active">Using Icons</a></li>
+          <li><a href="colors.html">Colors</a></li>
+          <li><a href="section-styles.html">Section Styles</a></li>
+          <li><a href="backgrounds.html">Backgrounds</a></li>
+          <li><a href="accessible-headings.html">Accessible Headings</a></li>
+          <li><a href="utilities.html">Margins &amp; Paddings</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" role="main">
+      <h1>Using Icons</h1>
+
+      <p>Aggie UX includes a custom icon library designed to complement the Texas A&amp;M brand. Icons provide visual cues that enhance usability, reinforce meaning, and improve the overall user experience across your web properties.</p>
+
+      <div class="callout callout-info">
+        <p><strong>Full Icon Library:</strong> Visit <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">aggieux.tamu.edu</a> for a complete list of all available icons, their names, and usage guidelines.</p>
+      </div>
+
+      <!-- Basic Usage -->
+      <section>
+        <h2>Basic Icon Usage</h2>
+        <p>Icons in Aggie UX are implemented using the <code>&lt;i&gt;</code> element with appropriate CSS classes. Each icon has a unique class name prefixed with <code>aux-icon-</code>.</p>
+
+        <h3>Inline Icon</h3>
+        <div class="component-preview">
+          <p><i class="aux-icon-info" aria-hidden="true"></i> This is an informational message.</p>
+        </div>
+        <pre><code>&lt;p&gt;&lt;i class="aux-icon-info" aria-hidden="true"&gt;&lt;/i&gt; This is an informational message.&lt;/p&gt;</code></pre>
+
+        <h3>Icon with Accessible Label</h3>
+        <p>When an icon conveys meaning on its own (without accompanying text), provide an accessible label using <code>aria-label</code> and set the <code>role</code> to <code>img</code>.</p>
+        <div class="component-preview">
+          <i class="aux-icon-warning" role="img" aria-label="Warning"></i>
+        </div>
+        <pre><code>&lt;i class="aux-icon-warning" role="img" aria-label="Warning"&gt;&lt;/i&gt;</code></pre>
+      </section>
+
+      <!-- Icon Lists -->
+      <section>
+        <h2>Icon Lists</h2>
+        <p>Use icon lists to present items with visual markers instead of standard bullet points. Icon lists draw attention and add visual interest to key content.</p>
+
+        <div class="component-preview">
+          <ul class="icon-list">
+            <li><i class="aux-icon-check" aria-hidden="true"></i> Admitted students orientation</li>
+            <li><i class="aux-icon-check" aria-hidden="true"></i> Financial aid applications</li>
+            <li><i class="aux-icon-check" aria-hidden="true"></i> Course registration</li>
+            <li><i class="aux-icon-check" aria-hidden="true"></i> Campus housing selection</li>
+          </ul>
+        </div>
+        <pre><code>&lt;ul class="icon-list"&gt;
+  &lt;li&gt;&lt;i class="aux-icon-check" aria-hidden="true"&gt;&lt;/i&gt; Admitted students orientation&lt;/li&gt;
+  &lt;li&gt;&lt;i class="aux-icon-check" aria-hidden="true"&gt;&lt;/i&gt; Financial aid applications&lt;/li&gt;
+  &lt;li&gt;&lt;i class="aux-icon-check" aria-hidden="true"&gt;&lt;/i&gt; Course registration&lt;/li&gt;
+  &lt;li&gt;&lt;i class="aux-icon-check" aria-hidden="true"&gt;&lt;/i&gt; Campus housing selection&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+      </section>
+
+      <!-- Icons in Callouts -->
+      <section>
+        <h2>Icons in Callouts</h2>
+        <p>Callout components can include icons to reinforce the type of message being communicated.</p>
+
+        <div class="component-preview">
+          <div class="callout callout-info">
+            <p><i class="aux-icon-info" aria-hidden="true"></i> <strong>Information:</strong> Registration opens on March 15 for all continuing students.</p>
+          </div>
+          <div class="callout callout-warning">
+            <p><i class="aux-icon-warning" aria-hidden="true"></i> <strong>Warning:</strong> Deadline to submit financial aid forms is April 1.</p>
+          </div>
+          <div class="callout callout-success">
+            <p><i class="aux-icon-check-circle" aria-hidden="true"></i> <strong>Success:</strong> Your application has been submitted successfully.</p>
+          </div>
+        </div>
+        <pre><code>&lt;div class="callout callout-info"&gt;
+  &lt;p&gt;&lt;i class="aux-icon-info" aria-hidden="true"&gt;&lt;/i&gt; &lt;strong&gt;Information:&lt;/strong&gt; Registration opens on March 15.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;div class="callout callout-warning"&gt;
+  &lt;p&gt;&lt;i class="aux-icon-warning" aria-hidden="true"&gt;&lt;/i&gt; &lt;strong&gt;Warning:&lt;/strong&gt; Deadline to submit forms is April 1.&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;div class="callout callout-success"&gt;
+  &lt;p&gt;&lt;i class="aux-icon-check-circle" aria-hidden="true"&gt;&lt;/i&gt; &lt;strong&gt;Success:&lt;/strong&gt; Your application has been submitted.&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+      </section>
+
+      <!-- Icons in Buttons -->
+      <section>
+        <h2>Icons in Buttons</h2>
+        <p>Icons can be placed inside buttons to provide additional context for the action being performed.</p>
+
+        <div class="component-preview">
+          <button class="btn btn-primary"><i class="aux-icon-download" aria-hidden="true"></i> Download PDF</button>
+          <button class="btn btn-secondary"><i class="aux-icon-external-link" aria-hidden="true"></i> Visit Website</button>
+          <button class="btn btn-outline"><i class="aux-icon-arrow-right" aria-hidden="true"></i> Learn More</button>
+        </div>
+        <pre><code>&lt;button class="btn btn-primary"&gt;
+  &lt;i class="aux-icon-download" aria-hidden="true"&gt;&lt;/i&gt; Download PDF
+&lt;/button&gt;
+
+&lt;button class="btn btn-secondary"&gt;
+  &lt;i class="aux-icon-external-link" aria-hidden="true"&gt;&lt;/i&gt; Visit Website
+&lt;/button&gt;
+
+&lt;button class="btn btn-outline"&gt;
+  &lt;i class="aux-icon-arrow-right" aria-hidden="true"&gt;&lt;/i&gt; Learn More
+&lt;/button&gt;</code></pre>
+      </section>
+
+      <!-- Icon Sizing -->
+      <section>
+        <h2>Icon Sizing</h2>
+        <p>Icons can be sized using modifier classes to fit different contexts.</p>
+
+        <div class="component-preview">
+          <i class="aux-icon-star aux-icon-sm" aria-hidden="true"></i>
+          <i class="aux-icon-star" aria-hidden="true"></i>
+          <i class="aux-icon-star aux-icon-lg" aria-hidden="true"></i>
+          <i class="aux-icon-star aux-icon-xl" aria-hidden="true"></i>
+        </div>
+        <pre><code>&lt;!-- Small --&gt;
+&lt;i class="aux-icon-star aux-icon-sm" aria-hidden="true"&gt;&lt;/i&gt;
+
+&lt;!-- Default --&gt;
+&lt;i class="aux-icon-star" aria-hidden="true"&gt;&lt;/i&gt;
+
+&lt;!-- Large --&gt;
+&lt;i class="aux-icon-star aux-icon-lg" aria-hidden="true"&gt;&lt;/i&gt;
+
+&lt;!-- Extra Large --&gt;
+&lt;i class="aux-icon-star aux-icon-xl" aria-hidden="true"&gt;&lt;/i&gt;</code></pre>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Class</th>
+              <th>Size</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>.aux-icon-sm</code></td>
+              <td>0.75rem</td>
+            </tr>
+            <tr>
+              <td>(default)</td>
+              <td>1rem</td>
+            </tr>
+            <tr>
+              <td><code>.aux-icon-lg</code></td>
+              <td>1.5rem</td>
+            </tr>
+            <tr>
+              <td><code>.aux-icon-xl</code></td>
+              <td>2rem</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Accessibility -->
+      <section>
+        <h2>Accessibility Guidelines</h2>
+        <ul>
+          <li>Use <code>aria-hidden="true"</code> on decorative icons that appear alongside descriptive text.</li>
+          <li>Use <code>role="img"</code> and <code>aria-label="Description"</code> on icons that convey meaning without accompanying text.</li>
+          <li>Never rely on icons alone to communicate critical information&mdash;always provide a text alternative.</li>
+          <li>Ensure icons have sufficient color contrast against their background (minimum 3:1 ratio for non-text elements).</li>
+        </ul>
+      </section>
+    </main>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section">
+        <h4>Aggie UX</h4>
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html">Components</a>
+        <a href="../templates.html">Templates</a>
+      </div>
+      <div class="footer-section">
+        <h4>Resources</h4>
+        <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a>
+        <a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a>
+        <a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <a href="mailto:web@tamu.edu">web@tamu.edu</a>
+        <p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

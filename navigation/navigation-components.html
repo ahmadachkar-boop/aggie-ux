@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Overview of all navigation components in the Aggie UX design system, including navbar, breadcrumbs, sidebar menu, and utility navigation.">
+  <title>Navigation Components - Aggie UX Design System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23500000' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>AUX</text></svg>">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html">Components</a>
+        <a href="../navigation.html" class="active">Navigation</a>
+        <a href="../templates.html">Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Navigation section navigation">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Navigation</div>
+        <ul class="sidebar-nav">
+          <li><a href="navigation-components.html" class="active">Navigation Components</a></li>
+          <li><a href="sidebar-menu.html">Sidebar Menu</a></li>
+          <li><a href="sidebar-filters.html">Sidebar Filters</a></li>
+          <li><a href="skip-link.html">Skip Link</a></li>
+          <li><a href="utility-navigation.html">Utility Navigation</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+      <h1>Navigation Components</h1>
+
+      <p>Navigation is a critical part of every Aggie UX website. The design system provides a comprehensive set of navigation elements that help users find content quickly and efficiently while maintaining full accessibility compliance.</p>
+
+      <div class="info-box">
+        <p><strong>Accessibility First:</strong> All Aggie UX navigation components are built with keyboard accessibility and screen reader support as a foundational requirement. Proper ARIA roles and labels are included in every component.</p>
+      </div>
+
+      <section>
+        <h2>Main Navbar</h2>
+        <p>The main navbar is the collection of links displayed at the top of every page. It serves as the primary way users navigate between major sections of a website. The navbar is responsive, collapsing into a mobile-friendly menu on smaller screens.</p>
+        <ul>
+          <li>Appears at the top of every page below the utility navigation</li>
+          <li>Contains top-level site navigation links</li>
+          <li>Responsive design with mobile hamburger menu</li>
+          <li>Supports dropdown menus for subsections</li>
+          <li>Uses <code>role="navigation"</code> and <code>aria-label="Main navigation"</code></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Breadcrumbs</h2>
+        <p>Breadcrumbs show users their current location within the site hierarchy. They appear beneath the page header on interior pages and provide a trail of links back to parent pages.</p>
+        <ul>
+          <li>Displayed beneath the page header on interior pages</li>
+          <li>Shows the hierarchical path from the homepage to the current page</li>
+          <li>Each level is a clickable link except the current page</li>
+          <li>Uses <code>nav</code> element with <code>aria-label="Breadcrumb"</code></li>
+          <li>Uses an ordered list (<code>&lt;ol&gt;</code>) for semantic structure</li>
+        </ul>
+
+        <pre><code>&lt;nav aria-label="Breadcrumb"&gt;
+  &lt;ol class="aux-breadcrumbs"&gt;
+    &lt;li&gt;&lt;a href="/"&gt;Home&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="/about/"&gt;About&lt;/a&gt;&lt;/li&gt;
+    &lt;li aria-current="page"&gt;Our Team&lt;/li&gt;
+  &lt;/ol&gt;
+&lt;/nav&gt;</code></pre>
+      </section>
+
+      <section>
+        <h2>Sidebar Menu</h2>
+        <p>The sidebar menu provides secondary navigation on interior pages. It appears on the left side of the content area and shows the current section along with links to child pages. The sidebar menu is collapsible on mobile devices.</p>
+        <ul>
+          <li>Left-side navigation for interior pages</li>
+          <li>Displays current section and child pages</li>
+          <li>Highlights the currently active page</li>
+          <li>Collapsible on mobile viewports</li>
+        </ul>
+        <p><a href="sidebar-menu.html">Learn more about the Sidebar Menu</a></p>
+      </section>
+
+      <section>
+        <h2>Utility Navigation</h2>
+        <p>The utility navbar goes across the very top of every page, above the main navbar. It includes call-to-action navigation, a persona dropdown, quicklinks, and search functionality. This is a global component that appears consistently on all pages.</p>
+        <ul>
+          <li>Positioned at the very top of every page</li>
+          <li>Contains CTA nav, persona dropdown, quicklinks, and search</li>
+          <li>Global component appearing on all pages</li>
+          <li>Provides quick access to common university resources</li>
+        </ul>
+        <p><a href="utility-navigation.html">Learn more about Utility Navigation</a></p>
+      </section>
+
+      <section>
+        <h2>Keyboard Accessibility</h2>
+        <p>All navigation components in Aggie UX must be fully keyboard accessible. This means:</p>
+        <ul class="feature-list">
+          <li>All interactive elements are reachable via the <kbd>Tab</kbd> key</li>
+          <li>Dropdown menus can be opened and closed with <kbd>Enter</kbd> or <kbd>Space</kbd></li>
+          <li>Focus indicators are visible on all focusable elements</li>
+          <li>Escape key closes open menus and returns focus to the trigger element</li>
+          <li>Arrow keys can be used to navigate within menu items</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Required ARIA Roles</h2>
+        <p>Proper ARIA roles and attributes are essential for making navigation accessible to screen reader users. The following roles are required across Aggie UX navigation components:</p>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Attribute</th>
+                <th>Usage</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>role="navigation"</code></td>
+                <td>Applied to the main nav and sidebar nav elements</td>
+              </tr>
+              <tr>
+                <td><code>role="banner"</code></td>
+                <td>Applied to the site header</td>
+              </tr>
+              <tr>
+                <td><code>aria-label</code></td>
+                <td>Descriptive labels on each navigation region (e.g., "Main navigation", "Breadcrumb")</td>
+              </tr>
+              <tr>
+                <td><code>aria-current="page"</code></td>
+                <td>Applied to the link representing the current page</td>
+              </tr>
+              <tr>
+                <td><code>aria-expanded</code></td>
+                <td>Indicates whether a dropdown or collapsible menu is open or closed</td>
+              </tr>
+              <tr>
+                <td><code>aria-haspopup</code></td>
+                <td>Indicates that a button or link triggers a dropdown menu</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section">
+        <h4>Aggie UX</h4>
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html">Components</a>
+        <a href="../templates.html">Templates</a>
+      </div>
+      <div class="footer-section">
+        <h4>Resources</h4>
+        <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a>
+        <a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a>
+        <a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <a href="mailto:web@tamu.edu">web@tamu.edu</a>
+        <p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

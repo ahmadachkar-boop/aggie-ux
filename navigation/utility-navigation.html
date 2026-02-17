@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Utility navigation component documentation for the Aggie UX design system. The global top-of-page navigation bar with CTA, persona dropdown, quicklinks, and search.">
+  <title>Utility Navigation - Aggie UX Design System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23500000' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>AUX</text></svg>">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html">Components</a>
+        <a href="../navigation.html" class="active">Navigation</a>
+        <a href="../templates.html">Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Navigation section navigation">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Navigation</div>
+        <ul class="sidebar-nav">
+          <li><a href="navigation-components.html">Navigation Components</a></li>
+          <li><a href="sidebar-menu.html">Sidebar Menu</a></li>
+          <li><a href="sidebar-filters.html">Sidebar Filters</a></li>
+          <li><a href="skip-link.html">Skip Link</a></li>
+          <li><a href="utility-navigation.html" class="active">Utility Navigation</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+      <h1>Utility Navigation</h1>
+
+      <p>The utility navigation bar is a global component that goes across the very top of every page in an Aggie UX website. It provides quick access to common university-wide resources and functionality that users expect to find consistently across all Texas A&amp;M sites.</p>
+
+      <section>
+        <h2>Overview</h2>
+        <p>The utility navbar sits above the main header and navigation. As a global component, it appears on all pages and provides a consistent set of tools and links that are common across the university web ecosystem.</p>
+
+        <div class="info-box">
+          <p><strong>Global Component:</strong> The utility navigation is a required global component. It must appear identically on every page of an Aggie UX website to maintain consistency across the university web presence.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Components</h2>
+        <p>The utility navigation bar contains four primary elements:</p>
+
+        <h3>CTA Navigation</h3>
+        <p>The call-to-action navigation area contains high-priority links that the site wants to promote prominently. These are typically action-oriented links such as "Apply Now," "Give," or "Visit Campus."</p>
+        <ul>
+          <li>Positioned on the left side of the utility bar</li>
+          <li>Contains 1&ndash;3 high-priority action links</li>
+          <li>Styled as prominent, visually distinct links</li>
+        </ul>
+
+        <h3>Persona Dropdown</h3>
+        <p>The persona dropdown provides audience-specific navigation paths. Users can select their role (e.g., "Future Students," "Current Students," "Faculty &amp; Staff") to access content tailored to their needs.</p>
+        <ul>
+          <li>Dropdown menu activated on click or keyboard interaction</li>
+          <li>Lists common audience personas for the university</li>
+          <li>Links to audience-specific landing pages or portals</li>
+        </ul>
+
+        <h3>Quicklinks</h3>
+        <p>The quicklinks section provides fast access to commonly used university resources and tools, such as email, the student portal, library resources, and campus maps.</p>
+        <ul>
+          <li>Expandable panel or dropdown with curated links</li>
+          <li>Organized by category for easy scanning</li>
+          <li>Customizable per site while maintaining common university links</li>
+        </ul>
+
+        <h3>Search</h3>
+        <p>The search component allows users to search within the current site or across the broader university web ecosystem.</p>
+        <ul>
+          <li>Search icon or input field in the utility bar</li>
+          <li>Expands to reveal a full search input on activation</li>
+          <li>Can be configured for site-specific or university-wide search</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Structure</h2>
+        <p>The utility navigation follows a consistent structure across all Aggie UX websites:</p>
+
+        <pre><code>&lt;nav class="aux-utility-nav" role="navigation" aria-label="Utility navigation"&gt;
+  &lt;div class="aux-utility-nav__inner"&gt;
+
+    &lt;!-- CTA Navigation --&gt;
+    &lt;div class="aux-utility-nav__cta"&gt;
+      &lt;a href="/apply"&gt;Apply Now&lt;/a&gt;
+      &lt;a href="/give"&gt;Give&lt;/a&gt;
+    &lt;/div&gt;
+
+    &lt;!-- Right-side utilities --&gt;
+    &lt;div class="aux-utility-nav__tools"&gt;
+
+      &lt;!-- Persona Dropdown --&gt;
+      &lt;div class="aux-utility-nav__persona"&gt;
+        &lt;button aria-expanded="false" aria-haspopup="true"&gt;
+          I am a...
+        &lt;/button&gt;
+        &lt;ul role="menu"&gt;
+          &lt;li role="menuitem"&gt;&lt;a href="/future-students"&gt;Future Student&lt;/a&gt;&lt;/li&gt;
+          &lt;li role="menuitem"&gt;&lt;a href="/current-students"&gt;Current Student&lt;/a&gt;&lt;/li&gt;
+          &lt;li role="menuitem"&gt;&lt;a href="/faculty-staff"&gt;Faculty &amp;amp; Staff&lt;/a&gt;&lt;/li&gt;
+          &lt;li role="menuitem"&gt;&lt;a href="/parents"&gt;Parent &amp;amp; Family&lt;/a&gt;&lt;/li&gt;
+          &lt;li role="menuitem"&gt;&lt;a href="/alumni"&gt;Alumni&lt;/a&gt;&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Quicklinks --&gt;
+      &lt;div class="aux-utility-nav__quicklinks"&gt;
+        &lt;button aria-expanded="false" aria-haspopup="true"&gt;
+          Quicklinks
+        &lt;/button&gt;
+        &lt;!-- Quicklinks panel --&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Search --&gt;
+      &lt;div class="aux-utility-nav__search"&gt;
+        &lt;button aria-label="Search" aria-expanded="false"&gt;
+          Search
+        &lt;/button&gt;
+        &lt;!-- Search panel --&gt;
+      &lt;/div&gt;
+
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/nav&gt;</code></pre>
+      </section>
+
+      <section>
+        <h2>Accessibility Requirements</h2>
+        <p>The utility navigation must meet the following accessibility requirements:</p>
+        <ul class="feature-list">
+          <li>Uses <code>role="navigation"</code> with a distinct <code>aria-label</code> to differentiate it from the main navigation</li>
+          <li>All dropdown menus use <code>aria-expanded</code> and <code>aria-haspopup</code> attributes</li>
+          <li>Menu items use <code>role="menu"</code> and <code>role="menuitem"</code> appropriately</li>
+          <li>Keyboard navigation supports <kbd>Tab</kbd>, <kbd>Enter</kbd>, <kbd>Space</kbd>, <kbd>Escape</kbd>, and arrow keys</li>
+          <li>Focus is managed correctly when opening and closing dropdowns</li>
+          <li>All interactive elements have visible focus indicators</li>
+          <li>Color contrast meets WCAG 2.1 AA minimum ratios</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Responsive Behavior</h2>
+        <p>On smaller viewports, the utility navigation adapts to conserve screen space:</p>
+        <ul>
+          <li><strong>Desktop:</strong> Full utility bar with all four components visible inline</li>
+          <li><strong>Tablet:</strong> CTA links may collapse into the quicklinks dropdown</li>
+          <li><strong>Mobile:</strong> Utility navigation condenses into a compact format, typically integrating into the mobile menu</li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section">
+        <h4>Aggie UX</h4>
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html">Components</a>
+        <a href="../templates.html">Templates</a>
+      </div>
+      <div class="footer-section">
+        <h4>Resources</h4>
+        <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a>
+        <a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a>
+        <a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <a href="mailto:web@tamu.edu">web@tamu.edu</a>
+        <p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

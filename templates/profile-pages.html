@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Profile page template documentation for the Aggie UX design system. Dedicated pages for faculty and staff with contact info, bios, and publications.">
+  <title>Profile Pages - Aggie UX Design System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23500000' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>AUX</text></svg>">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html">Components</a>
+        <a href="../navigation.html">Navigation</a>
+        <a href="../templates.html" class="active">Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Templates section navigation">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Templates</div>
+        <ul class="sidebar-nav">
+          <li><a href="landing-pages.html">Landing Pages</a></li>
+          <li><a href="standard-pages.html">Standard Pages</a></li>
+          <li><a href="profile-pages.html" class="active">Profile Pages</a></li>
+          <li><a href="homepage.html">Homepage</a></li>
+          <li><a href="news-article.html">News / Article</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+      <h1>Profile Pages</h1>
+
+      <p>Profile pages are dedicated pages that display contact information and biographical details for a specific person. They are commonly used for faculty, staff, and leadership within university departments and colleges.</p>
+
+      <section>
+        <h2>Overview</h2>
+        <p>Profile pages provide a structured format for presenting individual contact information, professional background, and accomplishments. They can range from simple contact-only pages to comprehensive profiles with detailed biographical information.</p>
+        <ul>
+          <li>Dedicated pages with contact info for a specific person</li>
+          <li>Uses the Profile Page Header component</li>
+          <li>Linked from directory listings and departmental pages</li>
+          <li>Support for simple and complex profile variations</li>
+          <li>Consistent structure across all profiles within a site</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Profile Types</h2>
+        <p>Aggie UX supports two primary profile page configurations:</p>
+
+        <h3>Simple Profile</h3>
+        <p>Simple profiles focus on essential contact information. They are appropriate for staff members, administrative personnel, or situations where minimal biographical detail is needed.</p>
+        <ul>
+          <li>Name and title</li>
+          <li>Department or unit</li>
+          <li>Photo (optional)</li>
+          <li>Email address</li>
+          <li>Phone number</li>
+          <li>Office location</li>
+        </ul>
+
+        <h3>Complex Profile</h3>
+        <p>Complex profiles include detailed biographical and professional information. They are ideal for faculty members, researchers, and leadership where accomplishments and expertise are important to highlight.</p>
+        <ul>
+          <li>All simple profile fields</li>
+          <li>Biography / about section</li>
+          <li>Education history</li>
+          <li>Publications and research</li>
+          <li>Awards and honors</li>
+          <li>Teaching areas and courses</li>
+          <li>Research interests</li>
+          <li>Professional affiliations</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Profile Page Header</h2>
+        <p>Profile pages use the Profile Page Header component, which is specifically designed to present a person's name, title, and photo in a structured, professional layout.</p>
+
+        <div class="info-box">
+          <p><strong>Component:</strong> The Profile Page Header is a specialized header component distinct from the Standard Page Header and Landing Page Header. It includes dedicated areas for the person's photo, name, title, and primary contact information.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Directory Integration</h2>
+        <p>Profile pages are typically linked from directory listings within a department or college. When users browse a people directory, each person's name links to their individual profile page.</p>
+        <ul>
+          <li>Profiles appear as entries in directory listing pages</li>
+          <li>Directory cards link directly to the full profile page</li>
+          <li>Directory filters (department, role, etc.) help users find specific people</li>
+          <li>Consistent data structure between directory cards and profile pages</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Page Structure</h2>
+        <p>A typical profile page follows this structure:</p>
+
+        <pre><code>&lt;!-- 1. Profile Page Header --&gt;
+&lt;section class="aux-profile-header"&gt;
+  &lt;div class="aux-profile-header__photo"&gt;
+    &lt;img src="photo.jpg" alt="Dr. Jane Smith"&gt;
+  &lt;/div&gt;
+  &lt;div class="aux-profile-header__info"&gt;
+    &lt;h1&gt;Dr. Jane Smith&lt;/h1&gt;
+    &lt;p class="aux-profile-header__title"&gt;Professor of Computer Science&lt;/p&gt;
+    &lt;p class="aux-profile-header__department"&gt;Department of Computer Science &amp;amp; Engineering&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;!-- 2. Contact Information --&gt;
+&lt;section class="aux-profile-contact"&gt;
+  &lt;h2&gt;Contact Information&lt;/h2&gt;
+  &lt;dl&gt;
+    &lt;dt&gt;Email&lt;/dt&gt;
+    &lt;dd&gt;&lt;a href="mailto:jsmith@tamu.edu"&gt;jsmith@tamu.edu&lt;/a&gt;&lt;/dd&gt;
+    &lt;dt&gt;Phone&lt;/dt&gt;
+    &lt;dd&gt;&lt;a href="tel:+19798451234"&gt;(979) 845-1234&lt;/a&gt;&lt;/dd&gt;
+    &lt;dt&gt;Office&lt;/dt&gt;
+    &lt;dd&gt;Peterson Building, Room 301&lt;/dd&gt;
+  &lt;/dl&gt;
+&lt;/section&gt;
+
+&lt;!-- 3. Biography (Complex profiles) --&gt;
+&lt;section class="aux-profile-bio"&gt;
+  &lt;h2&gt;Biography&lt;/h2&gt;
+  &lt;p&gt;Biographical text...&lt;/p&gt;
+&lt;/section&gt;
+
+&lt;!-- 4. Education (Complex profiles) --&gt;
+&lt;section class="aux-profile-education"&gt;
+  &lt;h2&gt;Education&lt;/h2&gt;
+  &lt;ul&gt;
+    &lt;li&gt;Ph.D., Computer Science, MIT, 2005&lt;/li&gt;
+    &lt;li&gt;M.S., Computer Science, Stanford University, 2001&lt;/li&gt;
+    &lt;li&gt;B.S., Mathematics, Texas A&amp;amp;M University, 1999&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/section&gt;
+
+&lt;!-- 5. Publications (Complex profiles) --&gt;
+&lt;section class="aux-profile-publications"&gt;
+  &lt;h2&gt;Selected Publications&lt;/h2&gt;
+  &lt;!-- Publication list --&gt;
+&lt;/section&gt;
+
+&lt;!-- 6. Awards (Complex profiles) --&gt;
+&lt;section class="aux-profile-awards"&gt;
+  &lt;h2&gt;Awards &amp;amp; Honors&lt;/h2&gt;
+  &lt;!-- Awards list --&gt;
+&lt;/section&gt;</code></pre>
+      </section>
+
+      <section>
+        <h2>Best Practices</h2>
+        <ul class="feature-list">
+          <li>Use professional, high-quality headshot photos with consistent dimensions across all profiles</li>
+          <li>Include alt text on profile photos that includes the person's name</li>
+          <li>Keep biographical text concise and professionally written</li>
+          <li>List education in reverse chronological order (most recent first)</li>
+          <li>Maintain consistent content structure across all profiles within a department</li>
+          <li>Ensure email addresses and phone numbers are linked (<code>mailto:</code> and <code>tel:</code>)</li>
+          <li>Update profiles regularly to keep information current</li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section">
+        <h4>Aggie UX</h4>
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html">Components</a>
+        <a href="../templates.html">Templates</a>
+      </div>
+      <div class="footer-section">
+        <h4>Resources</h4>
+        <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a>
+        <a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a>
+        <a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <a href="mailto:web@tamu.edu">web@tamu.edu</a>
+        <p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

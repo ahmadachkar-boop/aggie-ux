@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Standard interior page template documentation for the Aggie UX design system. The most common page type with sidebar support and flexible component options.">
+  <title>Standard / Interior Pages - Aggie UX Design System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23500000' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>AUX</text></svg>">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html">Components</a>
+        <a href="../navigation.html">Navigation</a>
+        <a href="../templates.html" class="active">Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Templates section navigation">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Templates</div>
+        <ul class="sidebar-nav">
+          <li><a href="landing-pages.html">Landing Pages</a></li>
+          <li><a href="standard-pages.html" class="active">Standard Pages</a></li>
+          <li><a href="profile-pages.html">Profile Pages</a></li>
+          <li><a href="homepage.html">Homepage</a></li>
+          <li><a href="news-article.html">News / Article</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+      <h1>Standard / Interior Pages</h1>
+
+      <p>Standard pages are the most common page type in an Aggie UX website. They are used for general content, informational pages, and any interior page that does not fit a more specialized template such as a landing page or profile page.</p>
+
+      <section>
+        <h2>Overview</h2>
+        <p>Standard interior pages use the standard page header and support sidebar layouts for secondary navigation. They are the workhorse of most university websites, providing a flexible and consistent framework for organizing diverse content.</p>
+        <ul>
+          <li>The most common page type across Aggie UX websites</li>
+          <li>Uses the Standard Page Header component</li>
+          <li>Supports left sidebar layout for section navigation</li>
+          <li>Breadcrumbs display the page hierarchy beneath the header</li>
+          <li>Flexible content area supporting a wide range of components</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Page Header</h2>
+        <p>Standard pages use the Standard Page Header, which provides a clean, consistent introduction to the page content. Unlike landing page headers, the standard header is more compact and content-focused.</p>
+
+        <div class="info-box">
+          <p><strong>Header Type:</strong> Always use the Standard Page Header for interior pages. The Landing Page Header is reserved for landing pages and homepages where a more visually impactful introduction is needed.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Sidebar Layouts</h2>
+        <p>Standard pages support a left sidebar layout that provides section navigation. The sidebar helps users navigate between related pages within the same section of the website.</p>
+        <ul>
+          <li>Sidebar appears on the left side of the content area</li>
+          <li>Contains navigation links for the current section</li>
+          <li>Active page is highlighted in the sidebar navigation</li>
+          <li>Sidebar collapses on mobile viewports</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Components with Sidebars</h2>
+        <p>When a standard page uses a sidebar layout, the following components are available within the narrower content area:</p>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Component</th>
+                <th>Description</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Accordion Groups</strong></td>
+                <td>Collapsible content sections for organizing lengthy content in a compact format</td>
+              </tr>
+              <tr>
+                <td><strong>Callouts</strong></td>
+                <td>Highlighted blocks to draw attention to important information or links</td>
+              </tr>
+              <tr>
+                <td><strong>Card Groups</strong></td>
+                <td>Collections of cards in a responsive grid, adapting to the available content width</td>
+              </tr>
+              <tr>
+                <td><strong>Custom Content</strong></td>
+                <td>Free-form HTML content areas for text, images, and embedded media</td>
+              </tr>
+              <tr>
+                <td><strong>Link Slabs</strong></td>
+                <td>Large clickable link containers for prominent navigation to related pages</td>
+              </tr>
+              <tr>
+                <td><strong>Q&amp;A Collections</strong></td>
+                <td>Question and answer pairs displayed in an expandable format, ideal for FAQ sections</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2>Components without Sidebars</h2>
+        <p>When a standard page does not use a sidebar (full-width layout), all Aggie UX components are available, including wider components that require more horizontal space:</p>
+        <ul>
+          <li>All components available in the sidebar layout</li>
+          <li>CTA Features (full-width promotional blocks)</li>
+          <li>Media Features (large image/video with text blocks)</li>
+          <li>Marketing Callouts (full-width marketing sections)</li>
+          <li>Testimonial Card groups (multi-column testimonial layouts)</li>
+          <li>Wide card groups and gallery layouts</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Best Practices</h2>
+        <p>Follow these best practices when building standard interior pages:</p>
+
+        <h3>Content Organization</h3>
+        <ul class="feature-list">
+          <li><strong>Clear hierarchy:</strong> Use heading levels (h1 through h4) to create a logical content structure. Never skip heading levels</li>
+          <li><strong>Scannable content:</strong> Break up long text with subheadings, bullet lists, and visual elements</li>
+          <li><strong>Front-load information:</strong> Place the most important content at the top of the page</li>
+          <li><strong>Consistent sidebar:</strong> Use the same sidebar navigation across all pages within a section</li>
+          <li><strong>Breadcrumbs:</strong> Ensure breadcrumbs accurately reflect the page's position in the site hierarchy</li>
+        </ul>
+
+        <h3>Component Usage</h3>
+        <ul>
+          <li>Choose components that match the content type and purpose</li>
+          <li>Avoid using too many different component types on a single page</li>
+          <li>Use section backgrounds to create visual rhythm and hierarchy</li>
+          <li>Ensure all images have descriptive alt text</li>
+          <li>Test the page layout across different viewport sizes</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Page Structure Example</h2>
+        <p>A typical standard page with sidebar follows this structure:</p>
+
+        <pre><code>&lt;!-- 1. Standard Page Header --&gt;
+&lt;section class="aux-page-header"&gt;
+  &lt;h1&gt;Page Title&lt;/h1&gt;
+&lt;/section&gt;
+
+&lt;!-- 2. Breadcrumbs --&gt;
+&lt;nav aria-label="Breadcrumb"&gt;
+  &lt;ol class="aux-breadcrumbs"&gt;
+    &lt;li&gt;&lt;a href="/"&gt;Home&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="/section/"&gt;Section&lt;/a&gt;&lt;/li&gt;
+    &lt;li aria-current="page"&gt;Current Page&lt;/li&gt;
+  &lt;/ol&gt;
+&lt;/nav&gt;
+
+&lt;!-- 3. Content Area with Sidebar --&gt;
+&lt;div class="aux-layout-sidebar"&gt;
+
+  &lt;!-- Sidebar Navigation --&gt;
+  &lt;aside class="aux-sidebar" role="complementary"&gt;
+    &lt;!-- Section navigation links --&gt;
+  &lt;/aside&gt;
+
+  &lt;!-- Main Content --&gt;
+  &lt;main class="aux-content"&gt;
+    &lt;!-- Components and content sections --&gt;
+  &lt;/main&gt;
+
+&lt;/div&gt;</code></pre>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section">
+        <h4>Aggie UX</h4>
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html">Components</a>
+        <a href="../templates.html">Templates</a>
+      </div>
+      <div class="footer-section">
+        <h4>Resources</h4>
+        <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a>
+        <a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a>
+        <a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <a href="mailto:web@tamu.edu">web@tamu.edu</a>
+        <p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="News and article template documentation for the Aggie UX design system. Versatile storytelling templates for news, blogs, and editorial content.">
+  <title>News / Article Template - Aggie UX Design System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23500000' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>AUX</text></svg>">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html">Components</a>
+        <a href="../navigation.html">Navigation</a>
+        <a href="../templates.html" class="active">Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Templates section navigation">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Templates</div>
+        <ul class="sidebar-nav">
+          <li><a href="landing-pages.html">Landing Pages</a></li>
+          <li><a href="standard-pages.html">Standard Pages</a></li>
+          <li><a href="profile-pages.html">Profile Pages</a></li>
+          <li><a href="homepage.html">Homepage</a></li>
+          <li><a href="news-article.html" class="active">News / Article</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+      <h1>News / Article Template</h1>
+
+      <p>The news and article template is a versatile storytelling format designed for article-based content. It supports news stories, blog posts, official messages, feature articles, and other editorial content that follows a narrative structure.</p>
+
+      <section>
+        <h2>Overview</h2>
+        <p>Article pages are built for long-form content with a focus on readability and storytelling. They provide a clean reading experience with appropriate typographic hierarchy, supporting media, and related content recommendations.</p>
+        <ul>
+          <li>Versatile template for news, blogs, messages, and editorial content</li>
+          <li>Optimized for long-form reading with clear typography</li>
+          <li>Two layout variations: standard and featured</li>
+          <li>Support for inline images, videos, and pull quotes</li>
+          <li>Metadata display including date, author, and categories</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Layout Variations</h2>
+        <p>The news/article template comes in two layout variations to accommodate different content priorities:</p>
+
+        <h3>Standard Layout</h3>
+        <p>The standard article layout is suitable for most news stories and editorial content. It features a straightforward content presentation with the article header, body content, and optional sidebar elements.</p>
+        <ul>
+          <li>Best for: Regular news stories, blog posts, updates, and announcements</li>
+          <li>Standard page header with article title and metadata</li>
+          <li>Content-focused layout with optional sidebar</li>
+          <li>Inline images and media within the article body</li>
+          <li>Related articles section at the bottom</li>
+        </ul>
+
+        <h3>Featured Layout</h3>
+        <p>The featured article layout provides a more visually impactful presentation for spotlighted or high-priority content. It uses a larger hero image and more prominent typography to draw attention to important stories.</p>
+        <ul>
+          <li>Best for: Feature stories, spotlights, major announcements, and flagship content</li>
+          <li>Full-width hero image at the top of the article</li>
+          <li>Larger headline typography for visual impact</li>
+          <li>Wide content area without sidebar for immersive reading</li>
+          <li>Support for pull quotes and full-width inline media</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Article Metadata</h2>
+        <p>Every article should include metadata to help readers and search engines understand the content context:</p>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Metadata Field</th>
+                <th>Description</th>
+                <th>Required</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Title</strong></td>
+                <td>The article headline, displayed as the h1 element</td>
+                <td>Yes</td>
+              </tr>
+              <tr>
+                <td><strong>Publication Date</strong></td>
+                <td>The date the article was published or last updated</td>
+                <td>Yes</td>
+              </tr>
+              <tr>
+                <td><strong>Author</strong></td>
+                <td>The name of the article author or contributing office</td>
+                <td>Recommended</td>
+              </tr>
+              <tr>
+                <td><strong>Category / Topic</strong></td>
+                <td>Content category for filtering and organization</td>
+                <td>Recommended</td>
+              </tr>
+              <tr>
+                <td><strong>Featured Image</strong></td>
+                <td>Hero or thumbnail image representing the article</td>
+                <td>Recommended</td>
+              </tr>
+              <tr>
+                <td><strong>Summary / Excerpt</strong></td>
+                <td>Brief description used in listings and social sharing</td>
+                <td>Recommended</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2>Recommended Content Structure</h2>
+        <p>Well-structured articles follow a consistent pattern that enhances readability and engagement:</p>
+
+        <h3>Standard Article Structure</h3>
+        <pre><code>&lt;!-- 1. Article Header --&gt;
+&lt;header class="aux-article-header"&gt;
+  &lt;p class="aux-article-meta"&gt;
+    &lt;span class="aux-article-category"&gt;Research&lt;/span&gt;
+    &lt;time datetime="2025-03-15"&gt;March 15, 2025&lt;/time&gt;
+  &lt;/p&gt;
+  &lt;h1&gt;Article Title Goes Here&lt;/h1&gt;
+  &lt;p class="aux-article-byline"&gt;By Author Name&lt;/p&gt;
+&lt;/header&gt;
+
+&lt;!-- 2. Featured Image --&gt;
+&lt;figure class="aux-article-hero"&gt;
+  &lt;img src="hero-image.jpg" alt="Descriptive alt text"&gt;
+  &lt;figcaption&gt;Photo caption and credit&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;!-- 3. Article Body --&gt;
+&lt;div class="aux-article-body"&gt;
+  &lt;p&gt;Lead paragraph introducing the story...&lt;/p&gt;
+  &lt;h2&gt;Section Heading&lt;/h2&gt;
+  &lt;p&gt;Supporting content...&lt;/p&gt;
+
+  &lt;!-- Inline image --&gt;
+  &lt;figure&gt;
+    &lt;img src="inline-image.jpg" alt="Descriptive alt text"&gt;
+    &lt;figcaption&gt;Image caption&lt;/figcaption&gt;
+  &lt;/figure&gt;
+
+  &lt;!-- Pull quote --&gt;
+  &lt;blockquote class="aux-pull-quote"&gt;
+    &lt;p&gt;Highlighted quote from the article.&lt;/p&gt;
+    &lt;cite&gt;Quote attribution&lt;/cite&gt;
+  &lt;/blockquote&gt;
+
+  &lt;p&gt;Continuation of the article...&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;!-- 4. Related Articles --&gt;
+&lt;section class="aux-related-articles"&gt;
+  &lt;h2&gt;Related Stories&lt;/h2&gt;
+  &lt;!-- Card group with related article cards --&gt;
+&lt;/section&gt;</code></pre>
+      </section>
+
+      <section>
+        <h2>Writing Best Practices</h2>
+        <ul class="feature-list">
+          <li><strong>Compelling headline:</strong> Write clear, descriptive headlines that accurately represent the article content</li>
+          <li><strong>Strong lead:</strong> Open with the most important information in the first paragraph</li>
+          <li><strong>Scannable structure:</strong> Use subheadings, short paragraphs, and bullet points to break up long content</li>
+          <li><strong>Visual elements:</strong> Include relevant images, videos, or infographics to support the narrative</li>
+          <li><strong>Image captions:</strong> Always provide captions and alt text for images</li>
+          <li><strong>Related content:</strong> Link to related articles or resources to encourage further exploration</li>
+          <li><strong>Accessible media:</strong> Provide captions for videos and alt text for all images</li>
+        </ul>
+
+        <div class="info-box info">
+          <p><strong>SEO Tip:</strong> Use descriptive meta titles and descriptions for each article. Include the publication date in a machine-readable format using the <code>&lt;time&gt;</code> element with a <code>datetime</code> attribute.</p>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section">
+        <h4>Aggie UX</h4>
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html">Components</a>
+        <a href="../templates.html">Templates</a>
+      </div>
+      <div class="footer-section">
+        <h4>Resources</h4>
+        <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a>
+        <a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a>
+        <a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <a href="mailto:web@tamu.edu">web@tamu.edu</a>
+        <p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

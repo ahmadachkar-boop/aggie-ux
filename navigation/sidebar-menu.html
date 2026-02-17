@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sidebar menu component documentation for the Aggie UX design system. Secondary navigation for interior pages with collapsible mobile support.">
+  <title>Sidebar Menu - Aggie UX Design System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23500000' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>AUX</text></svg>">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html">Components</a>
+        <a href="../navigation.html" class="active">Navigation</a>
+        <a href="../templates.html">Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Navigation section navigation">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Navigation</div>
+        <ul class="sidebar-nav">
+          <li><a href="navigation-components.html">Navigation Components</a></li>
+          <li><a href="sidebar-menu.html" class="active">Sidebar Menu</a></li>
+          <li><a href="sidebar-filters.html">Sidebar Filters</a></li>
+          <li><a href="skip-link.html">Skip Link</a></li>
+          <li><a href="utility-navigation.html">Utility Navigation</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+      <h1>Sidebar Menu</h1>
+
+      <p>The sidebar menu provides secondary navigation on interior pages, helping users navigate within a specific section of the website. It is an essential component for sites with deep content hierarchies.</p>
+
+      <section>
+        <h2>Overview</h2>
+        <p>The sidebar menu appears as left-side navigation on interior pages. It shows the current section and its child pages, giving users a clear understanding of where they are and what other content is available nearby.</p>
+        <ul>
+          <li>Positioned on the left side of the content area</li>
+          <li>Displays the current section heading and all child page links</li>
+          <li>Highlights the active page within the sidebar navigation</li>
+          <li>Supports nested navigation for multi-level hierarchies</li>
+          <li>Collapsible on mobile viewports for a clean responsive experience</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Behavior</h2>
+        <p>On desktop viewports, the sidebar menu is always visible alongside the main content area. On mobile devices, the sidebar collapses into a toggleable menu to conserve screen space while still providing access to section navigation.</p>
+
+        <div class="info-box">
+          <p><strong>Mobile Behavior:</strong> On screens smaller than 768px, the sidebar menu collapses and can be expanded by the user via a toggle button. This ensures the primary content remains the focal point on smaller devices.</p>
+        </div>
+
+        <h3>Desktop Layout</h3>
+        <ul>
+          <li>Sidebar is visible at all times in the left column</li>
+          <li>Main content fills the remaining space to the right</li>
+          <li>Typical sidebar width is 250&ndash;300px</li>
+        </ul>
+
+        <h3>Mobile Layout</h3>
+        <ul>
+          <li>Sidebar collapses above or below the main content</li>
+          <li>Toggle button reveals the sidebar navigation</li>
+          <li>Full-width layout for the main content area</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>In-Page Navigation</h2>
+        <p>In addition to the section sidebar, Aggie UX supports an in-page navigation option that floats in the right sidebar. This component automatically generates links to every <code>&lt;h2&gt;</code> element on the page, allowing users to jump to specific sections within long content pages.</p>
+
+        <ul>
+          <li>Floats in the right sidebar area on desktop</li>
+          <li>Automatically links to every <code>&lt;h2&gt;</code> on the page</li>
+          <li>Provides a "table of contents" experience for long pages</li>
+          <li>Highlights the currently visible section as the user scrolls</li>
+          <li>Hides on mobile to avoid cluttering the layout</li>
+        </ul>
+
+        <div class="info-box info">
+          <p><strong>Usage Tip:</strong> In-page navigation works best on pages with three or more <code>&lt;h2&gt;</code> headings. For shorter pages, the standard sidebar menu alone is sufficient.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Implementation</h2>
+        <p>The sidebar menu is implemented using semantic HTML with an <code>&lt;aside&gt;</code> element containing a <code>&lt;nav&gt;</code> element. Proper ARIA attributes ensure accessibility for screen reader users.</p>
+
+        <pre><code>&lt;aside class="sidebar" role="complementary" aria-label="Section navigation"&gt;
+  &lt;nav aria-label="Sidebar navigation"&gt;
+    &lt;h3 class="sidebar-heading"&gt;Section Title&lt;/h3&gt;
+    &lt;ul class="sidebar-nav"&gt;
+      &lt;li&gt;&lt;a href="page-one.html"&gt;Page One&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="page-two.html" class="active" aria-current="page"&gt;Page Two&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="page-three.html"&gt;Page Three&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/nav&gt;
+&lt;/aside&gt;</code></pre>
+
+        <h3>Key Attributes</h3>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Attribute</th>
+                <th>Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>role="complementary"</code></td>
+                <td>Identifies the sidebar as a complementary landmark region</td>
+              </tr>
+              <tr>
+                <td><code>aria-label</code></td>
+                <td>Provides a descriptive label for the navigation region</td>
+              </tr>
+              <tr>
+                <td><code>aria-current="page"</code></td>
+                <td>Marks the link corresponding to the current page</td>
+              </tr>
+              <tr>
+                <td><code>class="active"</code></td>
+                <td>Visually highlights the current page link</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section">
+        <h4>Aggie UX</h4>
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html">Components</a>
+        <a href="../templates.html">Templates</a>
+      </div>
+      <div class="footer-section">
+        <h4>Resources</h4>
+        <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a>
+        <a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a>
+        <a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <a href="mailto:web@tamu.edu">web@tamu.edu</a>
+        <p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

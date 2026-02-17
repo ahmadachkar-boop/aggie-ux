@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Breadcrumbs component documentation for the Aggie UX Texas A&amp;M Web Design System.">
+  <title>Breadcrumbs | Aggie UX Components</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23500000' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>AUX</text></svg>">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html" class="active">Components</a>
+        <a href="../navigation.html">Navigation</a>
+        <a href="../templates.html">Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Components navigation">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Components</div>
+        <ul class="sidebar-nav">
+          <li><a href="accordion.html">Accordion Group</a></li>
+          <li><a href="alert.html">Alert</a></li>
+          <li><a href="breadcrumbs.html" class="active">Breadcrumbs</a></li>
+          <li><a href="button-slab.html">Button Slab</a></li>
+          <li><a href="callout.html">Callout</a></li>
+          <li><a href="cards.html">Cards</a></li>
+          <li><a href="contact-cards.html">Contact Cards</a></li>
+          <li><a href="cta-feature.html">CTA Feature</a></li>
+          <li><a href="cta-links.html">CTA Links</a></li>
+          <li><a href="custom-content.html">Custom Content</a></li>
+          <li><a href="heading-groups.html">Heading Groups</a></li>
+          <li><a href="icon-list.html">Icon List</a></li>
+          <li><a href="link-list.html">Link List</a></li>
+          <li><a href="link-slab.html">Link Slab</a></li>
+          <li><a href="marketing-callout.html">Marketing Callout</a></li>
+          <li><a href="media-feature.html">Media Feature</a></li>
+          <li><a href="media-slab.html">Media Slab</a></li>
+          <li><a href="page-headers.html">Page Headers</a></li>
+          <li><a href="qa-collection.html">Q&amp;A Collection</a></li>
+          <li><a href="sidebar-components.html">Sidebar Components</a></li>
+          <li><a href="split-feature.html">Split Feature</a></li>
+          <li><a href="standalone-blockquote.html">Standalone Blockquote</a></li>
+          <li><a href="testimonial.html">Testimonial Collection</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+      <section class="section">
+        <h1>Breadcrumbs</h1>
+        <p>Breadcrumbs are a collection of links that show users where they are within the hierarchy of a website. They typically appear beneath the page header on interior pages, providing a navigational trail from the homepage to the current page.</p>
+
+        <h2>When to Use</h2>
+        <ul class="feature-list">
+          <li>On interior pages to help users understand the site structure</li>
+          <li>On websites with three or more levels of navigation depth</li>
+          <li>To provide a secondary navigation method alongside the primary site navigation</li>
+        </ul>
+
+        <h2>When Not to Use</h2>
+        <ul>
+          <li>On the homepage &mdash; the user is already at the top level</li>
+          <li>On single-level websites with no hierarchical depth</li>
+          <li>As a replacement for primary navigation</li>
+        </ul>
+
+        <h2>Live Demo</h2>
+        <div class="component-preview">
+          <div class="component-preview-header">Breadcrumb Example</div>
+          <div class="component-preview-body">
+            <nav aria-label="Breadcrumb" style="font-size: 0.9rem;">
+              <ol style="list-style: none; display: flex; gap: 0.5rem; padding: 0; margin: 0; flex-wrap: wrap;">
+                <li><a href="#" style="color: #500000; text-decoration: underline;">Home</a></li>
+                <li aria-hidden="true" style="color: #6c757d;">/</li>
+                <li><a href="#" style="color: #500000; text-decoration: underline;">Academics</a></li>
+                <li aria-hidden="true" style="color: #6c757d;">/</li>
+                <li><a href="#" style="color: #500000; text-decoration: underline;">College of Engineering</a></li>
+                <li aria-hidden="true" style="color: #6c757d;">/</li>
+                <li aria-current="page" style="color: #332C2C;">Computer Science</li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+
+        <h2>HTML Example</h2>
+        <p>Use a <code>&lt;nav&gt;</code> element with <code>aria-label="Breadcrumb"</code> to identify the breadcrumb navigation. Inside, use an ordered list to reflect the hierarchical order of pages.</p>
+
+        <pre><code>&lt;nav class="aux-breadcrumbs" aria-label="Breadcrumb"&gt;
+  &lt;ol class="aux-breadcrumbs__list"&gt;
+    &lt;li class="aux-breadcrumbs__item"&gt;
+      &lt;a href="/" class="aux-breadcrumbs__link"&gt;Home&lt;/a&gt;
+      &lt;span class="aux-breadcrumbs__separator" aria-hidden="true"&gt;/&lt;/span&gt;
+    &lt;/li&gt;
+    &lt;li class="aux-breadcrumbs__item"&gt;
+      &lt;a href="/academics" class="aux-breadcrumbs__link"&gt;Academics&lt;/a&gt;
+      &lt;span class="aux-breadcrumbs__separator" aria-hidden="true"&gt;/&lt;/span&gt;
+    &lt;/li&gt;
+    &lt;li class="aux-breadcrumbs__item"&gt;
+      &lt;a href="/academics/engineering" class="aux-breadcrumbs__link"&gt;College of Engineering&lt;/a&gt;
+      &lt;span class="aux-breadcrumbs__separator" aria-hidden="true"&gt;/&lt;/span&gt;
+    &lt;/li&gt;
+    &lt;li class="aux-breadcrumbs__item aux-breadcrumbs__item--current"&gt;
+      &lt;span aria-current="page"&gt;Computer Science&lt;/span&gt;
+    &lt;/li&gt;
+  &lt;/ol&gt;
+&lt;/nav&gt;</code></pre>
+
+        <h2>Accessibility Requirements</h2>
+        <p>Breadcrumbs must meet the following accessibility requirements to ensure all users can navigate effectively:</p>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Requirement</th>
+                <th>Details</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>nav element</strong></td>
+                <td>Wrap the breadcrumb in a <code>&lt;nav&gt;</code> element to identify it as a navigation landmark.</td>
+              </tr>
+              <tr>
+                <td><strong>aria-label</strong></td>
+                <td>Add <code>aria-label="Breadcrumb"</code> to the <code>&lt;nav&gt;</code> element to distinguish it from other navigation landmarks on the page.</td>
+              </tr>
+              <tr>
+                <td><strong>aria-current="page"</strong></td>
+                <td>Apply <code>aria-current="page"</code> to the last item in the breadcrumb to indicate the current page. This item should not be a link.</td>
+              </tr>
+              <tr>
+                <td><strong>Separators</strong></td>
+                <td>Visual separators (such as "/" or ">") must have <code>aria-hidden="true"</code> so screen readers do not announce them as content.</td>
+              </tr>
+              <tr>
+                <td><strong>Ordered list</strong></td>
+                <td>Use an <code>&lt;ol&gt;</code> element to convey the hierarchical order of the breadcrumb trail. Screen readers will announce the number of items.</td>
+              </tr>
+              <tr>
+                <td><strong>Link text</strong></td>
+                <td>Each breadcrumb link must have descriptive text that clearly identifies the page it links to. Avoid generic text like "click here."</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>Best Practices</h2>
+        <ul class="feature-list">
+          <li>Always start the breadcrumb trail with a link to the homepage</li>
+          <li>The current page should be the last item and should not be a link</li>
+          <li>Keep breadcrumb labels short and consistent with page titles</li>
+          <li>Do not use breadcrumbs to show the user's browsing history &mdash; they should reflect the site's hierarchy</li>
+          <li>On mobile, consider truncating the breadcrumb trail to show only the parent page link</li>
+        </ul>
+
+        <div class="info-box info">
+          <p><strong>Reference:</strong> For interactive examples and the latest code, visit the <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Aggie UX Component Library</a>.</p>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section"><h4>Aggie UX</h4><a href="../index.html">Welcome</a><a href="../getting-started.html">Getting Started</a><a href="../components.html">Components</a><a href="../templates.html">Templates</a></div>
+      <div class="footer-section"><h4>Resources</h4><a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a><a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a><a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a></div>
+      <div class="footer-section"><h4>Contact</h4><a href="mailto:web@tamu.edu">web@tamu.edu</a><p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p></div>
+    </div>
+    <div class="footer-bottom"><p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p></div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Icon List Collection component - Aggie UX Texas A&amp;M Web Design System. An icon list is a bulleted list with icons instead of traditional bullets.">
+  <title>Icon List Collection - Components | Aggie UX Design System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23500000' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>AUX</text></svg>">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html" class="active">Components</a>
+        <a href="../navigation.html">Navigation</a>
+        <a href="../templates.html">Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Components navigation">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Components</div>
+        <ul class="sidebar-nav">
+          <li><a href="accordion.html">Accordion Group</a></li>
+          <li><a href="alert.html">Alert</a></li>
+          <li><a href="breadcrumbs.html">Breadcrumbs</a></li>
+          <li><a href="button-slab.html">Button Slab</a></li>
+          <li><a href="callout.html">Callout</a></li>
+          <li><a href="cards.html">Cards</a></li>
+          <li><a href="contact-cards.html">Contact Cards</a></li>
+          <li><a href="cta-feature.html">CTA Feature</a></li>
+          <li><a href="cta-links.html">CTA Links</a></li>
+          <li><a href="custom-content.html">Custom Content</a></li>
+          <li><a href="heading-groups.html">Heading Groups</a></li>
+          <li><a href="icon-list.html" class="active">Icon List</a></li>
+          <li><a href="link-list.html">Link List</a></li>
+          <li><a href="link-slab.html">Link Slab</a></li>
+          <li><a href="marketing-callout.html">Marketing Callout</a></li>
+          <li><a href="media-feature.html">Media Feature</a></li>
+          <li><a href="media-slab.html">Media Slab</a></li>
+          <li><a href="page-headers.html">Page Headers</a></li>
+          <li><a href="qa-collection.html">Q&amp;A Collection</a></li>
+          <li><a href="sidebar-components.html">Sidebar Components</a></li>
+          <li><a href="split-feature.html">Split Feature</a></li>
+          <li><a href="standalone-blockquote.html">Standalone Blockquote</a></li>
+          <li><a href="testimonial.html">Testimonial Collection</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+      <h1>Icon List Collection</h1>
+
+      <p>An icon list is a bulleted list that uses icons instead of traditional bullet points. An icon list collection contains a slab intro (heading group) and one to four icon lists arranged in columns. Icon list collections can be used as main body content or as a sidebar component.</p>
+
+      <div class="info-box">
+        <p><strong>Versatile placement:</strong> Icon lists work as both main content components and sidebar components. The sidebar variant displays a single column, while the main content variant supports up to four columns.</p>
+      </div>
+
+      <!-- Overview -->
+      <section class="section">
+        <h2>Overview</h2>
+        <p>Icon list collections are ideal for presenting information in a scannable format where visual icons help users quickly identify and differentiate items. Common uses include:</p>
+        <ul>
+          <li>Listing features or benefits with representative icons</li>
+          <li>Displaying service offerings or program highlights</li>
+          <li>Presenting quick facts or key information</li>
+          <li>Sidebar navigation or resource lists with visual cues</li>
+        </ul>
+      </section>
+
+      <!-- Structure -->
+      <section class="section">
+        <h2>Structure</h2>
+        <p>An icon list collection is composed of the following elements:</p>
+        <ul>
+          <li><strong>Slab Intro</strong> &mdash; A heading group that introduces the icon list collection (optional superheading, heading and subheading).</li>
+          <li><strong>Icon Lists (1&ndash;4)</strong> &mdash; Each icon list contains a set of list items, where each item has an icon and text content.</li>
+        </ul>
+
+        <h3>HTML Structure</h3>
+        <pre><code>&lt;section class="aux-icon-list-collection"&gt;
+  &lt;div class="aux-slab-intro"&gt;
+    &lt;div class="aux-heading-group"&gt;
+      &lt;p class="aux-heading-group__superheading"&gt;Why Choose Us&lt;/p&gt;
+      &lt;h2 class="aux-heading-group__heading"&gt;Our Strengths&lt;/h2&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class="aux-icon-list-collection__lists"&gt;
+    &lt;ul class="aux-icon-list"&gt;
+      &lt;li class="aux-icon-list__item"&gt;
+        &lt;span class="aux-icon-list__icon" aria-hidden="true"&gt;
+          &lt;!-- icon SVG or class --&gt;
+        &lt;/span&gt;
+        &lt;span class="aux-icon-list__text"&gt;World-class faculty&lt;/span&gt;
+      &lt;/li&gt;
+      &lt;li class="aux-icon-list__item"&gt;
+        &lt;span class="aux-icon-list__icon" aria-hidden="true"&gt;
+          &lt;!-- icon SVG or class --&gt;
+        &lt;/span&gt;
+        &lt;span class="aux-icon-list__text"&gt;State-of-the-art facilities&lt;/span&gt;
+      &lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/div&gt;
+&lt;/section&gt;</code></pre>
+      </section>
+
+      <!-- Example: Single Column -->
+      <section class="section">
+        <h2>Single Column Example</h2>
+        <p>A single icon list with a slab intro heading group.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Single Column Icon List</div>
+          <div class="component-preview-body">
+            <div style="max-width: 600px; margin: 0 auto; padding: 1.5rem;">
+              <p style="text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.875rem; color: #500000; font-weight: 600; margin: 0 0 0.25rem;">Student Life</p>
+              <h3 style="margin: 0 0 1.5rem; font-size: 1.5rem;">Campus Resources</h3>
+              <ul style="list-style: none; padding: 0; margin: 0;">
+                <li style="display: flex; align-items: flex-start; margin-bottom: 1rem;">
+                  <span style="color: #500000; font-size: 1.25rem; margin-right: 0.75rem; flex-shrink: 0;">&#9733;</span>
+                  <span>Student Health Services</span>
+                </li>
+                <li style="display: flex; align-items: flex-start; margin-bottom: 1rem;">
+                  <span style="color: #500000; font-size: 1.25rem; margin-right: 0.75rem; flex-shrink: 0;">&#9733;</span>
+                  <span>Career Center and Professional Development</span>
+                </li>
+                <li style="display: flex; align-items: flex-start; margin-bottom: 1rem;">
+                  <span style="color: #500000; font-size: 1.25rem; margin-right: 0.75rem; flex-shrink: 0;">&#9733;</span>
+                  <span>Libraries and Study Spaces</span>
+                </li>
+                <li style="display: flex; align-items: flex-start; margin-bottom: 1rem;">
+                  <span style="color: #500000; font-size: 1.25rem; margin-right: 0.75rem; flex-shrink: 0;">&#9733;</span>
+                  <span>Recreation Center and Intramural Sports</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Example: Multi-Column -->
+      <section class="section">
+        <h2>Multi-Column Example</h2>
+        <p>An icon list collection with two columns of icon lists, ideal for presenting related categories side by side.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Two-Column Icon List</div>
+          <div class="component-preview-body">
+            <div style="padding: 1.5rem;">
+              <h3 style="text-align: center; margin: 0 0 1.5rem; font-size: 1.5rem;">University Services</h3>
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+                <div>
+                  <h4 style="margin: 0 0 1rem; color: #500000;">Academic</h4>
+                  <ul style="list-style: none; padding: 0; margin: 0;">
+                    <li style="display: flex; align-items: flex-start; margin-bottom: 0.75rem;">
+                      <span style="color: #500000; margin-right: 0.75rem;">&#128218;</span>
+                      <span>Academic Advising</span>
+                    </li>
+                    <li style="display: flex; align-items: flex-start; margin-bottom: 0.75rem;">
+                      <span style="color: #500000; margin-right: 0.75rem;">&#127891;</span>
+                      <span>Tutoring Services</span>
+                    </li>
+                    <li style="display: flex; align-items: flex-start; margin-bottom: 0.75rem;">
+                      <span style="color: #500000; margin-right: 0.75rem;">&#128187;</span>
+                      <span>Online Learning</span>
+                    </li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 style="margin: 0 0 1rem; color: #500000;">Support</h4>
+                  <ul style="list-style: none; padding: 0; margin: 0;">
+                    <li style="display: flex; align-items: flex-start; margin-bottom: 0.75rem;">
+                      <span style="color: #500000; margin-right: 0.75rem;">&#128176;</span>
+                      <span>Financial Aid</span>
+                    </li>
+                    <li style="display: flex; align-items: flex-start; margin-bottom: 0.75rem;">
+                      <span style="color: #500000; margin-right: 0.75rem;">&#127968;</span>
+                      <span>Housing Services</span>
+                    </li>
+                    <li style="display: flex; align-items: flex-start; margin-bottom: 0.75rem;">
+                      <span style="color: #500000; margin-right: 0.75rem;">&#128664;</span>
+                      <span>Transportation</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sidebar Variant -->
+      <section class="section">
+        <h2>Sidebar Variant</h2>
+        <p>When placed in the sidebar, the icon list displays as a single column with a more compact layout. The sidebar variant is useful for supplementary resource lists or quick-reference information.</p>
+
+        <pre><code>&lt;aside class="aux-sidebar"&gt;
+  &lt;div class="aux-icon-list-collection aux-icon-list-collection--sidebar"&gt;
+    &lt;h3 class="aux-heading-group__heading"&gt;Quick Links&lt;/h3&gt;
+    &lt;ul class="aux-icon-list"&gt;
+      &lt;li class="aux-icon-list__item"&gt;
+        &lt;span class="aux-icon-list__icon" aria-hidden="true"&gt;&lt;/span&gt;
+        &lt;span class="aux-icon-list__text"&gt;Apply Now&lt;/span&gt;
+      &lt;/li&gt;
+      &lt;li class="aux-icon-list__item"&gt;
+        &lt;span class="aux-icon-list__icon" aria-hidden="true"&gt;&lt;/span&gt;
+        &lt;span class="aux-icon-list__text"&gt;Request Info&lt;/span&gt;
+      &lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;</code></pre>
+      </section>
+
+      <!-- Best Practices -->
+      <section class="section">
+        <h2>Best Practices</h2>
+        <ul>
+          <li>Use consistent icon styles throughout a single icon list collection &mdash; do not mix filled and outlined icons.</li>
+          <li>Keep list item text concise and scannable.</li>
+          <li>Use a maximum of four columns for main content placement; one column for sidebar placement.</li>
+          <li>Mark icons as decorative with <code>aria-hidden="true"</code> when the text content is sufficiently descriptive.</li>
+          <li>Choose icons that clearly relate to the associated text content.</li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section"><h4>Aggie UX</h4><a href="../index.html">Welcome</a><a href="../getting-started.html">Getting Started</a><a href="../components.html">Components</a><a href="../templates.html">Templates</a></div>
+      <div class="footer-section"><h4>Resources</h4><a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a><a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a><a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a></div>
+      <div class="footer-section"><h4>Contact</h4><a href="mailto:web@tamu.edu">web@tamu.edu</a><p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p></div>
+    </div>
+    <div class="footer-bottom"><p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p></div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

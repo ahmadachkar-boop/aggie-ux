@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Testimonial Collection component - Aggie UX Texas A&amp;M Web Design System. A collection of testimonial cards with quotations, citations and optional media.">
+  <title>Testimonial Collection - Components | Aggie UX Design System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23500000' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>AUX</text></svg>">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html" class="active">Components</a>
+        <a href="../navigation.html">Navigation</a>
+        <a href="../templates.html">Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Components navigation">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Components</div>
+        <ul class="sidebar-nav">
+          <li><a href="accordion.html">Accordion Group</a></li>
+          <li><a href="alert.html">Alert</a></li>
+          <li><a href="breadcrumbs.html">Breadcrumbs</a></li>
+          <li><a href="button-slab.html">Button Slab</a></li>
+          <li><a href="callout.html">Callout</a></li>
+          <li><a href="cards.html">Cards</a></li>
+          <li><a href="contact-cards.html">Contact Cards</a></li>
+          <li><a href="cta-feature.html">CTA Feature</a></li>
+          <li><a href="cta-links.html">CTA Links</a></li>
+          <li><a href="custom-content.html">Custom Content</a></li>
+          <li><a href="heading-groups.html">Heading Groups</a></li>
+          <li><a href="icon-list.html">Icon List</a></li>
+          <li><a href="link-list.html">Link List</a></li>
+          <li><a href="link-slab.html">Link Slab</a></li>
+          <li><a href="marketing-callout.html">Marketing Callout</a></li>
+          <li><a href="media-feature.html">Media Feature</a></li>
+          <li><a href="media-slab.html">Media Slab</a></li>
+          <li><a href="page-headers.html">Page Headers</a></li>
+          <li><a href="qa-collection.html">Q&amp;A Collection</a></li>
+          <li><a href="sidebar-components.html">Sidebar Components</a></li>
+          <li><a href="split-feature.html">Split Feature</a></li>
+          <li><a href="standalone-blockquote.html">Standalone Blockquote</a></li>
+          <li><a href="testimonial.html" class="active">Testimonial Collection</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+      <h1>Testimonial Collection</h1>
+
+      <p>A testimonial collection displays a group of testimonial cards. Each testimonial card features a quotation with a required citation and optional media, which can be either an icon or an image. Testimonial images use a non-responsive 16:9 aspect ratio. Testimonial collections add social proof and personal stories to a page.</p>
+
+      <div class="info-box">
+        <p><strong>Required citation:</strong> Every testimonial card must include a citation attributing the quote to its source. This is a required element and cannot be omitted.</p>
+      </div>
+
+      <!-- Overview -->
+      <section class="section">
+        <h2>Overview</h2>
+        <p>Testimonial collections are powerful tools for building trust and credibility. They allow you to showcase voices from students, alumni, faculty, parents and partners. Common uses include:</p>
+        <ul>
+          <li>Student and alumni success stories on admissions pages</li>
+          <li>Faculty endorsements on program pages</li>
+          <li>Partner testimonials on research or outreach pages</li>
+          <li>Parent perspectives on student life pages</li>
+        </ul>
+      </section>
+
+      <!-- Anatomy -->
+      <section class="section">
+        <h2>Anatomy of a Testimonial Card</h2>
+        <p>Each testimonial card contains:</p>
+        <ul>
+          <li><strong>Quotation</strong> (required) &mdash; The testimonial text displayed as a blockquote.</li>
+          <li><strong>Citation</strong> (required) &mdash; The name and optionally the title, class year or affiliation of the person quoted.</li>
+          <li><strong>Media</strong> (optional) &mdash; Either:
+            <ul>
+              <li><strong>Image</strong> &mdash; A non-responsive 16:9 photo of the person quoted.</li>
+              <li><strong>Icon</strong> &mdash; A decorative icon in place of a photo.</li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Example: With Images -->
+      <section class="section">
+        <h2>Testimonial Cards with Images</h2>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Testimonial Collection with Images</div>
+          <div class="component-preview-body">
+            <div style="padding: 2rem;">
+              <h3 style="text-align: center; margin: 0 0 1.5rem; font-size: 1.5rem;">What Aggies Are Saying</h3>
+              <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1.5rem;">
+
+                <div style="border: 1px solid #e9ecef; border-radius: 4px; overflow: hidden;">
+                  <div style="background: #e9ecef; height: 120px; display: flex; align-items: center; justify-content: center; color: #6c757d; font-size: 0.75rem;">[16:9 Photo]</div>
+                  <div style="padding: 1.25rem;">
+                    <blockquote style="margin: 0 0 1rem; font-style: italic; font-size: 0.9rem; line-height: 1.6; color: #333;">&ldquo;My experience at Texas A&amp;M shaped who I am today. The values I learned here stay with me in everything I do.&rdquo;</blockquote>
+                    <cite style="font-style: normal; font-size: 0.85rem; color: #500000; font-weight: 600;">Maria Garcia '22</cite>
+                    <p style="margin: 0.25rem 0 0; font-size: 0.8rem; color: #6c757d;">Aerospace Engineering</p>
+                  </div>
+                </div>
+
+                <div style="border: 1px solid #e9ecef; border-radius: 4px; overflow: hidden;">
+                  <div style="background: #e9ecef; height: 120px; display: flex; align-items: center; justify-content: center; color: #6c757d; font-size: 0.75rem;">[16:9 Photo]</div>
+                  <div style="padding: 1.25rem;">
+                    <blockquote style="margin: 0 0 1rem; font-style: italic; font-size: 0.9rem; line-height: 1.6; color: #333;">&ldquo;The research opportunities here are unmatched. I was able to work alongside world-renowned faculty from my first semester.&rdquo;</blockquote>
+                    <cite style="font-style: normal; font-size: 0.85rem; color: #500000; font-weight: 600;">James Chen '24</cite>
+                    <p style="margin: 0.25rem 0 0; font-size: 0.8rem; color: #6c757d;">Biomedical Sciences</p>
+                  </div>
+                </div>
+
+                <div style="border: 1px solid #e9ecef; border-radius: 4px; overflow: hidden;">
+                  <div style="background: #e9ecef; height: 120px; display: flex; align-items: center; justify-content: center; color: #6c757d; font-size: 0.75rem;">[16:9 Photo]</div>
+                  <div style="padding: 1.25rem;">
+                    <blockquote style="margin: 0 0 1rem; font-style: italic; font-size: 0.9rem; line-height: 1.6; color: #333;">&ldquo;The Aggie Network opened doors I never imagined possible. My career took off thanks to the connections I made here.&rdquo;</blockquote>
+                    <cite style="font-style: normal; font-size: 0.85rem; color: #500000; font-weight: 600;">David Williams '19</cite>
+                    <p style="margin: 0.25rem 0 0; font-size: 0.8rem; color: #6c757d;">Mays Business School</p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Example: With Icons -->
+      <section class="section">
+        <h2>Testimonial Cards with Icons</h2>
+        <p>When photos are not available, testimonial cards can use decorative icons in place of images.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Testimonial Collection with Icons</div>
+          <div class="component-preview-body">
+            <div style="padding: 2rem;">
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; max-width: 700px; margin: 0 auto;">
+
+                <div style="border: 1px solid #e9ecef; border-radius: 4px; padding: 1.5rem; text-align: center;">
+                  <div style="width: 60px; height: 60px; border-radius: 50%; background: #f8f9fa; margin: 0 auto 1rem; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; color: #500000;">&#128100;</div>
+                  <blockquote style="margin: 0 0 1rem; font-style: italic; font-size: 0.9rem; line-height: 1.6; color: #333;">&ldquo;The support system at Texas A&amp;M is incredible. Professors genuinely care about your success.&rdquo;</blockquote>
+                  <cite style="font-style: normal; font-size: 0.85rem; color: #500000; font-weight: 600;">Anonymous Student</cite>
+                  <p style="margin: 0.25rem 0 0; font-size: 0.8rem; color: #6c757d;">Class of 2025</p>
+                </div>
+
+                <div style="border: 1px solid #e9ecef; border-radius: 4px; padding: 1.5rem; text-align: center;">
+                  <div style="width: 60px; height: 60px; border-radius: 50%; background: #f8f9fa; margin: 0 auto 1rem; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; color: #500000;">&#128100;</div>
+                  <blockquote style="margin: 0 0 1rem; font-style: italic; font-size: 0.9rem; line-height: 1.6; color: #333;">&ldquo;As a parent, I could not be more impressed with the education and values Texas A&amp;M instills.&rdquo;</blockquote>
+                  <cite style="font-style: normal; font-size: 0.85rem; color: #500000; font-weight: 600;">Parent Testimonial</cite>
+                  <p style="margin: 0.25rem 0 0; font-size: 0.8rem; color: #6c757d;">Parent of Class of 2023</p>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HTML Structure -->
+      <section class="section">
+        <h2>HTML Structure</h2>
+        <pre><code>&lt;section class="aux-testimonial-collection"&gt;
+  &lt;div class="aux-heading-group"&gt;
+    &lt;h2 class="aux-heading-group__heading"&gt;What Aggies Are Saying&lt;/h2&gt;
+  &lt;/div&gt;
+
+  &lt;div class="aux-testimonial-collection__cards"&gt;
+
+    &lt;!-- Testimonial Card with Image --&gt;
+    &lt;div class="aux-testimonial-card"&gt;
+      &lt;div class="aux-testimonial-card__media"&gt;
+        &lt;img src="student.jpg" alt="Maria Garcia"&gt;
+      &lt;/div&gt;
+      &lt;blockquote class="aux-testimonial-card__quote"&gt;
+        &lt;p&gt;My experience at Texas A&amp;amp;M shaped who I am today.&lt;/p&gt;
+      &lt;/blockquote&gt;
+      &lt;cite class="aux-testimonial-card__citation"&gt;
+        &lt;span class="aux-testimonial-card__author"&gt;Maria Garcia '22&lt;/span&gt;
+        &lt;span class="aux-testimonial-card__role"&gt;Aerospace Engineering&lt;/span&gt;
+      &lt;/cite&gt;
+    &lt;/div&gt;
+
+    &lt;!-- Testimonial Card with Icon --&gt;
+    &lt;div class="aux-testimonial-card"&gt;
+      &lt;div class="aux-testimonial-card__icon"&gt;
+        &lt;!-- icon element --&gt;
+      &lt;/div&gt;
+      &lt;blockquote class="aux-testimonial-card__quote"&gt;
+        &lt;p&gt;The support system at Texas A&amp;amp;M is incredible.&lt;/p&gt;
+      &lt;/blockquote&gt;
+      &lt;cite class="aux-testimonial-card__citation"&gt;
+        &lt;span class="aux-testimonial-card__author"&gt;Anonymous Student&lt;/span&gt;
+        &lt;span class="aux-testimonial-card__role"&gt;Class of 2025&lt;/span&gt;
+      &lt;/cite&gt;
+    &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;/section&gt;</code></pre>
+      </section>
+
+      <!-- Media Options -->
+      <section class="section">
+        <h2>Media Options</h2>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Option</th>
+                <th>Description</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Image</strong></td>
+                <td>A photograph of the person quoted</td>
+                <td>Uses non-responsive 16:9 aspect ratio; provide descriptive alt text</td>
+              </tr>
+              <tr>
+                <td><strong>Icon</strong></td>
+                <td>A decorative icon placeholder</td>
+                <td>Use when a photo is unavailable; mark as decorative with <code>aria-hidden="true"</code></td>
+              </tr>
+              <tr>
+                <td><strong>None</strong></td>
+                <td>No media element</td>
+                <td>Card displays quotation and citation only</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Best Practices -->
+      <section class="section">
+        <h2>Best Practices</h2>
+        <ul>
+          <li>Always include a citation with the person's name &mdash; this is a required element.</li>
+          <li>Keep testimonial quotes concise, ideally one to three sentences.</li>
+          <li>Use real quotes from real people whenever possible for authenticity.</li>
+          <li>When using images, provide quality photos that accurately represent the person quoted.</li>
+          <li>Use a consistent media option within a single collection (all images, all icons, or all without media).</li>
+          <li>Display two to four testimonial cards per collection for optimal visual balance.</li>
+          <li>Ensure testimonial content is relevant to the page and audience.</li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section"><h4>Aggie UX</h4><a href="../index.html">Welcome</a><a href="../getting-started.html">Getting Started</a><a href="../components.html">Components</a><a href="../templates.html">Templates</a></div>
+      <div class="footer-section"><h4>Resources</h4><a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a><a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a><a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a></div>
+      <div class="footer-section"><h4>Contact</h4><a href="mailto:web@tamu.edu">web@tamu.edu</a><p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p></div>
+    </div>
+    <div class="footer-bottom"><p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p></div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

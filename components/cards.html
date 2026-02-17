@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cards and Card Groups component documentation for the Aggie UX Texas A&amp;M Web Design System.">
+  <title>Cards &amp; Card Groups | Aggie UX Components</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23500000' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>AUX</text></svg>">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html" class="active">Components</a>
+        <a href="../navigation.html">Navigation</a>
+        <a href="../templates.html">Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Components navigation">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Components</div>
+        <ul class="sidebar-nav">
+          <li><a href="accordion.html">Accordion Group</a></li>
+          <li><a href="alert.html">Alert</a></li>
+          <li><a href="breadcrumbs.html">Breadcrumbs</a></li>
+          <li><a href="button-slab.html">Button Slab</a></li>
+          <li><a href="callout.html">Callout</a></li>
+          <li><a href="cards.html" class="active">Cards</a></li>
+          <li><a href="contact-cards.html">Contact Cards</a></li>
+          <li><a href="cta-feature.html">CTA Feature</a></li>
+          <li><a href="cta-links.html">CTA Links</a></li>
+          <li><a href="custom-content.html">Custom Content</a></li>
+          <li><a href="heading-groups.html">Heading Groups</a></li>
+          <li><a href="icon-list.html">Icon List</a></li>
+          <li><a href="link-list.html">Link List</a></li>
+          <li><a href="link-slab.html">Link Slab</a></li>
+          <li><a href="marketing-callout.html">Marketing Callout</a></li>
+          <li><a href="media-feature.html">Media Feature</a></li>
+          <li><a href="media-slab.html">Media Slab</a></li>
+          <li><a href="page-headers.html">Page Headers</a></li>
+          <li><a href="qa-collection.html">Q&amp;A Collection</a></li>
+          <li><a href="sidebar-components.html">Sidebar Components</a></li>
+          <li><a href="split-feature.html">Split Feature</a></li>
+          <li><a href="standalone-blockquote.html">Standalone Blockquote</a></li>
+          <li><a href="testimonial.html">Testimonial Collection</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+      <section class="section">
+        <h1>Cards &amp; Card Groups</h1>
+        <p>A card is a small, versatile content container consisting of a <strong>heading</strong> and <strong>description</strong> at minimum, with multiple media and CTA options. Cards are one of the most commonly used components in Aggie UX, suitable for a wide variety of content types.</p>
+
+        <h2>Card Anatomy</h2>
+        <p>Each card can include the following elements:</p>
+        <ul class="feature-list">
+          <li><strong>Media</strong> (optional) &mdash; An image, icon, or video thumbnail</li>
+          <li><strong>Heading</strong> (required) &mdash; The card's title, often linked</li>
+          <li><strong>Description</strong> (required) &mdash; A brief summary or supporting text</li>
+          <li><strong>CTA</strong> (optional) &mdash; A button or link for further action</li>
+          <li><strong>Tags/Labels</strong> (optional) &mdash; Metadata or category labels</li>
+        </ul>
+
+        <h2>Standard Card</h2>
+        <p>The standard card is the most common variant. It displays content in a compact, vertically stacked format.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Standard Card</div>
+          <div class="component-preview-body">
+            <div style="max-width: 360px; border: 1px solid #dee2e6; border-radius: 8px; overflow: hidden; background: #ffffff;">
+              <div style="background-color: #e9ecef; height: 180px; display: flex; align-items: center; justify-content: center; color: #6c757d; font-size: 0.85rem;">Image Placeholder (16:9)</div>
+              <div style="padding: 1.25rem;">
+                <h3 style="margin-top: 0; margin-bottom: 0.5rem; font-size: 1.1rem;"><a href="#" style="color: #500000; text-decoration: none;">Research Excellence Award</a></h3>
+                <p style="color: #6c757d; font-size: 0.9rem; margin-bottom: 1rem;">Texas A&amp;M researchers recognized for groundbreaking contributions to renewable energy technology.</p>
+                <a href="#" style="color: #500000; font-weight: 600; text-decoration: none; font-size: 0.9rem;">Read more &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <pre><code>&lt;div class="aux-card"&gt;
+  &lt;div class="aux-card__media"&gt;
+    &lt;img src="image.jpg" alt="Descriptive alt text"&gt;
+  &lt;/div&gt;
+  &lt;div class="aux-card__body"&gt;
+    &lt;h3 class="aux-card__title"&gt;
+      &lt;a href="/research-award" class="aux-card__link"&gt;Research Excellence Award&lt;/a&gt;
+    &lt;/h3&gt;
+    &lt;p class="aux-card__description"&gt;
+      Texas A&amp;M researchers recognized for groundbreaking
+      contributions to renewable energy technology.
+    &lt;/p&gt;
+    &lt;a href="/research-award" class="aux-card__cta"&gt;Read more&lt;/a&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+
+        <h2>Featured Card</h2>
+        <p>The featured card variant provides increased visual prominence with a larger image area and bolder typography. Use featured cards sparingly to highlight the most important content.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Featured Card</div>
+          <div class="component-preview-body">
+            <div style="max-width: 100%; border: 1px solid #dee2e6; border-radius: 8px; overflow: hidden; background: #ffffff; display: flex; flex-wrap: wrap;">
+              <div style="background-color: #e9ecef; min-height: 200px; flex: 1 1 300px; display: flex; align-items: center; justify-content: center; color: #6c757d; font-size: 0.85rem;">Featured Image</div>
+              <div style="padding: 2rem; flex: 1 1 300px; display: flex; flex-direction: column; justify-content: center;">
+                <p style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; color: #998542; margin-bottom: 0.25rem; font-weight: 600;">Featured Story</p>
+                <h3 style="margin-top: 0; margin-bottom: 0.75rem; font-size: 1.4rem;"><a href="#" style="color: #500000; text-decoration: none;">Aggies Lead the Way in AI Innovation</a></h3>
+                <p style="color: #6c757d; font-size: 0.95rem; margin-bottom: 1.25rem;">A new interdisciplinary initiative brings together faculty from engineering, science, and liberal arts to tackle the challenges and opportunities of artificial intelligence.</p>
+                <a href="#" style="display: inline-block; padding: 0.6rem 1.5rem; background-color: #500000; color: #ffffff; text-decoration: none; font-weight: 600; border-radius: 4px; font-size: 0.9rem; align-self: flex-start;">Read the Story</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <pre><code>&lt;div class="aux-card aux-card--featured"&gt;
+  &lt;div class="aux-card__media"&gt;
+    &lt;img src="featured-image.jpg" alt="Descriptive alt text"&gt;
+  &lt;/div&gt;
+  &lt;div class="aux-card__body"&gt;
+    &lt;span class="aux-card__label"&gt;Featured Story&lt;/span&gt;
+    &lt;h3 class="aux-card__title"&gt;
+      &lt;a href="/ai-innovation" class="aux-card__link"&gt;Aggies Lead the Way in AI Innovation&lt;/a&gt;
+    &lt;/h3&gt;
+    &lt;p class="aux-card__description"&gt;
+      A new interdisciplinary initiative brings together faculty from
+      engineering, science, and liberal arts to tackle the challenges
+      and opportunities of artificial intelligence.
+    &lt;/p&gt;
+    &lt;a href="/ai-innovation" class="aux-button aux-button--primary"&gt;Read the Story&lt;/a&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+
+        <h2>Card Groups</h2>
+        <p>A card group is a collection of cards displayed together in a grid layout. Card groups can include an optional section intro with a heading and description above the cards.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Card Group (3 Columns)</div>
+          <div class="component-preview-body">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem;">
+              <div style="border: 1px solid #dee2e6; border-radius: 8px; overflow: hidden; background: #ffffff;">
+                <div style="background-color: #e9ecef; height: 140px; display: flex; align-items: center; justify-content: center; color: #6c757d; font-size: 0.8rem;">Image</div>
+                <div style="padding: 1rem;">
+                  <h4 style="margin-top: 0; margin-bottom: 0.5rem; font-size: 1rem;"><a href="#" style="color: #500000; text-decoration: none;">Undergraduate Programs</a></h4>
+                  <p style="color: #6c757d; font-size: 0.85rem; margin: 0;">Explore over 130 undergraduate degree programs.</p>
+                </div>
+              </div>
+              <div style="border: 1px solid #dee2e6; border-radius: 8px; overflow: hidden; background: #ffffff;">
+                <div style="background-color: #e9ecef; height: 140px; display: flex; align-items: center; justify-content: center; color: #6c757d; font-size: 0.8rem;">Image</div>
+                <div style="padding: 1rem;">
+                  <h4 style="margin-top: 0; margin-bottom: 0.5rem; font-size: 1rem;"><a href="#" style="color: #500000; text-decoration: none;">Graduate Programs</a></h4>
+                  <p style="color: #6c757d; font-size: 0.85rem; margin: 0;">Advance your career with a master's or doctoral degree.</p>
+                </div>
+              </div>
+              <div style="border: 1px solid #dee2e6; border-radius: 8px; overflow: hidden; background: #ffffff;">
+                <div style="background-color: #e9ecef; height: 140px; display: flex; align-items: center; justify-content: center; color: #6c757d; font-size: 0.8rem;">Image</div>
+                <div style="padding: 1rem;">
+                  <h4 style="margin-top: 0; margin-bottom: 0.5rem; font-size: 1rem;"><a href="#" style="color: #500000; text-decoration: none;">Online Learning</a></h4>
+                  <p style="color: #6c757d; font-size: 0.85rem; margin: 0;">Flexible online programs for working professionals.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <pre><code>&lt;section class="aux-card-group"&gt;
+  &lt;div class="aux-card-group__intro"&gt;
+    &lt;h2 class="aux-card-group__heading"&gt;Academic Programs&lt;/h2&gt;
+    &lt;p class="aux-card-group__description"&gt;
+      Discover the right program for your goals.
+    &lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class="aux-card-group__grid"&gt;
+    &lt;div class="aux-card"&gt;
+      &lt;div class="aux-card__media"&gt;
+        &lt;img src="undergrad.jpg" alt="Undergraduate campus"&gt;
+      &lt;/div&gt;
+      &lt;div class="aux-card__body"&gt;
+        &lt;h3 class="aux-card__title"&gt;
+          &lt;a href="/undergrad"&gt;Undergraduate Programs&lt;/a&gt;
+        &lt;/h3&gt;
+        &lt;p class="aux-card__description"&gt;
+          Explore over 130 undergraduate degree programs.
+        &lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;!-- Additional cards... --&gt;
+  &lt;/div&gt;
+&lt;/section&gt;</code></pre>
+
+        <h2>Card Slabs</h2>
+        <p>A card slab displays cards within a full-width slab layout with a background color, providing visual separation from surrounding content. Card slabs are useful for creating distinct sections on a page.</p>
+
+        <pre><code>&lt;section class="aux-card-slab"&gt;
+  &lt;div class="aux-card-slab__inner"&gt;
+    &lt;div class="aux-card-group__intro"&gt;
+      &lt;h2&gt;Why Texas A&amp;M?&lt;/h2&gt;
+    &lt;/div&gt;
+    &lt;div class="aux-card-group__grid"&gt;
+      &lt;!-- Cards go here --&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;</code></pre>
+
+        <h2>Card Variant Reference</h2>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Variant</th>
+                <th>Class</th>
+                <th>Description</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Standard</strong></td>
+                <td><code>aux-card</code></td>
+                <td>Default card with vertical stack layout</td>
+              </tr>
+              <tr>
+                <td><strong>Featured</strong></td>
+                <td><code>aux-card--featured</code></td>
+                <td>Larger card with horizontal layout for highlighted content</td>
+              </tr>
+              <tr>
+                <td><strong>Card Group</strong></td>
+                <td><code>aux-card-group</code></td>
+                <td>Collection of cards in a responsive grid with optional intro</td>
+              </tr>
+              <tr>
+                <td><strong>Card Slab</strong></td>
+                <td><code>aux-card-slab</code></td>
+                <td>Full-width section containing a card group with background</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>Accessibility</h2>
+        <ul class="feature-list">
+          <li>Card headings should use the correct heading level in the document hierarchy</li>
+          <li>All card images must include descriptive <code>alt</code> text. Use an empty <code>alt=""</code> only for purely decorative images</li>
+          <li>If the entire card is clickable, ensure the link target encompasses the card and provides clear focus styles</li>
+          <li>Card CTA links must have unique, descriptive text &mdash; avoid repetitive "Read more" links without additional context (use <code>aria-label</code> if needed)</li>
+          <li>Card groups should use semantic HTML to convey the relationship between cards</li>
+        </ul>
+
+        <div class="info-box info">
+          <p><strong>Reference:</strong> For interactive examples and the latest code, visit the <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Aggie UX Component Library</a>.</p>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section"><h4>Aggie UX</h4><a href="../index.html">Welcome</a><a href="../getting-started.html">Getting Started</a><a href="../components.html">Components</a><a href="../templates.html">Templates</a></div>
+      <div class="footer-section"><h4>Resources</h4><a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a><a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a><a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a></div>
+      <div class="footer-section"><h4>Contact</h4><a href="mailto:web@tamu.edu">web@tamu.edu</a><p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p></div>
+    </div>
+    <div class="footer-bottom"><p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p></div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

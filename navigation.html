@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aggie UX Navigation System - Accessible navigation components, sidebar menus, filters and skip links for Texas A&amp;M University websites.">
+  <title>Navigation - Aggie UX Design System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23500000' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>AUX</text></svg>">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="index.html">Welcome</a>
+        <a href="getting-started.html">Getting Started</a>
+        <a href="components.html">Components</a>
+        <a href="navigation.html" class="active">Navigation</a>
+        <a href="templates.html">Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Navigation section links">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Navigation</div>
+        <ul class="sidebar-nav">
+          <li><a href="navigation.html" class="active">Navigation Overview</a></li>
+          <li><a href="navigation/navigation-components.html">Navigation Components</a></li>
+          <li><a href="navigation/sidebar-menu.html">Sidebar Menu</a></li>
+          <li><a href="navigation/sidebar-filters.html">Sidebar Filters</a></li>
+          <li><a href="navigation/skip-link.html">Skip Link</a></li>
+          <li><a href="navigation/utility-navigation.html">Utility Navigation</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+      <!-- Hero -->
+      <section class="section">
+        <div class="hero">
+          <h1>Navigation</h1>
+          <p>The Aggie UX navigation system provides consistent, accessible wayfinding across all Texas A&amp;M University websites. From primary site navigation to sidebar menus and skip links, every navigation component is built to help users find content efficiently.</p>
+        </div>
+      </section>
+
+      <!-- Overview -->
+      <section class="section">
+        <h2>Navigation System Overview</h2>
+        <p>Effective navigation is critical to a successful website. The Aggie UX navigation system is designed to be intuitive, consistent across all university sites, and fully accessible to users of all abilities. It includes components for primary navigation, secondary navigation, sidebar wayfinding and accessibility shortcuts.</p>
+
+        <p>The navigation components work together to create a complete wayfinding experience:</p>
+        <ul class="feature-list">
+          <li><strong>Primary navigation</strong> provides top-level access to main site sections</li>
+          <li><strong>Sidebar menus</strong> offer deeper navigation within sections</li>
+          <li><strong>Sidebar filters</strong> allow users to refine content listings</li>
+          <li><strong>Utility navigation</strong> surfaces secondary actions and site-wide tools</li>
+          <li><strong>Skip links</strong> enable keyboard users to bypass repetitive content</li>
+        </ul>
+      </section>
+
+      <!-- Navigation Components -->
+      <section class="section">
+        <h2>Navigation Components</h2>
+        <p>Explore each navigation component in detail, including implementation guidelines, markup examples and accessibility requirements.</p>
+
+        <div class="cards-grid">
+          <div class="card">
+            <h3>Navigation Components</h3>
+            <p>The primary site navigation bar with responsive behavior, dropdown menus and mobile toggle. Includes header navigation and main menu patterns.</p>
+            <a href="navigation/navigation-components.html" class="card-link">View navigation components</a>
+          </div>
+          <div class="card">
+            <h3>Sidebar Menu</h3>
+            <p>Vertical sidebar navigation for interior pages, providing section-level and page-level links with active state indicators and nested hierarchy.</p>
+            <a href="navigation/sidebar-menu.html" class="card-link">View sidebar menu</a>
+          </div>
+          <div class="card">
+            <h3>Sidebar Filters</h3>
+            <p>Filter controls for sidebar placement that allow users to refine content listings by category, date, tag or custom criteria.</p>
+            <a href="navigation/sidebar-filters.html" class="card-link">View sidebar filters</a>
+          </div>
+          <div class="card">
+            <h3>Skip Link</h3>
+            <p>An accessibility component that allows keyboard users to skip directly to the main content, bypassing the header and navigation. Required on all Aggie UX pages.</p>
+            <a href="navigation/skip-link.html" class="card-link">View skip link</a>
+          </div>
+          <div class="card">
+            <h3>Utility Navigation</h3>
+            <p>Secondary navigation bar for site-wide tools and actions such as search, language selection, login and quick links that appear above or alongside the primary navigation.</p>
+            <a href="navigation/utility-navigation.html" class="card-link">View utility navigation</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Accessibility Requirements -->
+      <section class="section">
+        <h2>Accessibility Requirements</h2>
+        <p>All Aggie UX navigation components are built to meet WCAG 2.1 Level AA standards. When implementing navigation, ensure the following requirements are met:</p>
+
+        <div class="info-box warning">
+          <p><strong>Required:</strong> Every page must include a skip link as the first focusable element in the DOM. This allows keyboard and screen reader users to bypass repetitive navigation and jump directly to the main content.</p>
+        </div>
+
+        <h3>Keyboard Navigation</h3>
+        <ul class="feature-list">
+          <li>All navigation items must be reachable and operable via keyboard alone</li>
+          <li>Focus order must follow a logical, predictable sequence</li>
+          <li>Visible focus indicators must be present on all interactive elements</li>
+          <li>Dropdown menus must support <code>Escape</code> key to close and return focus to the trigger</li>
+          <li>Arrow keys should navigate between items within menu groups</li>
+        </ul>
+
+        <h3>ARIA and Semantic Markup</h3>
+        <ul class="feature-list">
+          <li>Use <code>&lt;nav&gt;</code> elements with descriptive <code>aria-label</code> attributes to identify navigation regions</li>
+          <li>Mark the current page with <code>aria-current="page"</code> on the active navigation link</li>
+          <li>Use <code>aria-expanded</code> on toggle buttons that control expandable menus</li>
+          <li>Provide <code>role="navigation"</code> when semantic <code>&lt;nav&gt;</code> elements are not used</li>
+          <li>Ensure mobile navigation toggles announce their state to assistive technologies</li>
+        </ul>
+
+        <h3>Responsive Behavior</h3>
+        <p>Navigation components must adapt gracefully across all viewport sizes. On smaller screens, primary navigation collapses into a mobile menu accessible via a toggle button. Sidebar navigation may shift to a collapsible panel or be repositioned below the main content area.</p>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section"><h4>Aggie UX</h4><a href="index.html">Welcome</a><a href="getting-started.html">Getting Started</a><a href="components.html">Components</a><a href="templates.html">Templates</a></div>
+      <div class="footer-section"><h4>Resources</h4><a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a><a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a><a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a></div>
+      <div class="footer-section"><h4>Contact</h4><a href="mailto:web@tamu.edu">web@tamu.edu</a><p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p></div>
+    </div>
+    <div class="footer-bottom"><p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p></div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

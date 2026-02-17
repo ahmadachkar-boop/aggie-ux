@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Section Styles - Aggie UX Design System</title>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="../index.html">Welcome</a></li>
+          <li><a href="../getting-started.html" class="active">Getting Started</a></li>
+          <li><a href="../components.html">Components</a></li>
+          <li><a href="../navigation.html">Navigation</a></li>
+          <li><a href="../templates.html">Templates</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Layout -->
+  <div class="content-wrapper">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Getting Started navigation">
+      <nav>
+        <h3>Getting Started</h3>
+        <ul>
+          <li><a href="../getting-started.html">Getting Started with Aggie UX</a></li>
+          <li><a href="fonts.html">Aggie UX Fonts</a></li>
+          <li><a href="icons.html">Using Icons</a></li>
+          <li><a href="colors.html">Colors</a></li>
+          <li><a href="section-styles.html" class="active">Section Styles</a></li>
+          <li><a href="backgrounds.html">Backgrounds</a></li>
+          <li><a href="accessible-headings.html">Accessible Headings</a></li>
+          <li><a href="utilities.html">Margins &amp; Paddings</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" role="main">
+      <h1>Section Styles</h1>
+
+      <p>Aggie UX provides three distinct section styles that control the visual tone and personality of your components. These styles are applied at the component level, which means you can mix and match different styles on the same page to create visual variety and hierarchy.</p>
+
+      <!-- Overview -->
+      <section>
+        <h2>Overview</h2>
+        <p>Each section style adjusts typography weight, spacing, and decorative details to convey a specific visual tone. Choose the style that best fits the purpose and audience of each section on your page.</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Style</th>
+              <th>Tone</th>
+              <th>Best For</th>
+              <th>Availability</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Default</strong></td>
+              <td>Clean, professional</td>
+              <td>General-purpose content</td>
+              <td>All sites</td>
+            </tr>
+            <tr>
+              <td><strong>Bold</strong></td>
+              <td>Visually impactful, energetic</td>
+              <td>Marketing, recruitment, campaigns</td>
+              <td>All sites</td>
+            </tr>
+            <tr>
+              <td><strong>Elegant</strong></td>
+              <td>Refined, sophisticated</td>
+              <td>Academic, research, formal content</td>
+              <td>All sites</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Default Style -->
+      <section>
+        <h2>Default Style</h2>
+        <p>The Default style is clean, professional, and versatile. It is available to all Texas A&amp;M web properties and works well for any type of content. This style uses standard font weights and balanced spacing for maximum readability.</p>
+
+        <div class="component-preview">
+          <div class="section-example section-default" style="padding: 2rem; border: 1px solid #dee2e6; border-radius: 4px;">
+            <h3 style="margin-top: 0;">Default Style Heading</h3>
+            <p>This is an example of body text rendered in the Default section style. The typography is clean and balanced, designed for everyday use across all types of content. It maintains a professional appearance without drawing undue attention to itself.</p>
+            <button class="btn btn-primary">Call to Action</button>
+          </div>
+        </div>
+
+        <pre><code>&lt;section class="section-default"&gt;
+  &lt;h2&gt;Default Style Heading&lt;/h2&gt;
+  &lt;p&gt;Your content here...&lt;/p&gt;
+  &lt;a href="#" class="btn btn-primary"&gt;Call to Action&lt;/a&gt;
+&lt;/section&gt;</code></pre>
+
+        <h3>Characteristics</h3>
+        <ul>
+          <li>Standard font weights (400 for body, 700 for headings)</li>
+          <li>Balanced line height and letter spacing</li>
+          <li>Minimal decorative elements</li>
+          <li>Suitable for informational, academic, and general-purpose pages</li>
+        </ul>
+      </section>
+
+      <!-- Bold Style -->
+      <section>
+        <h2>Bold Style</h2>
+        <p>The Bold style is visually impactful with heavier typography and stronger visual emphasis. It is ideal for marketing pages, recruitment materials, and campaign landing pages where you need to capture attention quickly.</p>
+
+        <div class="component-preview">
+          <div class="section-example section-bold" style="padding: 2rem; background-color: #500000; color: #FFFFFF; border-radius: 4px;">
+            <h3 style="margin-top: 0; color: #FFFFFF; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em;">Bold Style Heading</h3>
+            <p>This is an example of body text rendered in the Bold section style. The typography commands attention with heavier weights, uppercase headings, and stronger visual contrast. Ideal for making a powerful first impression.</p>
+            <button class="btn" style="background-color: #FFFFFF; color: #500000; font-weight: 700;">Call to Action</button>
+          </div>
+        </div>
+
+        <pre><code>&lt;section class="section-bold"&gt;
+  &lt;h2&gt;Bold Style Heading&lt;/h2&gt;
+  &lt;p&gt;Your content here...&lt;/p&gt;
+  &lt;a href="#" class="btn btn-primary"&gt;Call to Action&lt;/a&gt;
+&lt;/section&gt;</code></pre>
+
+        <h3>Characteristics</h3>
+        <ul>
+          <li>Heavier font weights (600 for body, 800 for headings)</li>
+          <li>Uppercase headings with wider letter spacing</li>
+          <li>Stronger visual contrast and bolder color usage</li>
+          <li>Larger heading sizes relative to the Default style</li>
+          <li>Best for hero sections, feature highlights, and promotional content</li>
+        </ul>
+      </section>
+
+      <!-- Elegant Style -->
+      <section>
+        <h2>Elegant Style</h2>
+        <p>The Elegant style is refined and sophisticated, designed for academic programs, research initiatives, and formal content. It uses lighter font weights and more generous spacing to create a sense of prestige and gravitas.</p>
+
+        <div class="component-preview">
+          <div class="section-example section-elegant" style="padding: 2rem; border: 1px solid #998542; border-radius: 4px;">
+            <h3 style="margin-top: 0; font-weight: 300; letter-spacing: 0.02em; color: #332C2C;">Elegant Style Heading</h3>
+            <p style="font-weight: 300; line-height: 1.8;">This is an example of body text rendered in the Elegant section style. The typography is refined with lighter weights, generous line height, and subtle letter spacing. It conveys academic excellence and thoughtful sophistication.</p>
+            <button class="btn" style="background-color: transparent; color: #500000; border: 1px solid #500000; font-weight: 400;">Learn More</button>
+          </div>
+        </div>
+
+        <pre><code>&lt;section class="section-elegant"&gt;
+  &lt;h2&gt;Elegant Style Heading&lt;/h2&gt;
+  &lt;p&gt;Your content here...&lt;/p&gt;
+  &lt;a href="#" class="btn btn-outline"&gt;Learn More&lt;/a&gt;
+&lt;/section&gt;</code></pre>
+
+        <h3>Characteristics</h3>
+        <ul>
+          <li>Lighter font weights (300 for body, 300&ndash;400 for headings)</li>
+          <li>More generous line height (1.8) for an airy feel</li>
+          <li>Subtle letter spacing for refined readability</li>
+          <li>Understated decorative accents (thin borders, muted colors)</li>
+          <li>Best for research pages, academic departments, and formal communications</li>
+        </ul>
+      </section>
+
+      <!-- Mixing Styles -->
+      <section>
+        <h2>Mixing &amp; Matching Styles</h2>
+        <p>Because styles are applied at the component level, you can combine different styles on the same page. This technique is useful for creating visual hierarchy and guiding users through your content.</p>
+
+        <div class="component-preview">
+          <div style="display: flex; flex-direction: column; gap: 1rem;">
+            <div class="section-example section-bold" style="padding: 1.5rem; background-color: #500000; color: #FFFFFF; border-radius: 4px;">
+              <h4 style="margin: 0 0 0.5rem 0; color: #FFFFFF; font-weight: 800; text-transform: uppercase;">Hero Section (Bold)</h4>
+              <p style="margin: 0;">A high-impact introduction to capture attention.</p>
+            </div>
+            <div class="section-example section-default" style="padding: 1.5rem; border: 1px solid #dee2e6; border-radius: 4px;">
+              <h4 style="margin: 0 0 0.5rem 0;">Content Section (Default)</h4>
+              <p style="margin: 0;">Standard informational content in a clean, professional style.</p>
+            </div>
+            <div class="section-example section-elegant" style="padding: 1.5rem; border: 1px solid #998542; border-radius: 4px;">
+              <h4 style="margin: 0 0 0.5rem 0; font-weight: 300;">Featured Research (Elegant)</h4>
+              <p style="margin: 0; font-weight: 300;">A refined section highlighting academic achievement.</p>
+            </div>
+          </div>
+        </div>
+
+        <pre><code>&lt;!-- Hero: Bold style --&gt;
+&lt;section class="section-bold bg-maroon"&gt;
+  &lt;h1&gt;Welcome to Texas A&amp;M&lt;/h1&gt;
+&lt;/section&gt;
+
+&lt;!-- Main content: Default style --&gt;
+&lt;section class="section-default"&gt;
+  &lt;h2&gt;About Our Programs&lt;/h2&gt;
+  &lt;p&gt;...&lt;/p&gt;
+&lt;/section&gt;
+
+&lt;!-- Featured: Elegant style --&gt;
+&lt;section class="section-elegant"&gt;
+  &lt;h2&gt;Research Excellence&lt;/h2&gt;
+  &lt;p&gt;...&lt;/p&gt;
+&lt;/section&gt;</code></pre>
+      </section>
+
+      <!-- Background Pairing -->
+      <section>
+        <h2>Pairing with Backgrounds</h2>
+        <p>Section styles can be combined with the various <a href="backgrounds.html">background options</a> available in Aggie UX to create even more visual variety. Background colors, images, and gradients all work with any section style.</p>
+
+        <ul>
+          <li><strong>Default + Light Background:</strong> Clean and professional for standard content areas.</li>
+          <li><strong>Bold + Dark Background:</strong> High-impact hero sections and calls to action.</li>
+          <li><strong>Elegant + Subtle Background:</strong> Refined sections with understated imagery or gradients.</li>
+        </ul>
+
+        <p>See the <a href="backgrounds.html">Backgrounds</a> page for details on available background options.</p>
+      </section>
+    </main>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section">
+        <h4>Aggie UX</h4>
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html">Components</a>
+        <a href="../templates.html">Templates</a>
+      </div>
+      <div class="footer-section">
+        <h4>Resources</h4>
+        <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a>
+        <a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a>
+        <a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <a href="mailto:web@tamu.edu">web@tamu.edu</a>
+        <p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

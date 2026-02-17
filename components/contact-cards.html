@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Cards and Directories component documentation for the Aggie UX Texas A&amp;M Web Design System.">
+  <title>Contact Cards &amp; Directories | Aggie UX Components</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23500000' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>AUX</text></svg>">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html" class="active">Components</a>
+        <a href="../navigation.html">Navigation</a>
+        <a href="../templates.html">Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Components navigation">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Components</div>
+        <ul class="sidebar-nav">
+          <li><a href="accordion.html">Accordion Group</a></li>
+          <li><a href="alert.html">Alert</a></li>
+          <li><a href="breadcrumbs.html">Breadcrumbs</a></li>
+          <li><a href="button-slab.html">Button Slab</a></li>
+          <li><a href="callout.html">Callout</a></li>
+          <li><a href="cards.html">Cards</a></li>
+          <li><a href="contact-cards.html" class="active">Contact Cards</a></li>
+          <li><a href="cta-feature.html">CTA Feature</a></li>
+          <li><a href="cta-links.html">CTA Links</a></li>
+          <li><a href="custom-content.html">Custom Content</a></li>
+          <li><a href="heading-groups.html">Heading Groups</a></li>
+          <li><a href="icon-list.html">Icon List</a></li>
+          <li><a href="link-list.html">Link List</a></li>
+          <li><a href="link-slab.html">Link Slab</a></li>
+          <li><a href="marketing-callout.html">Marketing Callout</a></li>
+          <li><a href="media-feature.html">Media Feature</a></li>
+          <li><a href="media-slab.html">Media Slab</a></li>
+          <li><a href="page-headers.html">Page Headers</a></li>
+          <li><a href="qa-collection.html">Q&amp;A Collection</a></li>
+          <li><a href="sidebar-components.html">Sidebar Components</a></li>
+          <li><a href="split-feature.html">Split Feature</a></li>
+          <li><a href="standalone-blockquote.html">Standalone Blockquote</a></li>
+          <li><a href="testimonial.html">Testimonial Collection</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+      <section class="section">
+        <h1>Contact Cards &amp; Directories</h1>
+        <p>Profile cards (contact cards) highlight contact information for a person, including their image, name, title, and contact details. They can be used as standalone elements or within sidebar areas. <strong>Directories</strong> are lists of people with filterable and searchable listings, where each person links to their profile page.</p>
+
+        <h2>Profile Card</h2>
+        <p>A profile card displays key information about an individual. It is commonly used on department pages, team listings, and sidebar areas to feature faculty, staff, or leadership.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Profile Card</div>
+          <div class="component-preview-body">
+            <div style="max-width: 320px; border: 1px solid #dee2e6; border-radius: 8px; overflow: hidden; background: #ffffff; text-align: center;">
+              <div style="background-color: #e9ecef; height: 200px; display: flex; align-items: center; justify-content: center; color: #6c757d; font-size: 0.85rem;">Profile Photo</div>
+              <div style="padding: 1.25rem;">
+                <h3 style="margin-top: 0; margin-bottom: 0.25rem; font-size: 1.1rem; color: #332C2C;"><a href="#" style="color: #500000; text-decoration: none;">Dr. Jane Smith</a></h3>
+                <p style="color: #998542; font-weight: 600; font-size: 0.9rem; margin-bottom: 0.75rem;">Associate Professor, Computer Science</p>
+                <p style="font-size: 0.85rem; color: #6c757d; margin-bottom: 0.5rem;">
+                  <a href="mailto:jsmith@tamu.edu" style="color: #500000; text-decoration: none;">jsmith@tamu.edu</a>
+                </p>
+                <p style="font-size: 0.85rem; color: #6c757d; margin-bottom: 0.5rem;">(979) 845-1234</p>
+                <p style="font-size: 0.85rem; color: #6c757d; margin: 0;">HRBB 527</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <pre><code>&lt;div class="aux-profile-card"&gt;
+  &lt;div class="aux-profile-card__media"&gt;
+    &lt;img src="headshot.jpg" alt="Dr. Jane Smith"&gt;
+  &lt;/div&gt;
+  &lt;div class="aux-profile-card__body"&gt;
+    &lt;h3 class="aux-profile-card__name"&gt;
+      &lt;a href="/people/jane-smith"&gt;Dr. Jane Smith&lt;/a&gt;
+    &lt;/h3&gt;
+    &lt;p class="aux-profile-card__title"&gt;Associate Professor, Computer Science&lt;/p&gt;
+    &lt;ul class="aux-profile-card__contact"&gt;
+      &lt;li&gt;
+        &lt;a href="mailto:jsmith@tamu.edu"&gt;jsmith@tamu.edu&lt;/a&gt;
+      &lt;/li&gt;
+      &lt;li&gt;(979) 845-1234&lt;/li&gt;
+      &lt;li&gt;HRBB 527&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+
+        <h2>Sidebar Profile Card</h2>
+        <p>Profile cards can also be used as sidebar elements. The sidebar variant is more compact and designed to complement the main content area without dominating the page layout.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Sidebar Profile Card</div>
+          <div class="component-preview-body">
+            <div style="max-width: 280px; border: 1px solid #dee2e6; border-radius: 8px; overflow: hidden; background: #f8f9fa;">
+              <div style="padding: 1rem; display: flex; gap: 1rem; align-items: center;">
+                <div style="width: 64px; height: 64px; border-radius: 50%; background-color: #e9ecef; flex-shrink: 0; display: flex; align-items: center; justify-content: center; color: #6c757d; font-size: 0.7rem;">Photo</div>
+                <div>
+                  <h4 style="margin: 0 0 0.15rem 0; font-size: 0.95rem;"><a href="#" style="color: #500000; text-decoration: none;">Dr. John Doe</a></h4>
+                  <p style="font-size: 0.8rem; color: #6c757d; margin: 0;">Department Head</p>
+                  <p style="font-size: 0.8rem; margin: 0.25rem 0 0;"><a href="mailto:jdoe@tamu.edu" style="color: #500000; text-decoration: none; font-size: 0.8rem;">jdoe@tamu.edu</a></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <pre><code>&lt;div class="aux-profile-card aux-profile-card--sidebar"&gt;
+  &lt;div class="aux-profile-card__media"&gt;
+    &lt;img src="headshot-small.jpg" alt="Dr. John Doe"&gt;
+  &lt;/div&gt;
+  &lt;div class="aux-profile-card__body"&gt;
+    &lt;h4 class="aux-profile-card__name"&gt;
+      &lt;a href="/people/john-doe"&gt;Dr. John Doe&lt;/a&gt;
+    &lt;/h4&gt;
+    &lt;p class="aux-profile-card__title"&gt;Department Head&lt;/p&gt;
+    &lt;a href="mailto:jdoe@tamu.edu" class="aux-profile-card__email"&gt;jdoe@tamu.edu&lt;/a&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+
+        <h2>Directory</h2>
+        <p>A directory is a searchable and filterable listing of people. Each person in the directory links to their individual profile page. Directories are commonly used for faculty and staff listings.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Directory Listing</div>
+          <div class="component-preview-body">
+            <div style="border: 1px solid #dee2e6; border-radius: 8px; overflow: hidden;">
+              <div style="padding: 1rem; background: #f8f9fa; border-bottom: 1px solid #dee2e6;">
+                <input type="text" placeholder="Search by name, title, or keyword..." style="width: 100%; padding: 0.5rem 0.75rem; border: 1px solid #dee2e6; border-radius: 4px; font-size: 0.9rem; box-sizing: border-box;" disabled>
+              </div>
+              <div style="padding: 1rem; border-bottom: 1px solid #dee2e6; display: flex; gap: 1rem; align-items: center;">
+                <div style="width: 48px; height: 48px; border-radius: 50%; background-color: #e9ecef; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 0.6rem; color: #6c757d;">Photo</div>
+                <div style="flex-grow: 1;">
+                  <strong style="color: #500000;"><a href="#" style="color: #500000; text-decoration: none;">Dr. Jane Smith</a></strong>
+                  <p style="margin: 0; font-size: 0.85rem; color: #6c757d;">Associate Professor &bull; Computer Science</p>
+                </div>
+                <div style="font-size: 0.85rem; color: #6c757d;">jsmith@tamu.edu</div>
+              </div>
+              <div style="padding: 1rem; border-bottom: 1px solid #dee2e6; display: flex; gap: 1rem; align-items: center;">
+                <div style="width: 48px; height: 48px; border-radius: 50%; background-color: #e9ecef; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 0.6rem; color: #6c757d;">Photo</div>
+                <div style="flex-grow: 1;">
+                  <strong style="color: #500000;"><a href="#" style="color: #500000; text-decoration: none;">Dr. John Doe</a></strong>
+                  <p style="margin: 0; font-size: 0.85rem; color: #6c757d;">Professor &amp; Department Head &bull; Computer Science</p>
+                </div>
+                <div style="font-size: 0.85rem; color: #6c757d;">jdoe@tamu.edu</div>
+              </div>
+              <div style="padding: 1rem; display: flex; gap: 1rem; align-items: center;">
+                <div style="width: 48px; height: 48px; border-radius: 50%; background-color: #e9ecef; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 0.6rem; color: #6c757d;">Photo</div>
+                <div style="flex-grow: 1;">
+                  <strong style="color: #500000;"><a href="#" style="color: #500000; text-decoration: none;">Dr. Maria Garcia</a></strong>
+                  <p style="margin: 0; font-size: 0.85rem; color: #6c757d;">Assistant Professor &bull; Computer Science</p>
+                </div>
+                <div style="font-size: 0.85rem; color: #6c757d;">mgarcia@tamu.edu</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <pre><code>&lt;div class="aux-directory"&gt;
+  &lt;div class="aux-directory__search"&gt;
+    &lt;label for="directory-search" class="sr-only"&gt;Search directory&lt;/label&gt;
+    &lt;input
+      type="search"
+      id="directory-search"
+      class="aux-directory__input"
+      placeholder="Search by name, title, or keyword..."&gt;
+  &lt;/div&gt;
+  &lt;ul class="aux-directory__list"&gt;
+    &lt;li class="aux-directory__item"&gt;
+      &lt;img src="headshot.jpg" alt="" class="aux-directory__photo"&gt;
+      &lt;div class="aux-directory__info"&gt;
+        &lt;a href="/people/jane-smith" class="aux-directory__name"&gt;Dr. Jane Smith&lt;/a&gt;
+        &lt;p class="aux-directory__role"&gt;Associate Professor &amp;bull; Computer Science&lt;/p&gt;
+      &lt;/div&gt;
+      &lt;a href="mailto:jsmith@tamu.edu" class="aux-directory__email"&gt;jsmith@tamu.edu&lt;/a&gt;
+    &lt;/li&gt;
+    &lt;!-- Additional directory items... --&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;</code></pre>
+
+        <h2>Accessibility</h2>
+        <ul class="feature-list">
+          <li>Profile images should have meaningful <code>alt</code> text that includes the person's name</li>
+          <li>Email addresses and phone numbers should be wrapped in links (<code>&lt;a href="mailto:..."&gt;</code> and <code>&lt;a href="tel:..."&gt;</code>) for easy activation</li>
+          <li>Directory search inputs must have an associated <code>&lt;label&gt;</code> element (use <code>sr-only</code> class if a visible label is not desired)</li>
+          <li>Directory listings should use semantic list markup (<code>&lt;ul&gt;</code> or <code>&lt;ol&gt;</code>) to convey the list structure to assistive technologies</li>
+          <li>Ensure names used as links have sufficient context for screen reader users</li>
+        </ul>
+
+        <div class="info-box info">
+          <p><strong>Reference:</strong> For interactive examples and the latest code, visit the <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Aggie UX Component Library</a>.</p>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section"><h4>Aggie UX</h4><a href="../index.html">Welcome</a><a href="../getting-started.html">Getting Started</a><a href="../components.html">Components</a><a href="../templates.html">Templates</a></div>
+      <div class="footer-section"><h4>Resources</h4><a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a><a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a><a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a></div>
+      <div class="footer-section"><h4>Contact</h4><a href="mailto:web@tamu.edu">web@tamu.edu</a><p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p></div>
+    </div>
+    <div class="footer-bottom"><p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p></div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

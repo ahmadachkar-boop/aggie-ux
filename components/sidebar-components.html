@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sidebar Components - Aggie UX Texas A&amp;M Web Design System. Components designed for sidebar placement including alerts, cards, feed lists, link lists, icon lists and profile cards.">
+  <title>Sidebar Components - Components | Aggie UX Design System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23500000' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>AUX</text></svg>">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html" class="active">Components</a>
+        <a href="../navigation.html">Navigation</a>
+        <a href="../templates.html">Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Components navigation">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Components</div>
+        <ul class="sidebar-nav">
+          <li><a href="accordion.html">Accordion Group</a></li>
+          <li><a href="alert.html">Alert</a></li>
+          <li><a href="breadcrumbs.html">Breadcrumbs</a></li>
+          <li><a href="button-slab.html">Button Slab</a></li>
+          <li><a href="callout.html">Callout</a></li>
+          <li><a href="cards.html">Cards</a></li>
+          <li><a href="contact-cards.html">Contact Cards</a></li>
+          <li><a href="cta-feature.html">CTA Feature</a></li>
+          <li><a href="cta-links.html">CTA Links</a></li>
+          <li><a href="custom-content.html">Custom Content</a></li>
+          <li><a href="heading-groups.html">Heading Groups</a></li>
+          <li><a href="icon-list.html">Icon List</a></li>
+          <li><a href="link-list.html">Link List</a></li>
+          <li><a href="link-slab.html">Link Slab</a></li>
+          <li><a href="marketing-callout.html">Marketing Callout</a></li>
+          <li><a href="media-feature.html">Media Feature</a></li>
+          <li><a href="media-slab.html">Media Slab</a></li>
+          <li><a href="page-headers.html">Page Headers</a></li>
+          <li><a href="qa-collection.html">Q&amp;A Collection</a></li>
+          <li><a href="sidebar-components.html" class="active">Sidebar Components</a></li>
+          <li><a href="split-feature.html">Split Feature</a></li>
+          <li><a href="standalone-blockquote.html">Standalone Blockquote</a></li>
+          <li><a href="testimonial.html">Testimonial Collection</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+      <h1>Sidebar Components</h1>
+
+      <p>Sidebar components are specifically designed for placement in a sidebar column, which appears to the right or left of the primary content area. A sidebar provides supplementary information, navigation and resources that complement the main content without interrupting it.</p>
+
+      <div class="info-box">
+        <p><strong>In-page navigation:</strong> One key sidebar feature is in-page navigation, which floats in the right sidebar and provides links to every H2 heading on the page. This helps users quickly navigate long content pages.</p>
+      </div>
+
+      <!-- Overview -->
+      <section class="section">
+        <h2>Overview</h2>
+        <p>The sidebar is a column positioned to the right or left of the primary content area. It houses supplementary components that provide additional context, navigation and resources. The following components have sidebar-specific variants:</p>
+        <ul>
+          <li><strong>Alert (sidebar)</strong></li>
+          <li><strong>Card (sidebar)</strong></li>
+          <li><strong>Feed List</strong></li>
+          <li><strong>Link List (sidebar)</strong></li>
+          <li><strong>Icon List (sidebar)</strong></li>
+          <li><strong>Profile Card</strong></li>
+        </ul>
+      </section>
+
+      <!-- In-Page Navigation -->
+      <section class="section">
+        <h2>In-Page Navigation</h2>
+        <p>In-page navigation is a sidebar component that automatically generates links to every H2 heading on the current page. It floats in the right sidebar, staying visible as the user scrolls, and provides quick access to major content sections.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">In-Page Navigation Example</div>
+          <div class="component-preview-body">
+            <div style="max-width: 250px; padding: 1.5rem; background: #f8f9fa; border-radius: 4px; margin: 1rem auto;">
+              <h4 style="margin: 0 0 0.75rem; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.1em; color: #500000;">On this page</h4>
+              <ul style="list-style: none; padding: 0; margin: 0;">
+                <li style="margin-bottom: 0.5rem;"><a href="#" style="color: #500000; font-size: 0.9rem; text-decoration: none; border-left: 3px solid #500000; padding-left: 0.75rem; display: block;">Overview</a></li>
+                <li style="margin-bottom: 0.5rem;"><a href="#" style="color: #555; font-size: 0.9rem; text-decoration: none; border-left: 3px solid transparent; padding-left: 0.75rem; display: block;">Admission Requirements</a></li>
+                <li style="margin-bottom: 0.5rem;"><a href="#" style="color: #555; font-size: 0.9rem; text-decoration: none; border-left: 3px solid transparent; padding-left: 0.75rem; display: block;">Application Process</a></li>
+                <li style="margin-bottom: 0.5rem;"><a href="#" style="color: #555; font-size: 0.9rem; text-decoration: none; border-left: 3px solid transparent; padding-left: 0.75rem; display: block;">Financial Aid</a></li>
+                <li style="margin-bottom: 0;"><a href="#" style="color: #555; font-size: 0.9rem; text-decoration: none; border-left: 3px solid transparent; padding-left: 0.75rem; display: block;">Contact Us</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Alert (Sidebar) -->
+      <section class="section">
+        <h2>Alert (Sidebar)</h2>
+        <p>A compact alert designed for the sidebar. Useful for displaying notices, deadlines or important updates alongside the main content.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Sidebar Alert</div>
+          <div class="component-preview-body">
+            <div style="max-width: 280px; margin: 1rem auto; padding: 1rem; background: #fff3cd; border-left: 4px solid #998542; border-radius: 4px;">
+              <h4 style="margin: 0 0 0.5rem; font-size: 0.95rem; color: #332C2C;">Application Deadline</h4>
+              <p style="margin: 0; font-size: 0.85rem; color: #555;">The priority deadline for fall admission is December 1. Late applications may be considered on a space-available basis.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Card (Sidebar) -->
+      <section class="section">
+        <h2>Card (Sidebar)</h2>
+        <p>A sidebar card provides a compact content block with a heading, optional description and CTA. Useful for promoting related content or featured items.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Sidebar Card</div>
+          <div class="component-preview-body">
+            <div style="max-width: 280px; margin: 1rem auto; border: 1px solid #e9ecef; border-radius: 4px; overflow: hidden;">
+              <div style="background: #e9ecef; height: 120px; display: flex; align-items: center; justify-content: center; color: #6c757d; font-size: 0.8rem;">[Image]</div>
+              <div style="padding: 1rem;">
+                <h4 style="margin: 0 0 0.5rem; font-size: 1rem;">Virtual Tour</h4>
+                <p style="margin: 0 0 0.75rem; font-size: 0.85rem; color: #555;">Explore our campus from anywhere in the world with our immersive virtual tour experience.</p>
+                <a href="#" style="color: #500000; font-size: 0.85rem; font-weight: 600; text-decoration: underline;">Take the Tour</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Feed List -->
+      <section class="section">
+        <h2>Feed List</h2>
+        <p>A feed list displays recent content items such as news articles, blog posts or events in a compact sidebar format.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Feed List</div>
+          <div class="component-preview-body">
+            <div style="max-width: 280px; margin: 1rem auto; padding: 1rem; background: #f8f9fa; border-radius: 4px;">
+              <h4 style="margin: 0 0 1rem; font-size: 0.95rem; color: #500000; text-transform: uppercase; letter-spacing: 0.05em;">Latest News</h4>
+              <ul style="list-style: none; padding: 0; margin: 0;">
+                <li style="margin-bottom: 0.75rem; padding-bottom: 0.75rem; border-bottom: 1px solid #dee2e6;">
+                  <a href="#" style="color: #333; font-size: 0.9rem; text-decoration: none; font-weight: 600; display: block; margin-bottom: 0.25rem;">Texas A&amp;M Ranks in Top 20 Nationally</a>
+                  <span style="font-size: 0.75rem; color: #6c757d;">Jan 15, 2026</span>
+                </li>
+                <li style="margin-bottom: 0.75rem; padding-bottom: 0.75rem; border-bottom: 1px solid #dee2e6;">
+                  <a href="#" style="color: #333; font-size: 0.9rem; text-decoration: none; font-weight: 600; display: block; margin-bottom: 0.25rem;">New Research Center Opens on Campus</a>
+                  <span style="font-size: 0.75rem; color: #6c757d;">Jan 10, 2026</span>
+                </li>
+                <li style="margin-bottom: 0;">
+                  <a href="#" style="color: #333; font-size: 0.9rem; text-decoration: none; font-weight: 600; display: block; margin-bottom: 0.25rem;">Spring Enrollment Reaches Record High</a>
+                  <span style="font-size: 0.75rem; color: #6c757d;">Jan 5, 2026</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Link List (Sidebar) -->
+      <section class="section">
+        <h2>Link List (Sidebar)</h2>
+        <p>A compact link list for the sidebar, providing quick access to related pages and resources. See the <a href="link-list.html">Link List</a> page for the full link list component documentation.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Sidebar Link List</div>
+          <div class="component-preview-body">
+            <div style="max-width: 280px; margin: 1rem auto; padding: 1rem; background: #f8f9fa; border-radius: 4px;">
+              <h4 style="margin: 0 0 0.75rem; font-size: 0.95rem; color: #500000;">Related Links</h4>
+              <ul style="list-style: none; padding: 0; margin: 0;">
+                <li style="margin-bottom: 0.5rem;"><a href="#" style="color: #500000; font-size: 0.9rem;">Admissions</a></li>
+                <li style="margin-bottom: 0.5rem;"><a href="#" style="color: #500000; font-size: 0.9rem;">Financial Aid</a></li>
+                <li style="margin-bottom: 0.5rem;"><a href="#" style="color: #500000; font-size: 0.9rem;">Campus Housing</a></li>
+                <li style="margin-bottom: 0;"><a href="#" style="color: #500000; font-size: 0.9rem;">Orientation</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Icon List (Sidebar) -->
+      <section class="section">
+        <h2>Icon List (Sidebar)</h2>
+        <p>A sidebar variant of the icon list that displays a single-column list with icons. See the <a href="icon-list.html">Icon List</a> page for the full icon list component documentation.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Sidebar Icon List</div>
+          <div class="component-preview-body">
+            <div style="max-width: 280px; margin: 1rem auto; padding: 1rem; background: #f8f9fa; border-radius: 4px;">
+              <h4 style="margin: 0 0 0.75rem; font-size: 0.95rem; color: #500000;">Contact Info</h4>
+              <ul style="list-style: none; padding: 0; margin: 0;">
+                <li style="display: flex; align-items: flex-start; margin-bottom: 0.75rem;">
+                  <span style="color: #500000; margin-right: 0.5rem; flex-shrink: 0;">&#128205;</span>
+                  <span style="font-size: 0.9rem;">101 Bizzell St, College Station, TX 77843</span>
+                </li>
+                <li style="display: flex; align-items: flex-start; margin-bottom: 0.75rem;">
+                  <span style="color: #500000; margin-right: 0.5rem; flex-shrink: 0;">&#128222;</span>
+                  <span style="font-size: 0.9rem;">(979) 845-3211</span>
+                </li>
+                <li style="display: flex; align-items: flex-start; margin-bottom: 0;">
+                  <span style="color: #500000; margin-right: 0.5rem; flex-shrink: 0;">&#9993;</span>
+                  <span style="font-size: 0.9rem;">info@tamu.edu</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Profile Card -->
+      <section class="section">
+        <h2>Profile Card</h2>
+        <p>A profile card displays a person's photo, name, title and contact information in a compact sidebar format. Ideal for displaying department contacts, advisors or faculty members.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Profile Card</div>
+          <div class="component-preview-body">
+            <div style="max-width: 280px; margin: 1rem auto; border: 1px solid #e9ecef; border-radius: 4px; overflow: hidden; text-align: center;">
+              <div style="width: 100px; height: 100px; border-radius: 50%; background: #e9ecef; margin: 1.5rem auto 1rem; display: flex; align-items: center; justify-content: center; color: #6c757d; font-size: 0.75rem;">[Photo]</div>
+              <h4 style="margin: 0 0 0.25rem; font-size: 1rem;">Dr. John Doe</h4>
+              <p style="margin: 0 0 0.25rem; font-size: 0.85rem; color: #555;">Department Head</p>
+              <p style="margin: 0 0 1rem; font-size: 0.85rem; color: #6c757d;">Computer Science</p>
+              <div style="border-top: 1px solid #e9ecef; padding: 0.75rem;">
+                <a href="#" style="color: #500000; font-size: 0.85rem; text-decoration: underline;">View Profile</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Best Practices -->
+      <section class="section">
+        <h2>Best Practices</h2>
+        <ul>
+          <li>Limit sidebar components to supplementary content &mdash; primary content belongs in the main content area.</li>
+          <li>Do not overload the sidebar with too many components; choose the most relevant two to three items.</li>
+          <li>In-page navigation should be the first sidebar component when present.</li>
+          <li>Sidebar components stack vertically; order them by importance (most important first).</li>
+          <li>Ensure sidebar content remains accessible on mobile, where it typically collapses below the main content.</li>
+          <li>Keep text in sidebar components concise due to the narrow column width.</li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section"><h4>Aggie UX</h4><a href="../index.html">Welcome</a><a href="../getting-started.html">Getting Started</a><a href="../components.html">Components</a><a href="../templates.html">Templates</a></div>
+      <div class="footer-section"><h4>Resources</h4><a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a><a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a><a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a></div>
+      <div class="footer-section"><h4>Contact</h4><a href="mailto:web@tamu.edu">web@tamu.edu</a><p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p></div>
+    </div>
+    <div class="footer-bottom"><p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p></div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

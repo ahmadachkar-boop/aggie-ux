@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Standalone Blockquote component - Aggie UX Texas A&amp;M Web Design System. A prominent quotation display with 16:9 background image and citation.">
+  <title>Standalone Blockquote - Components | Aggie UX Design System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23500000' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>AUX</text></svg>">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Welcome</a>
+        <a href="../getting-started.html">Getting Started</a>
+        <a href="../components.html" class="active">Components</a>
+        <a href="../navigation.html">Navigation</a>
+        <a href="../templates.html">Templates</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Components navigation">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Components</div>
+        <ul class="sidebar-nav">
+          <li><a href="accordion.html">Accordion Group</a></li>
+          <li><a href="alert.html">Alert</a></li>
+          <li><a href="breadcrumbs.html">Breadcrumbs</a></li>
+          <li><a href="button-slab.html">Button Slab</a></li>
+          <li><a href="callout.html">Callout</a></li>
+          <li><a href="cards.html">Cards</a></li>
+          <li><a href="contact-cards.html">Contact Cards</a></li>
+          <li><a href="cta-feature.html">CTA Feature</a></li>
+          <li><a href="cta-links.html">CTA Links</a></li>
+          <li><a href="custom-content.html">Custom Content</a></li>
+          <li><a href="heading-groups.html">Heading Groups</a></li>
+          <li><a href="icon-list.html">Icon List</a></li>
+          <li><a href="link-list.html">Link List</a></li>
+          <li><a href="link-slab.html">Link Slab</a></li>
+          <li><a href="marketing-callout.html">Marketing Callout</a></li>
+          <li><a href="media-feature.html">Media Feature</a></li>
+          <li><a href="media-slab.html">Media Slab</a></li>
+          <li><a href="page-headers.html">Page Headers</a></li>
+          <li><a href="qa-collection.html">Q&amp;A Collection</a></li>
+          <li><a href="sidebar-components.html">Sidebar Components</a></li>
+          <li><a href="split-feature.html">Split Feature</a></li>
+          <li><a href="standalone-blockquote.html" class="active">Standalone Blockquote</a></li>
+          <li><a href="testimonial.html">Testimonial Collection</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+      <h1>Standalone Blockquote</h1>
+
+      <p>The standalone blockquote is a prominent, full-width quotation display component. It uses a 16:9 background image and stands alone as a distinct section on the page. The component includes the quotation text and a required citation, creating a visually impactful way to feature quotes from notable individuals, testimonials or inspiring statements.</p>
+
+      <div class="info-box">
+        <p><strong>Full-width display:</strong> The standalone blockquote spans the full width of the page as its own section, creating a dramatic visual break between content areas. It is not meant to be placed inline within body text.</p>
+      </div>
+
+      <!-- Overview -->
+      <section class="section">
+        <h2>Overview</h2>
+        <p>Standalone blockquotes are effective for adding emotional impact and credibility to a page. They work well for:</p>
+        <ul>
+          <li>Featuring quotes from university leadership, alumni or notable figures</li>
+          <li>Highlighting mission statements or core values</li>
+          <li>Showcasing testimonials from students, parents or partners</li>
+          <li>Breaking up long content pages with inspiring statements</li>
+        </ul>
+      </section>
+
+      <!-- Anatomy -->
+      <section class="section">
+        <h2>Anatomy</h2>
+        <p>The standalone blockquote consists of:</p>
+        <ul>
+          <li><strong>Background Image</strong> &mdash; A 16:9 image displayed behind the quotation. A semi-transparent overlay ensures text readability.</li>
+          <li><strong>Quotation Text</strong> &mdash; The quote itself, displayed prominently.</li>
+          <li><strong>Citation</strong> (required) &mdash; The source of the quote, including name and optionally title, organization or other identifying information.</li>
+        </ul>
+      </section>
+
+      <!-- Example -->
+      <section class="section">
+        <h2>Example</h2>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Standalone Blockquote</div>
+          <div class="component-preview-body">
+            <div style="background: linear-gradient(135deg, #500000 0%, #3a0000 100%); padding: 4rem 2rem; text-align: center; color: #fff; position: relative;">
+              <div style="max-width: 700px; margin: 0 auto; position: relative; z-index: 1;">
+                <div style="font-size: 3rem; line-height: 1; margin-bottom: 1rem; opacity: 0.5;">&ldquo;</div>
+                <blockquote style="margin: 0 0 1.5rem; font-size: 1.5rem; font-style: italic; line-height: 1.6;">
+                  From the day I stepped onto campus, I knew Texas A&amp;M was home. The traditions, the people, the spirit &mdash; there is truly no place like Aggieland.
+                </blockquote>
+                <cite style="font-style: normal; font-size: 1rem; opacity: 0.9; display: block;">
+                  <strong>Sarah Johnson '18</strong><br>
+                  <span style="font-size: 0.9rem; opacity: 0.8;">Former Student Body President</span>
+                </cite>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Example: With Background Description -->
+      <section class="section">
+        <h2>Another Example</h2>
+        <p>A standalone blockquote featuring a leadership quote with a darker background treatment.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Leadership Quote</div>
+          <div class="component-preview-body">
+            <div style="background: linear-gradient(135deg, #332C2C 0%, #1a1717 100%); padding: 4rem 2rem; text-align: center; color: #fff;">
+              <div style="max-width: 700px; margin: 0 auto;">
+                <div style="font-size: 3rem; line-height: 1; margin-bottom: 1rem; opacity: 0.4;">&ldquo;</div>
+                <blockquote style="margin: 0 0 1.5rem; font-size: 1.35rem; font-style: italic; line-height: 1.6;">
+                  Texas A&amp;M University is committed to developing leaders of character who are dedicated to serving the greater good. Our mission is to transform lives through education, research and service.
+                </blockquote>
+                <cite style="font-style: normal; font-size: 1rem; opacity: 0.9; display: block;">
+                  <strong>University Leadership</strong><br>
+                  <span style="font-size: 0.9rem; opacity: 0.8;">Texas A&amp;M University</span>
+                </cite>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HTML Structure -->
+      <section class="section">
+        <h2>HTML Structure</h2>
+        <pre><code>&lt;section class="aux-standalone-blockquote"&gt;
+  &lt;div class="aux-standalone-blockquote__background"&gt;
+    &lt;img src="quote-bg.jpg" alt="" role="presentation"&gt;
+  &lt;/div&gt;
+  &lt;div class="aux-standalone-blockquote__inner"&gt;
+    &lt;blockquote class="aux-standalone-blockquote__quote"&gt;
+      &lt;p&gt;From the day I stepped onto campus, I knew Texas A&amp;amp;M
+      was home. The traditions, the people, the spirit &amp;mdash;
+      there is truly no place like Aggieland.&lt;/p&gt;
+    &lt;/blockquote&gt;
+    &lt;cite class="aux-standalone-blockquote__citation"&gt;
+      &lt;span class="aux-standalone-blockquote__author"&gt;Sarah Johnson '18&lt;/span&gt;
+      &lt;span class="aux-standalone-blockquote__role"&gt;Former Student Body President&lt;/span&gt;
+    &lt;/cite&gt;
+  &lt;/div&gt;
+&lt;/section&gt;</code></pre>
+      </section>
+
+      <!-- Background Image Guidelines -->
+      <section class="section">
+        <h2>Background Image Guidelines</h2>
+        <ul>
+          <li><strong>Aspect ratio:</strong> Use 16:9 images for the background.</li>
+          <li><strong>Overlay:</strong> A semi-transparent dark overlay is applied automatically to ensure text is readable over any background image.</li>
+          <li><strong>Subject matter:</strong> Choose images that complement the quote content (e.g., campus scenery for an alumni quote, a lab for a research quote).</li>
+          <li><strong>Resolution:</strong> Use high-resolution images (minimum 1920px wide) for crisp display on large screens.</li>
+          <li><strong>File size:</strong> Optimize images for web delivery to minimize page load impact.</li>
+        </ul>
+      </section>
+
+      <!-- Best Practices -->
+      <section class="section">
+        <h2>Best Practices</h2>
+        <ul>
+          <li>Always include a citation &mdash; it is a required element of the standalone blockquote.</li>
+          <li>Keep quotation text to one to three sentences for maximum impact.</li>
+          <li>Use standalone blockquotes sparingly &mdash; one or two per page at most.</li>
+          <li>Choose quotes that are relevant to the page content and add emotional weight or credibility.</li>
+          <li>Ensure the background image does not distract from the quotation text.</li>
+          <li>Use the <code>&lt;blockquote&gt;</code> and <code>&lt;cite&gt;</code> HTML elements for proper semantics and accessibility.</li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section"><h4>Aggie UX</h4><a href="../index.html">Welcome</a><a href="../getting-started.html">Getting Started</a><a href="../components.html">Components</a><a href="../templates.html">Templates</a></div>
+      <div class="footer-section"><h4>Resources</h4><a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a><a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a><a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a></div>
+      <div class="footer-section"><h4>Contact</h4><a href="mailto:web@tamu.edu">web@tamu.edu</a><p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p></div>
+    </div>
+    <div class="footer-bottom"><p>Aggie UX Web Design System &mdash; Texas A&amp;M University</p></div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
