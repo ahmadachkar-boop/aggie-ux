@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aggie UX - Texas A&amp;M University's Web Design System. A unified framework of components, templates and guidance for building consistent, accessible and brand-compliant websites.">
+  <title>Welcome to Aggie UX | Texas A&amp;M University Web Design System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23500000' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>AUX</text></svg>">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo" aria-label="Aggie UX Home">
+        <div class="logo-mark" aria-hidden="true">AUX</div>
+        <div>
+          <span class="site-title">Aggie UX</span>
+          <span class="site-subtitle">Texas A&amp;M Web Design System</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="#welcome" class="active">Welcome</a>
+        <a href="#getting-started">Getting Started</a>
+        <a href="#components">Components</a>
+        <a href="#accessibility">Accessibility</a>
+        <a href="#resources">Resources</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" role="complementary" aria-label="Documentation navigation">
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Welcome</div>
+        <ul class="sidebar-nav">
+          <li><a href="#welcome" class="active">Welcome to Aggie UX</a></li>
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#whats-included">What's Included</a></li>
+        </ul>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Getting Started</div>
+        <ul class="sidebar-nav">
+          <li><a href="#getting-started">Getting Started</a></li>
+          <li><a href="#for-developers">For Developers</a></li>
+          <li><a href="#for-designers">For Designers</a></li>
+          <li><a href="#for-content-creators">For Content Creators</a></li>
+        </ul>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Branding</div>
+        <ul class="sidebar-nav">
+          <li><a href="#colors">Colors</a></li>
+          <li><a href="#typography">Typography</a></li>
+          <li><a href="#styles">Component Styles</a></li>
+        </ul>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Components</div>
+        <ul class="sidebar-nav">
+          <li><a href="#components">Component Library</a></li>
+          <li><a href="#component-list">Component List</a></li>
+        </ul>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Guidelines</div>
+        <ul class="sidebar-nav">
+          <li><a href="#accessibility">Accessibility</a></li>
+          <li><a href="#templates">Templates</a></li>
+          <li><a href="#resources">Resources &amp; Training</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+      <!-- Hero -->
+      <section id="welcome" class="section">
+        <div class="hero">
+          <h1>Welcome to Aggie UX</h1>
+          <p>Texas A&amp;M University's web design system. A unified framework of components, templates and guidance to help you build consistent, accessible and brand-compliant websites across the university.</p>
+          <div class="hero-badges">
+            <span class="badge">WCAG 2.1 AA</span>
+            <span class="badge">32+ Components</span>
+            <span class="badge">Brand Compliant</span>
+            <span class="badge">Responsive</span>
+          </div>
+        </div>
+
+        <!-- Quick Links Cards -->
+        <div class="cards-grid">
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">&#128187;</div>
+            <h3>For Developers</h3>
+            <p>Use Aggie UX HTML, CSS and JavaScript in your own projects via CDN or build from source.</p>
+            <a href="#for-developers" class="card-link">Get started</a>
+          </div>
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">&#127912;</div>
+            <h3>For Designers</h3>
+            <p>Create webpage mockups using the Aggie UX Figma component library and design templates.</p>
+            <a href="#for-designers" class="card-link">Design resources</a>
+          </div>
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">&#9997;&#65039;</div>
+            <h3>For Content Creators</h3>
+            <p>Build pages with integrated Aggie UX components in Cascade CMS or WordPress without code.</p>
+            <a href="#for-content-creators" class="card-link">Learn more</a>
+          </div>
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">&#9855;</div>
+            <h3>Accessibility</h3>
+            <p>Guided by WCAG 2.1 standards. Every component is built with accessibility as a priority.</p>
+            <a href="#accessibility" class="card-link">View guidelines</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Overview -->
+      <section id="overview" class="section">
+        <h2>Overview</h2>
+        <p>Aggie UX is a living, breathing design system and web framework. With dozens of components and multiple design variations for each, Aggie UX has the basics covered, giving you time to focus on the unique needs of your project.</p>
+        <p>The Aggie UX design system empowers teams across Texas A&amp;M University to build accessible, consistent and brand-aligned websites &mdash; faster and more collaboratively than ever before. It pulls colors, fonts, unit identities and visual style from the brand guide to create a polished, consistent experience across all university websites.</p>
+
+        <div class="info-box">
+          <p><strong>Aggie UX is designed for everyone.</strong> Whether you're a developer building a custom site, a designer creating mockups, or a content creator working in a CMS, Aggie UX has the tools and resources you need.</p>
+        </div>
+      </section>
+
+      <!-- What's Included -->
+      <section id="whats-included" class="section">
+        <h2>What's Included</h2>
+        <p>The Aggie UX ecosystem provides everything you need to build Texas A&amp;M websites:</p>
+
+        <ul class="feature-list">
+          <li>32+ ready-to-use, accessible components</li>
+          <li>Version-controlled CSS and JavaScript via CDN</li>
+          <li>Figma component library and design templates</li>
+          <li>Cascade CMS page builder integration</li>
+          <li>WordPress theme with Gutenberg block support</li>
+          <li>Web color palette and typography system</li>
+          <li>Icon library</li>
+          <li>Page templates with content recommendations</li>
+          <li>Built-in analytics, SEO and accessibility support</li>
+          <li>Comprehensive documentation and training resources</li>
+        </ul>
+      </section>
+
+      <!-- Getting Started -->
+      <section id="getting-started" class="section">
+        <h2>Getting Started</h2>
+        <p>There are several ways to get started with Aggie UX, depending on your role and technical expertise. Choose the path that best fits your needs:</p>
+
+        <div class="cards-grid">
+          <div class="card">
+            <h3>Custom Development</h3>
+            <p>Teams with technical expertise can build Aggie UX sites in their preferred environments using code from the Component Library. This ensures that sites developed outside the recommended CMS platforms maintain consistent branding and accessibility standards.</p>
+            <a href="#for-developers" class="card-link">Developer guide</a>
+          </div>
+          <div class="card">
+            <h3>Cascade CMS</h3>
+            <p>The Division of Marketing &amp; Communications web team has built and maintains a comprehensive page builder with integrated Aggie UX components. Once installed, content creators can choose components as they build or edit pages without ever having to touch code.</p>
+            <a href="#for-content-creators" class="card-link">CMS guide</a>
+          </div>
+          <div class="card">
+            <h3>WordPress</h3>
+            <p>The Aggie UX WordPress Theme is available for production use. Built on the principles of accessibility, consistency and ease of use, it brings the Aggie UX Web Design System to WordPress with 32 ready-to-use components as Gutenberg blocks.</p>
+            <a href="https://web.tamu.edu/" class="card-link" target="_blank" rel="noopener">WordPress theme</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- For Developers -->
+      <section id="for-developers" class="section">
+        <h2>For Developers</h2>
+        <p>For those who want to use Aggie UX outside of the CMS themes, you can use the HTML, CSS and JavaScript in your own projects. Aggie UX offers direct, easy access to version-controlled, compiled CSS and JS via CDN.</p>
+
+        <h3>Quick Start</h3>
+        <p>Add the Aggie UX stylesheet and JavaScript to your project by including them in your HTML. The component library at <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">aggieux.tamu.edu</a> contains all the necessary HTML markup for each component.</p>
+
+        <div class="info-box info">
+          <p><strong>CDN Access:</strong> Visit the <a href="https://aggieux.tamu.edu/?path=/docs/getting-started-getting-started-with-aggie-ux--docs" target="_blank" rel="noopener">Getting Started page at aggieux.tamu.edu</a> for the latest CDN links and version-specific CSS/JS URLs.</p>
+        </div>
+
+        <h3>Component HTML</h3>
+        <p>Each component in the Aggie UX library comes with ready-to-use HTML that you can copy directly from the Storybook documentation. Here's an example of how a basic component is structured:</p>
+
+        <pre><code>&lt;!-- Example: Aggie UX Button --&gt;
+&lt;a href="#" class="aux-button aux-button--primary"&gt;
+  Primary Button
+&lt;/a&gt;
+
+&lt;!-- Example: Aggie UX Card --&gt;
+&lt;div class="aux-card"&gt;
+  &lt;div class="aux-card__media"&gt;
+    &lt;img src="image.jpg" alt="Descriptive alt text"&gt;
+  &lt;/div&gt;
+  &lt;div class="aux-card__body"&gt;
+    &lt;h3 class="aux-card__title"&gt;Card Title&lt;/h3&gt;
+    &lt;p class="aux-card__description"&gt;Card description text.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+
+        <h3>Developer Tools &amp; Utilities</h3>
+        <p>Aggie UX includes a set of utility classes for common styling needs:</p>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th>Description</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Margins &amp; Paddings</strong></td>
+                <td>Utility classes for spacing adjustments</td>
+              </tr>
+              <tr>
+                <td><strong>Typography</strong></td>
+                <td>Text alignment, size and weight utilities</td>
+              </tr>
+              <tr>
+                <td><strong>Display</strong></td>
+                <td>Visibility and display property helpers</td>
+              </tr>
+              <tr>
+                <td><strong>Grid</strong></td>
+                <td>Responsive grid system for layout</td>
+              </tr>
+              <tr>
+                <td><strong>Colors</strong></td>
+                <td>Background and text color utility classes</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- For Designers -->
+      <section id="for-designers" class="section">
+        <h2>For Designers</h2>
+        <p>You can quickly create webpage mockups using the Aggie UX Figma component library. This community file contains all Aggie UX components and icons, as well as mockup templates and documentation to help you get started.</p>
+
+        <h3>Figma Component Library</h3>
+        <p>The Aggie UX Design System Figma file is available on the Figma Community. It's described as "Texas A&amp;M University's brand compliant, accessible and user-focused design system." The file includes:</p>
+
+        <ul class="feature-list">
+          <li>All Aggie UX components and icons</li>
+          <li>Mockup templates for common page types</li>
+          <li>Documentation and usage guidelines</li>
+          <li>Color and typography tokens</li>
+          <li>Responsive layout guides</li>
+        </ul>
+
+        <div class="info-box">
+          <p><strong>Figma Community:</strong> Access the latest version of the <a href="https://www.figma.com/community/file/1362450285147831035/aggie-ux-design-system-v1-7-0" target="_blank" rel="noopener">Aggie UX Design System on Figma</a>. Follow <strong>@aggieux</strong> on Figma for the most up-to-date resources.</p>
+        </div>
+
+        <h3>Design Starter Kit</h3>
+        <p>The design starter kit outlines key considerations for typography, colors, graphic containers and other common elements. If you're new to Figma, check out tutorials to grasp some basic concepts before using the component library and templates.</p>
+      </section>
+
+      <!-- For Content Creators -->
+      <section id="for-content-creators" class="section">
+        <h2>For Content Creators</h2>
+        <p>Most major university websites are built using Cascade CMS or WordPress. Both platforms offer integrated Aggie UX components that let you build pages without writing code.</p>
+
+        <h3>Cascade CMS Page Builder</h3>
+        <p>The Division of Marketing &amp; Communications web team has built and maintains a comprehensive page builder with integrated Aggie UX components. Once installed, content creators can choose components as they build or edit pages without ever having to touch code.</p>
+
+        <h3>WordPress Theme</h3>
+        <p>The Aggie UX WordPress Theme brings the power of the Aggie UX Web Design System to WordPress. Key features include:</p>
+
+        <ul class="feature-list">
+          <li>32 ready-to-use components as Gutenberg blocks</li>
+          <li>Built-in support for analytics and SEO</li>
+          <li>Accessibility compliance out of the box</li>
+          <li>Flexible options for customization</li>
+          <li>Version-controlled updates</li>
+        </ul>
+
+        <div class="info-box info">
+          <p><strong>Access:</strong> To request Aggie UX templates for your CMS, contact the web team at <a href="mailto:web@tamu.edu">web@tamu.edu</a>. Cascade and accessibility training will be required before requesting access to the AUX Page Builder.</p>
+        </div>
+      </section>
+
+      <!-- Colors -->
+      <section id="colors" class="section">
+        <h2>Colors</h2>
+        <p>Aggie UX pulls its color palette from the Texas A&amp;M brand guide to create a polished, consistent experience across websites. The colors below are for digital, on-screen materials. Every display is different, so there may be slight variation across devices.</p>
+
+        <div class="info-box warning">
+          <p><strong>Important:</strong> In some instances, colors and fonts may differ from those established in the brand guide. These deviations are strictly for use within the Aggie UX framework and should not be extended for use in print or digital materials such as brochures, emails or social media graphics.</p>
+        </div>
+
+        <h3>Primary Colors</h3>
+        <div class="color-grid">
+          <div class="color-swatch">
+            <div class="color-preview" style="background-color: #500000;"></div>
+            <div class="color-info">
+              <span class="color-name">Maroon</span>
+              <span class="color-hex">#500000</span>
+            </div>
+          </div>
+          <div class="color-swatch">
+            <div class="color-preview" style="background-color: #ffffff; border-bottom: 1px solid #dee2e6;"></div>
+            <div class="color-info">
+              <span class="color-name">White</span>
+              <span class="color-hex">#FFFFFF</span>
+            </div>
+          </div>
+          <div class="color-swatch">
+            <div class="color-preview" style="background-color: #332C2C;"></div>
+            <div class="color-info">
+              <span class="color-name">Dark</span>
+              <span class="color-hex">#332C2C</span>
+            </div>
+          </div>
+        </div>
+
+        <h3>Secondary Colors</h3>
+        <div class="color-grid">
+          <div class="color-swatch">
+            <div class="color-preview" style="background-color: #998542;"></div>
+            <div class="color-info">
+              <span class="color-name">Gold</span>
+              <span class="color-hex">#998542</span>
+            </div>
+          </div>
+          <div class="color-swatch">
+            <div class="color-preview" style="background-color: #003C71;"></div>
+            <div class="color-info">
+              <span class="color-name">Blue</span>
+              <span class="color-hex">#003C71</span>
+            </div>
+          </div>
+          <div class="color-swatch">
+            <div class="color-preview" style="background-color: #5B6236;"></div>
+            <div class="color-info">
+              <span class="color-name">Green</span>
+              <span class="color-hex">#5B6236</span>
+            </div>
+          </div>
+          <div class="color-swatch">
+            <div class="color-preview" style="background-color: #744F28;"></div>
+            <div class="color-info">
+              <span class="color-name">Brown</span>
+              <span class="color-hex">#744F28</span>
+            </div>
+          </div>
+        </div>
+
+        <h3>Neutral Colors</h3>
+        <div class="color-grid">
+          <div class="color-swatch">
+            <div class="color-preview" style="background-color: #f8f9fa;"></div>
+            <div class="color-info">
+              <span class="color-name">Gray 100</span>
+              <span class="color-hex">#F8F9FA</span>
+            </div>
+          </div>
+          <div class="color-swatch">
+            <div class="color-preview" style="background-color: #e9ecef;"></div>
+            <div class="color-info">
+              <span class="color-name">Gray 200</span>
+              <span class="color-hex">#E9ECEF</span>
+            </div>
+          </div>
+          <div class="color-swatch">
+            <div class="color-preview" style="background-color: #6c757d;"></div>
+            <div class="color-info">
+              <span class="color-name">Gray 500</span>
+              <span class="color-hex">#6C757D</span>
+            </div>
+          </div>
+          <div class="color-swatch">
+            <div class="color-preview" style="background-color: #212529;"></div>
+            <div class="color-info">
+              <span class="color-name">Gray 900</span>
+              <span class="color-hex">#212529</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Typography -->
+      <section id="typography" class="section">
+        <h2>Typography</h2>
+        <p>All Texas A&amp;M University websites within the tamu.edu domain must comply with brand guidelines by using approved web fonts. Aggie UX uses a carefully selected set of typefaces for a professional, readable experience.</p>
+
+        <h3>Font Families</h3>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Usage</th>
+                <th>Font Family</th>
+                <th>Weight</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Display / Headlines</strong></td>
+                <td>Tungsten (fallback: Oswald)</td>
+                <td>Bold, Semibold</td>
+              </tr>
+              <tr>
+                <td><strong>Body Text</strong></td>
+                <td>Open Sans</td>
+                <td>Regular (400), Semibold (600), Bold (700)</td>
+              </tr>
+              <tr>
+                <td><strong>Monospace / Code</strong></td>
+                <td>System monospace stack</td>
+                <td>Regular</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Accessible Headings</h3>
+        <p>Heading levels should follow a logical hierarchy. Do not skip heading levels (e.g., do not jump from <code>h2</code> to <code>h4</code>). Headings help users navigate and understand content structure, especially for those using assistive technologies.</p>
+
+        <div class="component-preview">
+          <div class="component-preview-header">Heading Hierarchy Example</div>
+          <div class="component-preview-body">
+            <h1 style="margin-top: 0;">Heading Level 1</h1>
+            <h2>Heading Level 2</h2>
+            <h3>Heading Level 3</h3>
+            <h4>Heading Level 4</h4>
+          </div>
+        </div>
+      </section>
+
+      <!-- Component Styles -->
+      <section id="styles" class="section">
+        <h2>Component Styles</h2>
+        <p>Aggie UX provides customization options at the component level to make the design system as flexible as possible. Styles can be applied at the component level, meaning a website can mix and match styles.</p>
+
+        <h3>Available Styles</h3>
+        <p>Each website will have the <strong>Default</strong> style available, and can choose to additionally use either <strong>Bold</strong> or <strong>Elegant</strong>. These predefined styles ensure all websites are brand compliant while providing ways to give individual sites their own personality.</p>
+
+        <div class="cards-grid">
+          <div class="card">
+            <h3>Default</h3>
+            <p>The standard Aggie UX style. Clean, professional and suited for most university websites. Available to all sites by default.</p>
+          </div>
+          <div class="card">
+            <h3>Bold</h3>
+            <p>A more visually impactful style with stronger contrast and heavier typography. Ideal for marketing-focused pages and campaigns.</p>
+          </div>
+          <div class="card">
+            <h3>Elegant</h3>
+            <p>A refined, sophisticated style with lighter touches. Well-suited for academic programs, research centers and formal content.</p>
+          </div>
+        </div>
+
+        <h3>Background Options</h3>
+        <p>Sections can use different background options to create visual variety and hierarchy. Backgrounds pair with component styles to create cohesive page designs.</p>
+      </section>
+
+      <!-- Components -->
+      <section id="components" class="section">
+        <h2>Component Library</h2>
+        <p>Aggie UX has dozens of different components, some for very specialized purposes and some that are more flexible. The full component library with interactive examples, code snippets and documentation is available at <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">aggieux.tamu.edu</a>.</p>
+
+        <div class="info-box">
+          <p>Visit <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">aggieux.tamu.edu</a> for interactive Storybook documentation with live component previews, full HTML markup, customization options and accessibility notes for every component.</p>
+        </div>
+      </section>
+
+      <!-- Component List -->
+      <section id="component-list" class="section">
+        <h2>Component Reference</h2>
+        <p>Below is a reference of the key components available in the Aggie UX design system:</p>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Component</th>
+                <th>Description</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Alerts</strong></td>
+                <td>Displays supplementary, informative messages &mdash; validation messages (success, warning, error) or help text (info).</td>
+              </tr>
+              <tr>
+                <td><strong>Breadcrumbs</strong></td>
+                <td>A collection of links showing a user where they are inside of a website. Typically appears beneath the page header on interior pages.</td>
+              </tr>
+              <tr>
+                <td><strong>Buttons</strong></td>
+                <td>Visually prominent linked content, typically consisting of very few words in a styled container.</td>
+              </tr>
+              <tr>
+                <td><strong>Callouts</strong></td>
+                <td>Highlights one piece of content with one or two links, displayed as a linked heading, button(s) or link(s).</td>
+              </tr>
+              <tr>
+                <td><strong>Cards</strong></td>
+                <td>Small, versatile content pieces consisting of a heading and description, with multiple media and CTA options.</td>
+              </tr>
+              <tr>
+                <td><strong>Heading Groups</strong></td>
+                <td>Contains a heading with optional superheading and/or subheading, used to orient readers and describe content below.</td>
+              </tr>
+              <tr>
+                <td><strong>Link Lists</strong></td>
+                <td>Organized collections of links, available in sidebar and inline variations.</td>
+              </tr>
+              <tr>
+                <td><strong>Link Slabs</strong></td>
+                <td>Large, clickable link containers for prominent navigation elements.</td>
+              </tr>
+              <tr>
+                <td><strong>Navigation</strong></td>
+                <td>Site navigation components including header nav, sidebar nav and skip links.</td>
+              </tr>
+              <tr>
+                <td><strong>Skip Link</strong></td>
+                <td>Accessibility component allowing keyboard users to skip to main content. Required on all pages.</td>
+              </tr>
+              <tr>
+                <td><strong>Testimonial Cards</strong></td>
+                <td>Special card type for displaying quotations. Must include a citation and can contain media (icon or image).</td>
+              </tr>
+              <tr>
+                <td><strong>Q&amp;A Pairs</strong></td>
+                <td>Specialized component for displaying question and answer pairs, commonly used for FAQ sections.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Accessibility -->
+      <section id="accessibility" class="section">
+        <h2>Accessibility</h2>
+        <p>Aggie UX development was and continues to be guided by Web Content Accessibility Guidelines (WCAG) 2.1. As a public institution of higher education, Texas A&amp;M is required by law to meet Level AA standards.</p>
+
+        <div class="info-box success">
+          <p><strong>Commitment to Accessibility:</strong> Every Aggie UX component is designed and tested with accessibility in mind. The design system helps ensure that all university websites meet legal requirements and provide an inclusive experience for all users.</p>
+        </div>
+
+        <h3>Standards &amp; Compliance</h3>
+        <ul>
+          <li><strong>WCAG 2.1 Level AA</strong> &mdash; The baseline standard for all Aggie UX components and websites</li>
+          <li><strong>WAI-ARIA</strong> &mdash; Authoring practices implemented for interactive components</li>
+          <li><strong>Title II Final Rule</strong> &mdash; DOJ requires WCAG 2.1 Level AA compliance for web content and mobile apps by April 24, 2026</li>
+          <li><strong>WCAG 2.2</strong> &mdash; The TAMU system is adopting WCAG 2.2 standards</li>
+        </ul>
+
+        <h3>Testing &amp; Validation</h3>
+        <p>The team uses SiteImprove to help identify potential accessibility errors, including Level A, Level AA and WAI-ARIA authoring practices, and accessibility best practices. As new guidelines are published, they continually revisit the codebase to ensure compliance through both manual review and SiteImprove scans.</p>
+
+        <h3>Key Accessibility Features</h3>
+        <ul class="feature-list">
+          <li>Skip links for keyboard navigation on all pages</li>
+          <li>Semantic HTML structure with proper heading hierarchy</li>
+          <li>ARIA labels and roles for interactive components</li>
+          <li>Sufficient color contrast ratios</li>
+          <li>Focus indicators for keyboard users</li>
+          <li>Alt text guidance for images</li>
+          <li>Responsive design for all device sizes</li>
+        </ul>
+
+        <h3>Report an Issue</h3>
+        <p>If you discover an accessibility issue with Aggie UX, please email <a href="mailto:web@tamu.edu">web@tamu.edu</a> and the team will investigate the issue.</p>
+      </section>
+
+      <!-- Templates -->
+      <section id="templates" class="section">
+        <h2>Templates</h2>
+        <p>To help get started building a website, Aggie UX provides example page templates with content recommendations and best practices. Each template has additional information for technical implementation, including content strategy, design recommendations and code examples for different web pages based on their use case.</p>
+
+        <h3>Available Template Types</h3>
+        <div class="cards-grid">
+          <div class="card">
+            <h3>Homepage</h3>
+            <p>The primary landing page template with hero sections, featured content areas and navigation components.</p>
+          </div>
+          <div class="card">
+            <h3>Interior Pages</h3>
+            <p>Standard content pages with sidebar navigation, breadcrumbs and content sections.</p>
+          </div>
+          <div class="card">
+            <h3>Landing Pages</h3>
+            <p>Campaign and program-specific landing pages with prominent calls to action.</p>
+          </div>
+          <div class="card">
+            <h3>Profile Pages</h3>
+            <p>Faculty and staff profile templates with structured biographical information.</p>
+          </div>
+        </div>
+
+        <p>Visit <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">aggieux.tamu.edu</a> to view all templates with full code examples and implementation details.</p>
+      </section>
+
+      <!-- Resources -->
+      <section id="resources" class="section">
+        <h2>Resources &amp; Training</h2>
+        <p>Learn the basics about Aggie UX that apply across the suite of products. From page-type tips to component-specific information, these learning paths will put you on the fast track to being an Aggie UX expert.</p>
+
+        <h3>Training Paths</h3>
+        <div class="cards-grid">
+          <div class="card">
+            <h3>AUX 101</h3>
+            <p>Introduction to Aggie UX fundamentals. Learn the basics of the design system, branding standards and component usage.</p>
+          </div>
+          <div class="card">
+            <h3>AUX 201</h3>
+            <p>Advanced Aggie UX training. Deep dive into component customization, content strategy and accessibility best practices.</p>
+          </div>
+        </div>
+
+        <h3>Key Resources</h3>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Resource</th>
+                <th>Description</th>
+                <th>Link</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Component Library</strong></td>
+                <td>Full Storybook documentation with interactive examples</td>
+                <td><a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">aggieux.tamu.edu</a></td>
+              </tr>
+              <tr>
+                <td><strong>Figma Design System</strong></td>
+                <td>Component library for designers (v1.7.0)</td>
+                <td><a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Community</a></td>
+              </tr>
+              <tr>
+                <td><strong>WordPress Theme</strong></td>
+                <td>Aggie UX theme for WordPress sites</td>
+                <td><a href="https://web.tamu.edu/" target="_blank" rel="noopener">web.tamu.edu</a></td>
+              </tr>
+              <tr>
+                <td><strong>Aggie UX Hub</strong></td>
+                <td>Central hub for Aggie UX information and updates</td>
+                <td><a href="https://marcomm.tamu.edu/aggie-ux/" target="_blank" rel="noopener">marcomm.tamu.edu</a></td>
+              </tr>
+              <tr>
+                <td><strong>Training</strong></td>
+                <td>On-demand courses and learning paths</td>
+                <td><a href="https://marcomm.tamu.edu/aggie-ux/training/" target="_blank" rel="noopener">Training Portal</a></td>
+              </tr>
+              <tr>
+                <td><strong>Portfolio</strong></td>
+                <td>Examples of websites built with Aggie UX</td>
+                <td><a href="https://marcomm.tamu.edu/aggie-ux/aggie-ux-portfolio/" target="_blank" rel="noopener">View Portfolio</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Community &amp; Support</h3>
+        <ul>
+          <li>Join the <strong>Aggie UX mailing list</strong> to stay up-to-date on design system enhancements and updates</li>
+          <li>Follow <strong>#aggie-ux on Slack</strong> (available to Texas A&amp;M University employees only)</li>
+          <li>Email <a href="mailto:web@tamu.edu">web@tamu.edu</a> for support, accessibility issues or CMS access requests</li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-section">
+        <h4>Aggie UX</h4>
+        <a href="#welcome">Welcome</a>
+        <a href="#overview">Overview</a>
+        <a href="#getting-started">Getting Started</a>
+        <a href="#components">Components</a>
+        <a href="#accessibility">Accessibility</a>
+      </div>
+      <div class="footer-section">
+        <h4>Resources</h4>
+        <a href="https://aggieux.tamu.edu" target="_blank" rel="noopener">Component Library</a>
+        <a href="https://www.figma.com/community/file/1362450285147831035" target="_blank" rel="noopener">Figma Design System</a>
+        <a href="https://web.tamu.edu/" target="_blank" rel="noopener">WordPress Theme</a>
+        <a href="https://marcomm.tamu.edu/aggie-ux/" target="_blank" rel="noopener">Aggie UX Hub</a>
+      </div>
+      <div class="footer-section">
+        <h4>Training</h4>
+        <a href="https://marcomm.tamu.edu/aggie-ux/training/" target="_blank" rel="noopener">Training Portal</a>
+        <a href="https://marcomm.tamu.edu/aggie-ux/aggie-ux-portfolio/" target="_blank" rel="noopener">Portfolio</a>
+        <a href="https://marcomm.tamu.edu/aggie-ux/templates/" target="_blank" rel="noopener">Templates</a>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <a href="mailto:web@tamu.edu">web@tamu.edu</a>
+        <p style="font-size: 0.85rem; margin-top: 0.5rem;">Division of Marketing &amp; Communications<br>Texas A&amp;M University</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Aggie UX Web Design System &mdash; Texas A&amp;M University &mdash; <a href="https://marcomm.tamu.edu/aggie-ux/" target="_blank" rel="noopener" style="color: var(--gray-400);">Marketing &amp; Communications</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
